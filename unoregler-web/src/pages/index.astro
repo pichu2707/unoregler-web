@@ -17,35 +17,45 @@ const { title, description } = Astro.props;
     <div class="carts">
         <div class="cart cart-red">
             <h2>SNABBGUIDE</h2>
-            <p>HUR SPELAR MAN UNO?</p>  
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>  
         </div>
         <div class="cart cart-blue">
             <h2>OFFICIELLA</h2>
-            <p>UNO REGLERNA</p>  
+            <p class="cart-parrafo">UNO REGLERNA</p>  
         </div>
         <div class="cart cart-green">
             <h2>UNO</h2>
-            <p>VANLIGA FRÅGOR</p>  
+            <p class="cart-parrafo">VANLIGA FRÅGOR</p>  
         </div>
         <div class="cart cart-yellow">
             <h2>PDF MED</h2>
-            <p>HUR SPELAR MAN UNO?</p>  
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>  
         </div>
     </div>
+    <p>Av: Uno Larsson</p>
+    <p>Senast uppdaterad: 25/11/2025</p>
 </Layout>
 
 <style>
+    h1 {
+        color: #fff;
+        font-size: 3rem;
+        text-align: center;
+        margin-top: 20px;
+    }
+
     h2 {
         color: #000;
         font-size: 1.2rem;
+        margin:0;
     }
 
     .carts {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
-        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 5px;
         justify-items: center;
-        margin-top: 20px;
+        margin: 20px 0px;
     }
     .cart {
         width:225px;
@@ -59,33 +69,44 @@ const { title, description } = Astro.props;
         justify-content: center;
         align-items: center;
         text-align: center;
-        padding: 2rem;
         }
     
-    .cart-red p {
+    .cart-red p.cart-parrafo {
         color: var(--red-color);
         font-size: 1.1rem;
         font-weight: 800;
         font-family: 'Lato', sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
     }
     
-    .cart-blue p {
+    .cart-blue p.cart-parrafo {
         color: var(--blue-color);
         font-size: 1.1rem;
         font-weight: 800;
         font-family: 'Lato', sans-serif;
+        margin: 1rem;
+        line-height: 1.5rem;
+        
     }
-    .cart-green p {
+    .cart-green p.cart-parrafo {
         color: var(--green-color);
         font-size: 1.1rem;
         font-weight: 800;
         font-family: 'Lato', sans-serif;
+        margin: 1rem;
+        line-height: 1.5rem;
+        
     }
-    .cart-yellow p {
+    .cart-yellow p.cart-parrafo {
         color: var(--yellow-color);
         font-size: 1.1rem;
         font-weight: 800;
         font-family: 'Lato', sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
     }
 
     .cart-red {
@@ -101,5 +122,12 @@ const { title, description } = Astro.props;
         background-image: url('/images/carta-amarilla.webp');
     }
 
+
+@media (max-width: 600px) {
+  .carta {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+}
 </style>
 
