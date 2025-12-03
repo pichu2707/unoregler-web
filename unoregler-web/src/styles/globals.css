@@ -1,0 +1,24 @@
+
+:root {
+    --red-color:#d72500;
+    --yellow-color:#efd326;
+}
+body {
+    background: #000;
+}
+
+font {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    color: #fff;
+}
+
+h1 {
+    color: white;
+    font-size: 3rem;
+}
+
+h2 {
+    color: white;
+    font-size: 2.5rem;
+}

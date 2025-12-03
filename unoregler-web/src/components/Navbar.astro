@@ -1,0 +1,50 @@
+---
+import "../styles/globals.css";
+---
+
+<nav class="navbar">
+    <div class="logo">
+        <img src="/unoregler.com-logo.webp" alt="logo" />
+    </div>
+    <ul>
+        <li><a href="#">Uno Rules</a></li>
+        <li><a href="#">Play uno online for free</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<style>
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+    }
+    .logo {
+        width: 100px;
+    }
+    ul {
+        display: grid;
+        gap: 5px;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        width: 80%;
+
+    }
+    li {
+        list-style: none;
+        background: #d72500;
+        align-content: center;
+        height: 75px;
+        align-items: center;
+        text-align: center;
+
+    }
+    a {
+        text-decoration: none;
+        color: white;
+        padding: 10px 15px;
+        display: block;
+    }
+</style>

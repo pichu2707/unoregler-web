@@ -1,0 +1,112 @@
+---
+import "../styles/globals.css";
+---
+
+<footer>
+    <div class="logo-footer">
+        <img src="/unoregler.com-logo.webp" alt="Uno Regler Logo">
+    </div>
+    <div class="footer-content">
+        <div>
+            <ul class="rules-languages">
+                <li>
+                    <a href="#">SE Uno Regler Svenska</a>
+                </li>
+                <li>
+                    <a href="#">DK Uno Regler Dansk</a>
+                </li>
+                <li>
+                    <a href="#">NO Uno Regler Norsk</a>
+                </li>
+                <li>
+                    <a href="#">FI Uno Regler Säännöt</a>
+                </li>
+                <li>
+                    <a href="#">GB Uno Rules</a>
+                </li>
+                <li>
+                    <a href="#">ES Reglas del Uno</a>
+                </li>
+            </ul>
+        </div>
+            <div>
+            <ul class="play-uno-online-languages">
+                <li>
+                    <a href="#">SE Spela Uno online</a>
+                </li>
+                <li>
+                    <a href="#">DK Spil Uno online</a>
+                </li>
+                <li>
+                    <a href="#">NO Spille Uno online</a>
+                </li>
+                <li>
+                    <a href="#">FI Pelaa Unoa verkossa</a>
+                </li>
+                <li>
+                    <a href="#">GB Play Uno online</a>
+                </li>
+                <li>
+                    <a href="#">ES Juega Uno Online</a>
+                </li>
+            </ul>
+        </div>
+                <div>
+            <ul class="blog-uno">
+                <li>
+                    <a href="#">SE Svenska artiklar</a>
+                </li>
+                <li>
+                    <a href="#">DK Danske artikler</a>
+                </li>
+                <li>
+                    <a href="#">NO Norske artikler</a>
+                </li>
+                <li>
+                    <a href="#">FI Suomalaiset artikkelit</a>
+                </li>
+                <li>
+                    <a href="#">GB English artikler</a>
+                </li>
+                <li>
+                    <a href="#">ES Artículos en Español</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<style>
+    footer {
+        display: grid;
+        justify-content: space-around;
+        background: #000;
+        padding: 20px;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        justify-items: center;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    .logo-footer {
+        margin-bottom: 20px;
+        align-items: center;
+        text-align: center;
+
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+    li {
+        margin-bottom: 10px;
+    }
+    a {
+        color: #efd326;
+        text-decoration: none;
+    }
+</style>
