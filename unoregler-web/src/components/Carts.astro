@@ -1,0 +1,151 @@
+---
+import '../styles/globals.css';
+---
+
+    <h1>Uno Regler</h1>
+    <p>Varmt välkommen till unoregler.com! Vi har gjort det betydligt lättare att läsa och förstå Uno reglerna än de du får med i paketet. Du kan komma igång på en gång med vår snabbguide: <a href="">hur man spelar Uno</a> där vi går igenom spelet steg för steg eller så kan du läsa de <a href="">officiella Uno reglerna</a> längre ner. Vill du istället spela Uno online kan du göra det här: <a href="">Spela Uno Online</a>.
+    Navigera snabbt genom att klicka på något av våra Unokort:</p>
+    <div class="carts">
+        <div class="cart cart-red">
+            <h2>SNABBGUIDE</h2>
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>  
+        </div>
+        <div class="cart cart-blue">
+            <h2>OFFICIELLA</h2>
+            <p class="cart-parrafo">UNO REGLERNA</p>  
+        </div>
+        <div class="cart cart-green">
+            <h2>UNO</h2>
+            <p class="cart-parrafo">VANLIGA FRÅGOR</p>  
+        </div>
+        <div class="cart cart-yellow">
+            <h2>PDF MED</h2>
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>  
+        </div>
+    </div>
+    <article>
+        <div>
+            <p class="av data-parrafo">Av: Uno Larsson</p>
+            <p class="data-parrafo">Senast uppdaterad: 25/11/2025</p>
+        </div>
+    </article>
+
+    <style>
+    p{
+        color: #fff;
+    }
+    article {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 10px 20px;
+        color: #fff;
+        justify-items: center;
+    }
+
+    .data-parrafo {
+        font-weight: 700;
+        font-size: 1.1rem;
+        line-height: 36px;
+    }
+
+    .av {
+        text-align: center;
+    }
+
+    h1 {
+        color: #fff;
+        font-size: 3rem;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    h2 {
+        color: #000;
+        font-size: 1.2rem;
+        margin:0;
+    }
+
+    .carts {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 5px;
+        justify-items: center;
+        text-align: justify;
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    .cart {
+        width:225px;
+        height:112px;
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        }
+    
+    .cart-red p.cart-parrafo {
+        color: var(--red-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: 'Lato', sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
+    }
+    
+    .cart-blue p.cart-parrafo {
+        color: var(--blue-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: 'Lato', sans-serif;
+        margin: 1rem;
+        line-height: 1.5rem;
+        
+    }
+    .cart-green p.cart-parrafo {
+        color: var(--green-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: 'Lato', sans-serif;
+        margin: 1rem;
+        line-height: 1.5rem;
+        
+    }
+    .cart-yellow p.cart-parrafo {
+        color: var(--yellow-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: 'Lato', sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
+    }
+
+    .cart-red {
+        background-image: url('/images/carta-roja.webp');
+    }   
+    .cart-blue {
+        background-image: url('/images/carta-azul.webp');
+    }
+    .cart-green {
+        background-image: url('/images/carta-verde.webp');
+    }
+    .cart-yellow {
+        background-image: url('/images/carta-amarilla.webp');
+    }
+
+
+@media (max-width: 600px) {
+  .carta {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+}
+</style>

@@ -3,6 +3,7 @@ import "../styles/globals.css";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
 import Accordeon from "../components/accordeon.astro";
+import Carts from "../components/Carts.astro";
 
 interface Props {
 	title?: string;
@@ -21,11 +22,15 @@ const { title, description } = Astro.props;
 		<meta name="keywords" content="Document" />
 		<meta name="author" content="Document" />
 		<meta name="robots" content="index, follow" />
-
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;1,100;1,300;1,400&display=swap" rel="stylesheet">
+		<link rel="stylesheetss" href="../styles/globals.css" />
 		<title>{ title }</title>
 	</head>
 	<body>
 		<Navbar />
+		<Carts />
 		<main>
 			<slot />
 		</main>
