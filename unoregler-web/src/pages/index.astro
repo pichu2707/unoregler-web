@@ -1,7 +1,8 @@
 ---
 import "../styles/globals.css";
-import Layout from "../layouts/Layout.astro";
-import Rules from "../components/Rules.astro";
+import Layout from "@/layouts/Layout.astro";
+import Rules from "@/components/Rules.astro";
+import Banner from "@/components/Banner.astro";
 
 interface Props {
     title: string;
@@ -16,4 +17,5 @@ const { title, description } = Astro.props;
     description="Welcome to Uno Regler, your ultimate guide to playing Uno online and understanding the rules in multiple languages."
 >
     <Rules />
+    <Banner />
 </Layout>

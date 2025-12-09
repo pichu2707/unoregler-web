@@ -4,7 +4,7 @@ import "../styles/globals.css";
 
 <footer>
     <div class="logo-footer">
-        <img src="images/unoregler.com-logo.webp" alt="Uno Regler Logo">
+        <img src="images/unoregler.com-logo.webp" alt="Uno Regler Logo" />
     </div>
     <div class="footer-content">
         <div>
@@ -29,7 +29,7 @@ import "../styles/globals.css";
                 </li>
             </ul>
         </div>
-            <div>
+        <div>
             <ul class="play-uno-online-languages">
                 <li>
                     <a href="#">SE Spela Uno online</a>
@@ -51,7 +51,7 @@ import "../styles/globals.css";
                 </li>
             </ul>
         </div>
-                <div>
+        <div>
             <ul class="blog-uno">
                 <li>
                     <a href="#">SE Svenska artiklar</a>
@@ -96,7 +96,6 @@ import "../styles/globals.css";
         margin-bottom: 20px;
         align-items: center;
         text-align: center;
-
     }
     ul {
         list-style: none;
@@ -108,5 +107,14 @@ import "../styles/globals.css";
     a {
         color: #efd326;
         text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+        footer {
+            display: flex;
+            flex-direction: column;
+            padding: 4rem;
+            gap: 4rem;
+        }
     }
 </style>

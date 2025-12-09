@@ -1,10 +1,10 @@
-
 :root {
-    --red-color:#d72500;
-    --yellow-color:#efd326;
-    --blue-color:#0956bb;
-    --green-color:#359810;
+    --red-color: #d72500;
+    --yellow-color: #efd326;
+    --blue-color: #0956bb;
+    --green-color: #359810;
 }
+
 body {
     background: #000;
     margin: 0 auto;
@@ -13,7 +13,6 @@ body {
 
 font {
     font-family: 'Lato', Helvetica, Arial, Lucida, sans-serif;
-    font-size: 16px;
     color: #fff;
 }
 
@@ -34,9 +33,8 @@ h2 {
 p {
     font-family: "Lato", sans-serif;
     font-style: italic;
-    font-size: 1rem;
+    font-size: 1.15rem;
     line-height: 2rem;
-    margin: 0 auto;
     text-align: justify;
     max-width: 1080px;
 
@@ -47,3 +45,10 @@ a {
     text-decoration: none;
 }
 
+ul {
+    font-size: 18px;
+}
+
+details {
+    font-size: 18px;
+}
