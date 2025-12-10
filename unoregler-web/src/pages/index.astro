@@ -4,6 +4,7 @@ import Layout from "@/layouts/Layout.astro";
 import Rules from "@/components/Rules.astro";
 import Banner from "@/components/Banner.astro";
 import BannerG from "@/components/BannerG.astro";
+import Obs from "@/components/Obs.astro";
 
 interface Props {
     title: string;
@@ -219,6 +220,10 @@ const { title, description } = Astro.props;
                 ett nytt kort.
             </p>
         </article>
+        <Obs
+            img="images/Uno-Obs.webp"
+            content="Om du tror att någon har lagt ett joker-dra-fyra-kort till dig på felaktigt sätt (dvs. Spelaren har ett matchande kort) kan du utmana spelaren. Den utmanade spelaren måste visa sin hand för dig (den som utmanat). Om du hade rätt får den utmanade spelaren dra fyra kort istället för dig. Men om du hade fel och den utmanade spelaren hade rätt måste du dra 4 kort PLUS ytterligare 2 kort (6 kort totalt)!"
+        />
         <article>
             <div>
                 <img
