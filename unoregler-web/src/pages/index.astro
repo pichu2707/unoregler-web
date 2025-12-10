@@ -3,6 +3,7 @@ import "../styles/globals.css";
 import Layout from "@/layouts/Layout.astro";
 import Rules from "@/components/Rules.astro";
 import Banner from "@/components/Banner.astro";
+import BannerG from "@/components/BannerG.astro";
 
 interface Props {
     title: string;
@@ -10,6 +11,7 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
+//TODO: Revisar todos los estilos de imágenes en diferentes tamaños
 ---
 
 <Layout
@@ -18,4 +20,265 @@ const { title, description } = Astro.props;
 >
     <Rules />
     <Banner />
+    <section class="content-body-white">
+        <article class="article-explain-carts">
+            <div class="text-content">
+                <h2>Innehåll</h2>
+                <p><strong>112 kort enligt nedan:</strong></p>
+                <ul>
+                    <li>19 blå kort – 0-9</li>
+                    <li>19 gröna kort – 0-9</li>
+                    <li>19 röda kort – 0-9</li>
+                    <li>19 gula kort – 0-9</li>
+                    <li>
+                        8 dra-två-kort – 2 per färg i blått, grönt, rött och
+                        gult
+                    </li>
+                    <li>
+                        8 vänd-kort – 2 per färg i blått, grönt, rött och gult
+                    </li>
+                    <li>
+                        8 hoppa-över-kort – 2 per färg i blått, grönt, rött och
+                        gult
+                    </li>
+                    <li>4 färgvalskort (joker)</li>
+                    <li>4 dra-fyra-kort (joker)</li>
+                    <li>1 blandakort</li>
+                    <li>3 individuella kort (joker)</li>
+                </ul>
+                <img
+                    src="images/uno-carts.webp"
+                    alt="carts uno"
+                    width="510"
+                    height="510"
+                    loading="lazy"
+                />
+            </div>
+        </article>
+    </section>
+    <section>
+        <article class="article-explain-carts">
+            <h2>Syftet med spelet</h2>
+            <p>
+                Bli den första spelaren som blir av med alla korten i varje
+                runda, och samla poäng för de kort som motståndaren har kvar på
+                handen. Poängen räknas ihop efter varje runda, och den som först
+                får 500 poäng vinner.
+            </p>
+            <p><strong>Gör så här</strong></p>
+            <ol>
+                <li>
+                    Alla spelare drar ett kort. Spelaren som drar den högsta
+                    valören, delar ut korten (kort med symboler räknas som
+                    noll).
+                </li>
+                <li>
+                    Den som ger, blandar och delar ut 7 kort till alla spelare.
+                </li>
+                <li>
+                    Lägg de återstående korten med framsidan nedåt så att de
+                    bildar en DRA-hög.
+                </li>
+                <li>
+                    Det översta kortet i DRA-högen vänds upp och blir det första
+                    kortet i KASTA-högen. OBS: Om ett händelskort (med symboler)
+                    vänds som det första kortet i KASTA-högen, se
+                    HÄNDELSEKORTETNS FUNKTIONER för specialanvisningar.
+                </li>
+            </ol>
+            <div>
+                <img
+                    src="images/borja-spela.webp"
+                    alt="borja-spela"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+        </article>
+    </section>
+    <section class="article-explain-carts">
+        <article>
+            <h2>Så här spelar man</h2>
+            <p>
+                Personen till vänster om den som ger börjar. När det är din tur
+                måste du matcha kortet i KASTA-högen med ett av dina kort på
+                handen. Du kan matcha dess valör, färg eller symbol (symbolerna
+                representerar specialkorten, SE SPECIALKORTENS FUNKTIONER).<br
+                /><br />
+                <strong>EXEMPEL</strong>: Om det ligger en röd sjua överst i
+                KASTA-högen måste du lägga ett rött kort ELLER en sjua av vilken
+                färg som helst. Alternativt kan du lägga ett Joker-kort (se
+                HÄNDELSEKORTENS FUNKTIONER).<br /><br /> Om du inte har ett kort
+                som matchar kortet i KASTA-högen måste du ta upp ett kort från DRA-högen.
+                Om du kan spela ut kortet från DRA-högen, kan du välja att lägga
+                det direkt. Annars går turen vidare till nästa person.<br /><br
+                /> Du kan välja att INTE lägga ett spelbart kort som du har på handen.
+                I så fall måste du dra ett kort från DRA-högen. Om det kortet är
+                spelbart, kan du lägga det direkt. Du får däremot inte lägga ut ett
+                kort från handen efter att du tagit upp ett kort.
+            </p>
+        </article>
+    </section>
+    <section class="article-explain-carts">
+        <article>
+            <div>
+                <h3>Specialkortens funktioner</h3>
+                <img
+                    src="images/uno-cards-2.webp"
+                    alt="borja-spela"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+                <p>
+                    <strong>Dra-två-kort</strong> – När du lägger det här kortet
+                    måste nästa spelare dra 2 kort och stå över sin tur. Kortet kan
+                    bara läggas ut på samma färg eller ett annat dra-två-kort. Om
+                    det är det första kortet som vänds upp från DRA-högen, gäller
+                    samma regler.
+                </p>
+            </div>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/uno-return.webp"
+                    alt="borja-spela"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+                <p>
+                    <strong>Vänd-kort</strong> – När du lägger det här kortet byter
+                    spelet riktgning. Om spelet går åt vänster byter ni håll åt höger
+                    och tvärtom. Kortet kan bara läggas på samma färg eller ett annat
+                    vänd-kort. Om det är det första kortet som vänds upp från DRA-högen,
+                    börjar den som ger och sedan går spelet motsols istället för
+                    medsols.
+                </p>
+            </div>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/block-cards.webp"
+                    alt="block-cards"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+            <p>
+                <strong>Hoppa-över-kort</strong> – När du lägger det här kortet förlorar
+                nästa spelare sin tur och turen går över till nästa spelare på tur.
+                Kortet kan bara läggas på samma färg eller ett annat hoppa-över-kort.
+                Om det är det första kortet som vänds upp från DRA-högen, hoppar
+                ni över spelaren till vänster om den som ger, och spelaren till vänster
+                om denna spelare inleder spelet.
+            </p>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/uno-colors.webp"
+                    alt="block-cards"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+            <p>
+                <strong>Färgvalskort (joker)</strong> – När du lägger det här koret
+                får du välja vilken färg spelet ska fortsätta med. Du kan välja vilken
+                färg som helst, inklusive den som spelades innan du lade färgvalskortet.
+                Du kan lägga ett färgvalskort när det är din tur, även om du har
+                andra kort som kan läggas ut. Om ett färgvalskort är det första kortet
+                som vänds upp från DRA-högen, väljer den som sitter till vänster
+                om givaren, vilken färg spelet ska fortsätta med.
+            </p>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/uno-cards-4.webp"
+                    alt="block-cards"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+            <p>
+                <strong>Dra-fyra-kort (joker)</strong> – När du lägger det här kortet
+                får du välja vilken färg spelet ska fortsätta med OCH nästa spelare
+                måste dra 4 kort från DRA-högen, och stå över sin tur. Med det finns
+                en hake! Du får bara lägga det här kortet om du INTE har något annat
+                kort på handen som matchar FÄRGEN i KASTA-högen. Du får lägga det
+                här om du har en matchande valör eller ett händelsekort. Om det här
+                är det första kortet som vänds upp, lägger ni tillbaka det och drar
+                ett nytt kort.
+            </p>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/move-cards.webp"
+                    alt="block-cards"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+            <p>
+                <strong>Blandakortet</strong> – Den spelare som lägger det här kortet
+                , får samla in ALLA kort från ALLA andra spelare. Spelaren blandar
+                alla korten och delar sedan ut dem till alla spelare och börjar dela
+                ut till den som sitter till vänster om sig. Alla kort ska delas ut.
+                Detta innebär att vissa spelare kommer att ha fler eller färre kort
+                än de hade innan. Spelet fortsätter sedan i samma riktning som innan
+                kortet lades ut. Kortet är även ett jokerkort, så den som lade ut
+                det väljer färgen för det fortsatta spelet. Om kortet är det första
+                i KASTA-högen, får spelaren till vänster om givaren välja färg för
+                det fortsatta spelet.
+            </p>
+        </article>
+        <article>
+            <div>
+                <img
+                    src="images/comodin-cards.webp"
+                    alt="block-cards"
+                    width="250"
+                    height="250"
+                    loading="lazy"
+                />
+            </div>
+            <p>
+                <strong>Individuella kort (joker)</strong> – Använd en blyertspenna
+                (HB) och skriv en ny regel på ett kort. Endast fantasin sätter gränser
+                (och dina medspelares medgivande). Innan spelet börjar, bör ni bestämma
+                hur många kort som ska tas med i spelet. Ni kan använda 1 eller alla
+                3 , det är upp till er. Detta är ett jokerkort, så du kan lägga ut
+                det när det är din tur, även om du har andra kort som kan läggas
+                ut. Du väljer även färgen, som spelet ska fortsätta med. Om kortet
+                är det första i KASTA-högen, får spelaren till vänster om givaren
+                välja färg för det fortsatta spelet.
+            </p>
+        </article>
+    </section>
+
+    <BannerG />
+
+    <style>
+        .article-explain-carts {
+            display: grid;
+            grid-template-columns: minmax(510px, 1fr);
+            gap: 2rem;
+            background-color: #fff;
+            padding: 2rem;
+        }
+
+        h2 {
+            color: black;
+        }
+    </style>
 </Layout>
