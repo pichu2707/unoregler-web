@@ -1,5 +1,0 @@
-{
-	"dependencies": {
-		"@astrojs/ts-plugin": "^1.10.6"
-	}
-}
