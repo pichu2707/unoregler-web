@@ -2,43 +2,50 @@
 import "@/styles/globals.css";
 ---
 
-<h1>Uno Regler</h1>
-<p>
-    Varmt välkommen till unoregler.com! Vi har gjort det betydligt lättare att
-    läsa och förstå Uno reglerna än de du får med i paketet. Du kan komma igång
-    på en gång med vår snabbguide: <a href="">hur man spelar Uno</a> där vi går igenom
-    spelet steg för steg eller så kan du läsa de <a href=""
-        >officiella Uno reglerna</a
-    > längre ner. Vill du istället spela Uno online kan du göra det här: <a
-        href="">Spela Uno Online</a
-    >. Navigera snabbt genom att klicka på något av våra Unokort:
-</p>
-<div class="carts">
-    <div class="cart cart-red">
-        <h2>SNABBGUIDE</h2>
-        <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
+<section>
+    <h1>Uno Regler</h1>
+    <p>
+        Varmt välkommen till unoregler.com! Vi har gjort det betydligt lättare
+        att läsa och förstå Uno reglerna än de du får med i paketet. Du kan
+        komma igång på en gång med vår snabbguide: <a href=""
+            >hur man spelar Uno</a
+        > där vi går igenom spelet steg för steg eller så kan du läsa de <a
+            href="">officiella Uno reglerna</a
+        > längre ner. Vill du istället spela Uno online kan du göra det här: <a
+            href="">Spela Uno Online</a
+        >. Navigera snabbt genom att klicka på något av våra Unokort:
+    </p>
+    <div class="carts">
+        <div class="cart cart-red">
+            <h2>SNABBGUIDE</h2>
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
+        </div>
+        <div class="cart cart-blue">
+            <h2>OFFICIELLA</h2>
+            <p class="cart-parrafo">UNO REGLERNA</p>
+        </div>
+        <div class="cart cart-green">
+            <h2>UNO</h2>
+            <p class="cart-parrafo">VANLIGA FRÅGOR</p>
+        </div>
+        <div class="cart cart-yellow">
+            <h2>PDF MED</h2>
+            <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
+        </div>
     </div>
-    <div class="cart cart-blue">
-        <h2>OFFICIELLA</h2>
-        <p class="cart-parrafo">UNO REGLERNA</p>
-    </div>
-    <div class="cart cart-green">
-        <h2>UNO</h2>
-        <p class="cart-parrafo">VANLIGA FRÅGOR</p>
-    </div>
-    <div class="cart cart-yellow">
-        <h2>PDF MED</h2>
-        <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
-    </div>
-</div>
-<article>
     <div>
         <p class="av data-parrafo">Av: Uno Larsson</p>
         <p class="data-parrafo">Senast uppdaterad: 25/11/2025</p>
     </div>
-</article>
+</section>
 
 <style>
+    section {
+        background-color: #000;
+        margin: 0 auto;
+        padding: 40px 0;
+        gap: 0;
+    }
     p {
         color: #fff;
         margin: 0 auto;
@@ -58,7 +65,8 @@ import "@/styles/globals.css";
         line-height: 36px;
     }
 
-    .av {
+    .av,
+    .data-parrafo {
         text-align: center;
     }
 
@@ -66,7 +74,8 @@ import "@/styles/globals.css";
         color: #fff;
         font-size: 3rem;
         text-align: center;
-        margin-top: 20px;
+        margin: 0;
+        padding: 24px 0;
     }
 
     h2 {

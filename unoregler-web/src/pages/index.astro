@@ -270,7 +270,108 @@ const { title, description } = Astro.props;
             </p>
         </article>
     </section>
-
+    <Obs
+        img="images/Uno-Obs.webp"
+        content="Det går att sudda ut det som står på korten, så ni kan skriva nya regler varje gång ni spelar!"
+    />
+    <section class="article-explain-carts">
+        <h2>Användning av individuella kort</h2>
+        <p>
+            De nya reglerna på de individuella korten kan vara hur galna som
+            helst. Använd dem för att göra spelet snabbare, mer strategiskt
+            eller för att tvinga någon att göra något skojigt. Här följer några
+            idéer till nya regler.
+        </p>
+        <ol>
+            <li>
+                Nästa spelare måste ta upp kort tills spelaren får ett kort i en
+                viss färg.
+            </li>
+            <li>Alla måste lägga ut alla sina jokerkort.</li>
+            <li>
+                Om nästa spelare inte kan lägga ut ett kort, måste spelaren ta
+                TRE kort från DRA-högen.
+            </li>
+            <li>Spelaren som lägger ut kortet får lägga ut en gång till.</li>
+            <li>
+                Nästa spelare måste ta upp eller lägga ut kort tills spelaren
+                har 7 kort på handen.
+            </li>
+            <li>
+                Alla måste lägga ut eller ta upp kort tills de har exakt 3 kort.
+            </li>
+            <li>
+                Alla måste spela med öppna kort tills det återigen är spelarens
+                tur, som lade ut kortet.
+            </li>
+            <li>
+                Berätta ett skämt. Om ingen skrattar får spelaren ta upp 4 kort.
+                Om någon skrattar, får spelaren lägga ut alla utom 1 kort (glöm
+                inte att säga “UNO!”).
+            </li>
+            <li>
+                Nästa spelare får inte böja armbågarna förrän någon ropar
+                “UNO!”.
+            </li>
+            <li>
+                Nästa spelare måste gala som en tupp eller fega ur och dra 4
+                kort.
+            </li>
+        </ol>
+    </section>
+    <section class="article-explain-carts">
+        <img
+            src="images/img-roles/sv/cards/sa-avslutar-du-spelet.webp"
+            alt="sa avslutar du spelet"
+        />
+        <h2>Så avslutar du spelet</h2>
+        <p>
+            När du spelat ditt näst sista kort måste du ropa UNO (vilket betyder
+            “ett”) för att visa att du bara har ett kort kvar. Om du inte ropar
+            UNO och en annan spelare kommer på dig innan det är nästa spelares
+            tur, måste du dra två kort.<br /><br /> När en spelare inte har några
+            kort kvar är omgången slut. Man räknar ihop poängen (se POÄNGRÄKNING)
+            och bröjar om från början.<br /><br /> Om det sista kortet som läggs
+            i en omgång är ett dra-två-kort eller dra-fyra-kort, måste nästa spelare
+            dra två respektive fyra kort. Dessa kort räknas med när man räknar poäng.<br
+            /><br /> Om ingen spelare har blivit av med alla sina kort när DRA-högen
+            är tom, blandas KASTA-högen igen och spelet fortsätter.
+        </p>
+        <img src="images/img-roles/sv/cards/Uno-regler.webp" alt="uno-regler" />
+    </section>
+    <article>
+        <h2>Poängräkning</h2>
+        <p>
+            Den spelare som först blir av med sina kort, får poäng för de kort
+            som motståndarna har kvar enligt nedan:
+        </p>
+        <ul>
+            <li>
+                <strong>Samtliga sifferkort (0 – 9):</strong> värdet på kortet
+            </li>
+            <li><strong>Dra-två-kort:</strong> 20 poäng</li>
+            <li><strong>Vänd-kort:</strong> 20 poäng</li>
+            <li><strong>Hoppa-över-kort:</strong> 20 poäng</li>
+            <li><strong>Färgvalskort:</strong> (joker) 50 poäng</li>
+            <li><strong>Dra-fyra-kort:</strong> (joker) 50 poäng</li>
+            <li><strong>Blandakort:</strong> 40 poäng</li>
+            <li><strong>Individuella kort:</strong> 40 poäng</li>
+        </ul>
+        <p>Om ingen spelare har fått 500 poäng, blandar ni och spelar igen.</p>
+    </article>
+    <article>
+        <h2>Så här vinner man spelet</h2>
+        <p>VINNARE är den spelare som först uppnår 500 poäng.</p>
+        <h2>Alternativt sätt att räkna poäng och vinna</h2>
+        <p>
+            Man kan även räkna poäng genom att räkna ihop respektive spelares
+            poäng efter varje runda. När en spelare uppnått 500 poäng, vinner
+            den spelare som har lägst poäng.
+        </p>
+    </article>
+    <div class="carta-roja">
+        <h2>GRATISGÅVOR HÄR</h2>
+    </div>
     <BannerG />
 
     <style>
@@ -284,6 +385,22 @@ const { title, description } = Astro.props;
 
         h2 {
             color: black;
+        }
+
+        .carta-roja {
+            max-width: 350px;
+            max-height: 150px;
+            background-image: url("/images/carta-roja.webp");
+        }
+
+        .cart-red p.cart-parrafo {
+            color: var(--red-color);
+            font-size: 1.1rem;
+            font-weight: 800;
+            font-family: "Lato", sans-serif;
+            margin: 0;
+            line-height: 1.5rem;
+            width: 130px;
         }
     </style>
 </Layout>
