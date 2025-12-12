@@ -1,131 +1,173 @@
 ---
 import "@/styles/globals.css";
+import "@/styles/boton.css";
+
+interface Props {
+    data?: {
+        title: string;
+        subtitle: string;
+        features: string[];
+        rating?: string;
+        link?: string;
+    }[];
+}
+
+const defaultData: NonNullable<Props["data"]> = [
+    {
+        title: "BÄST MGA CASINON",
+        subtitle: "MGA CASINON TOPPLISTA",
+        features: [
+            "100% Skattefritt",
+            "Massa bonusar",
+            "Spela utan svensk licens",
+        ],
+    },
+    {
+        title: "BÄST BONUSAR",
+        subtitle: "BÄST & STÖRST BONUSAR",
+        features: [
+            "Sidor med bäst bonusar",
+            "Bonusar, Cashback & Freespins m.m.",
+            "De bästa sidorna i EU",
+        ],
+    },
+    {
+        title: "NYA MGA CASINON",
+        subtitle: "NYA MGA CASINON",
+        features: [
+            "Spela på nya casinon",
+            "Nya bonusar och spins",
+            "Instant banking",
+        ],
+    },
+    {
+        title: "SPELA TROTS SPELAPAUS",
+        subtitle: "CASINO UTAN SPELPAUS SKATTEFRITT",
+        features: [
+            "Casino utan Spelpaus",
+            "Inga begränsningar",
+            "MGA casino skattefritt",
+        ],
+    },
+    {
+        title: "ALLA MGA CASINON",
+        subtitle: "ALLA MGA CASINON",
+        features: [
+            "MGA casino utan svensk licens",
+            "Enormt utbud av sidor",
+            "Spela skattefritt utan Spelpaus",
+        ],
+    },
+];
+
+const { data = defaultData } = Astro.props;
 ---
 
 <section class="toplist-casino">
-    <div class="casino-row-container">
-        <div class="toplist-casino-color">
-            <h3>BÄST MGA CASINON</h3>
-        </div>
-        <div class="toplist-casino-mga">
-            <p>MGA CASINON TOPPLISTA</p>
-        </div>
-        <div class="toplist-casino-list">
-            <ul class="checklist">
-                <li>100% Skattefritt</li>
-                <li>Massa bonusar</li>
-                <li>Spela utan svensk licens</li>
-            </ul>
-        </div>
-        <div class="toplist-casino-rate">
-            <p>5.0</p>
-            <p>★★★★★</p>
-        </div>
-        <div class="toplist-casino-btn">
-            <a href="https://toptaxfreecasinos.com/" class="btn-casino"
-                >&#10003; SPELAR HÄR</a
-            >
-        </div>
-    </div>
-    <div class="casino-row-container">
-        <div class="toplist-casino-color">
-            <h3>BÄST BONUSAR</h3>
-        </div>
-        <div class="toplist-casino-mga">
-            <p>BÄST & STÖRST BONUSAR</p>
-        </div>
-        <div class="toplist-casino-list">
-            <ul class="checklist">
-                <li>Sidor med bäst bonusar</li>
-                <li>Bonusar, Cashback & Freespins m.m.</li>
-                <li>De bästa sidorna i EU</li>
-            </ul>
-        </div>
-        <div class="toplist-casino-rate">
-            <p>5.0</p>
-            <p>★★★★★</p>
-        </div>
-        <div class="toplist-casino-btn">
-            <a href="https://toptaxfreecasinos.com/" class="btn-casino"
-                >&#10003; SPELAR HÄR</a
-            >
-        </div>
-    </div>
-    <div class="casino-row-container">
-        <div class="toplist-casino-color">
-            <h3>NYA MGA CASINON</h3>
-        </div>
-        <div class="toplist-casino-mga">
-            <p>NYA MGA CASINON</p>
-        </div>
-        <div class="toplist-casino-list">
-            <ul class="checklist">
-                <li>Spela på nya casinon</li>
-                <li>Nya bonusar och spins</li>
-                <li>Instant banking</li>
-            </ul>
-        </div>
-        <div class="toplist-casino-rate">
-            <p>5.0</p>
-            <p>★★★★★</p>
-        </div>
-        <div class="toplist-casino-btn">
-            <a href="https://toptaxfreecasinos.com/" class="btn-casino"
-                >&#10003; SPELAR HÄR</a
-            >
-        </div>
-    </div>
-    <div class="casino-row-container">
-        <div class="toplist-casino-color">
-            <h3>SPELA TROTS SPELAPAUS</h3>
-        </div>
-        <div class="toplist-casino-mga">
-            <p>CASINO UTAN SPELPAUS SKATTEFRITT</p>
-        </div>
-        <div class="toplist-casino-list">
-            <ul class="checklist">
-                <li>Casino utan Spelpaus</li>
-                <li>Inga begränsningar</li>
-                <li>MGA casino skattefritt</li>
-            </ul>
-        </div>
-        <div class="toplist-casino-rate">
-            <p>5.0</p>
-            <p>★★★★★</p>
-        </div>
-        <div class="toplist-casino-btn">
-            <a href="https://toptaxfreecasinos.com/" class="btn-casino"
-                >&#10003; SPELAR HÄR</a
-            >
-        </div>
-    </div>
-    <div class="casino-row-container">
-        <div class="toplist-casino-color">
-            <h3>ALLA MGA CASINON</h3>
-        </div>
-        <div class="toplist-casino-mga">
-            <p>ALLA MGA CASINON</p>
-        </div>
-        <div class="toplist-casino-list">
-            <ul class="checklist">
-                <li>MGA casino utan svensk licens</li>
-                <li>Enormt utbud av sidor</li>
-                <li>Spela skattefritt utan Spelpaus</li>
-            </ul>
-        </div>
-        <div class="toplist-casino-rate">
-            <p>5.0</p>
-            <p>★★★★★</p>
-        </div>
-        <div class="toplist-casino-btn">
-            <a href="https://toptaxfreecasinos.com/" class="btn-casino"
-                >&#10003; SPELAR HÄR</a
-            >
-        </div>
-    </div>
+    {
+        data.map((item) => (
+            <div class="casino-row-container">
+                <div class="toplist-casino-color">
+                    <h3>{item.title}</h3>
+                </div>
+                <div class="toplist-casino-mga">
+                    <p class="toplist-casino-mga-text">{item.subtitle}</p>
+                </div>
+                <div class="toplist-casino-list">
+                    <ul class="checklist">
+                        {item.features.map((feature) => (
+                            <li>{feature}</li>
+                        ))}
+                    </ul>
+                </div>
+                <div class="toplist-casino-rate">
+                    <p>{item.rating || "5.0"}</p>
+                    <p class="rate-starts">★★★★★</p>
+                </div>
+                <div class="toplist-casino-btn">
+                    <a
+                        href={item.link || "https://toptaxfreecasinos.com/"}
+                        class="btn-casino"
+                    >
+                        &#10003; SPELAR HÄR
+                    </a>
+                </div>
+            </div>
+        ))
+    }
 </section>
 
 <style>
+    body {
+        background: #000;
+        justify-items: center;
+    }
+    .toplist-casino {
+        display: grid;
+        width: 1080px;
+        gap: 20px;
+    }
+    .casino-row-container {
+        background: #fff;
+        border-radius: 25px;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(150px, 1fr));
+    }
+
+    .toplist-casino-color {
+        /* Base color removed, handled by nth-child below */
+        color: white;
+        border-radius: 25px 0 0 25px;
+        align-content: center;
+        justify-items: center;
+        display: grid;
+        padding: 5px;
+    }
+
+    .toplist-casino-color h3 {
+        margin: 0;
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    /* Cyclic Colors: Red, Blue, Green, Yellow */
+    .casino-row-container:nth-child(4n + 1) .toplist-casino-color {
+        background-color: var(--red-color);
+    }
+    .casino-row-container:nth-child(4n + 2) .toplist-casino-color {
+        background-color: var(--blue-color);
+    }
+    .casino-row-container:nth-child(4n + 3) .toplist-casino-color {
+        background-color: var(--green-color);
+    }
+    .casino-row-container:nth-child(4n + 4) .toplist-casino-color {
+        background-color: var(--yellow-color);
+    }
+
+    .toplist-casino-mga {
+        align-content: center;
+        justify-items: center;
+        line-height: 29px;
+    }
+
+    .toplist-casino-mga p {
+        font-size: 1.8rem;
+        font-weight: 900;
+        margin: 12px;
+    }
+
+    .toplist-casino-list {
+        position: relative;
+        border-left: 1px solid #2b5094;
+        border-right: 1px solid #2b5094;
+        align-content: center;
+        height: 120px;
+    }
+
+    .toplist-casino-list ul {
+        margin-left: 10px;
+        color: #2b5094;
+    }
     .checklist {
         list-style-type: none;
         padding-left: 0;
@@ -138,7 +180,18 @@ import "@/styles/globals.css";
         margin-right: 10px;
     }
 
-    li {
-        color: #2b5094;
+    .toplist-casino-rate p {
+        line-height: 20px;
+        text-align: center;
+        font-weight: 900;
+    }
+    .rate-starts {
+        color: #efb810;
+        font-size: 1.5rem;
+    }
+
+    .toplist-casino-btn {
+        align-content: center;
+        justify-items: center;
     }
 </style>
