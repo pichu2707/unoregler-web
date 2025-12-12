@@ -1,0 +1,170 @@
+---
+import "@/styles/globals.css";
+---
+
+<section class="banner">
+    <div class="img-container">
+        <img
+            height="auto"
+            class="img-oficiella"
+            src="/images/faq-bannerg.webp"
+            alt="Officiella Unoregler"
+            loading="lazy"
+            width="510"
+            height="510"
+        />
+    </div>
+    <div class="text-container">
+        <h2>Uno Regler PDF</h2>
+        <p>
+            Här nedan hittar du de officiella reglerna för Uno som du fick med
+            dig när du köpte spelet. Uno är ett tidlöst spel och som med alla
+            andra familjespel är det lätt hänt att du tappar bort reglerna.<br
+            /><br /> Speciellt om du spelar då och då eller är på resande fot. Det
+            är därför vi har skapat en PDF du antingen kan skriva ut eller spara
+            ner till datorn, mobilen eller surfplattan. På. så sätt har du alltid
+            Uno reglerna tillgängliga ett klick bort. Perfekt när du inte har en
+            internetanslutning tillgänglig!<br /><br />Vill du istället läsa
+            reglerna online kan du klicka här: <a
+                href="https://unoregler.com/#officiella-uno-regler"
+                >Officiella Uno Regler</a
+            >. Missa inte heller vår kom igång guide: <a
+                href="https://unoregler.com/#hur-spelar-man-uno"
+                >Hur spelar man Uno?
+            </a>.
+        </p>
+    </div>
+</section>
+
+<style>
+    section {
+        background-color: var(--yellow-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 4rem;
+        gap: 4rem;
+    }
+
+    h2 {
+        align-self: baseline;
+        margin: 0 0 20px 0;
+    }
+
+    a {
+        color: var(--red-color);
+    }
+    .img-container {
+        display: flex;
+        flex-direction: column;
+        background-color: #f8f8f8;
+        border-radius: 25px;
+        align-items: center;
+    }
+
+    .text-container {
+        display: flex;
+        flex-direction: column;
+        color: white;
+        width: 31rem;
+        line-height: 1.2;
+    }
+
+    .title-banner,
+    .subtext-banner {
+        color: #d72500;
+        font-weight: bold;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    .title-banner {
+        font-size: 4rem;
+    }
+
+    .subtext-banner {
+        font-size: 2rem;
+    }
+
+    @media (min-width: 769px) and (max-width: 1200px) {
+        section {
+            display: flex;
+            flex-direction: column;
+            padding: 4rem;
+            gap: 4rem;
+        }
+        .img-container {
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f8f8;
+            border-radius: 25px;
+            align-items: center;
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            width: 31rem;
+            line-height: 1.2;
+        }
+
+        .title-banner,
+        .subtext-banner {
+            color: #d72500;
+            font-weight: bold;
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        .title-banner {
+            font-size: 4rem;
+        }
+
+        .subtext-banner {
+            font-size: 2rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        section {
+            display: flex;
+            flex-direction: column;
+            padding: 4rem;
+            gap: 4rem;
+        }
+
+        .img-container {
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f8f8;
+            border-radius: 25px;
+            align-items: center;
+            padding: 1.5rem;
+            gap: 1rem;
+            width: 100%;
+        }
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            width: 100%;
+            line-height: 1;
+        }
+
+        .title-banner,
+        .subtext-banner {
+            color: #d72500;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        .title-banner {
+            font-size: 3rem;
+        }
+
+        .subtext-banner {
+            font-size: 1.5rem;
+        }
+    }
+</style>

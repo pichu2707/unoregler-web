@@ -23,30 +23,31 @@ export const ui = {
         title: "Unoregler"
     },
     en: {
-
+        title: "Unoregler"
     },
     es: {
-
+        title: "Unoregler"
     },
     de: {
-
+        title: "Unoregler"
     },
     fr: {
-
+        title: "Unoregler"
     },
     pt: {
-
+        title: "Unoregler"
     },
     br: {
-
+        title: "Unoregler"
     },
     it: {
-
+        title: "Unoregler"
     },
     nl: {
-
+        title: "Unoregler"
     },
     gr: {
+        title: "Unoregler"
 
     }
 }

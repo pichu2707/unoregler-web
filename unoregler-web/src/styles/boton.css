@@ -1,0 +1,10 @@
+.btn-play-uno-pdf {
+    display: inline-block;
+    padding: 1rem;
+    background-color: var(--red-color);
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
