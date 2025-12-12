@@ -7,6 +7,8 @@
 
 body {
   margin: 0 auto;
+  background-color: #fff;
+
 }
 
 font {
@@ -24,8 +26,8 @@ h1 {
 }
 
 h2 {
-  color: white;
   font-size: 2.5rem;
+  text-align: center;
 }
 
 p {
@@ -33,7 +35,6 @@ p {
   font-style: italic;
   font-size: 1.15rem;
   line-height: 2rem;
-  text-align: justify;
   max-width: 1080px;
 }
 
