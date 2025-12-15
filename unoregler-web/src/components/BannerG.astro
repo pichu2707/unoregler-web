@@ -13,11 +13,11 @@ interface Props {
 
 const { image, title, alt, text, width, height } = Astro.props;
 ---
-<section>
-<div>
+<section class="banner">
+    <div class="img-container">
     <img src={ image } alt={ alt } width={ width } height={ height } />
 </div>
-<div>
+<div class="text-container">
     <h2>{ title }</h2><br />
     <p set:html={ text }></p>
 </section>
@@ -34,7 +34,16 @@ const { image, title, alt, text, width, height } = Astro.props;
 
     h2 {
         align-self: baseline;
-        margin: 0 0 20px 0;
+        margin: 0 0 0 0;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    img {
+        width: 30rem;
+        height: auto;
     }
 
     a {
@@ -46,6 +55,7 @@ const { image, title, alt, text, width, height } = Astro.props;
         background-color: #f8f8f8;
         border-radius: 25px;
         align-items: center;
+        width: 30rem;
     }
 
     .text-container {
@@ -54,22 +64,6 @@ const { image, title, alt, text, width, height } = Astro.props;
         color: white;
         width: 31rem;
         line-height: 1.2;
-    }
-
-    .title-banner,
-    .subtext-banner {
-        color: #d72500;
-        font-weight: bold;
-        line-height: 1.2;
-        margin: 0;
-    }
-
-    .title-banner {
-        font-size: 4rem;
-    }
-
-    .subtext-banner {
-        font-size: 2rem;
     }
 
     @media (min-width: 769px) and (max-width: 1200px) {

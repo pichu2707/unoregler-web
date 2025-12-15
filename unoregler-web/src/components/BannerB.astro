@@ -16,46 +16,12 @@ const { image, title, alt, text, width, height } = Astro.props;
 <section class="banner">
     <div class="img-container">
         <img src={ image } alt={ alt } width={ width } height={ height } />
-        </p>
     </div>
     <div class="text-container">
         <h2>{ title }</h2><br />
         <p set:html={ text }></p>
     </div>
 </section>
-<!-- <section class="banner">
-    <div class="img-container">
-        <img
-            height="auto"
-            class="img-oficiella"
-            src="/images/unoregler.com-logo.webp"
-            alt="Officiella Unoregler"
-            loading="lazy"
-        />
-        <p class="title-banner">OFFICIELLA<br />UNOREGLER</p>
-        <p class="subtext-banner">
-            REGLERNA SOM DU FICK<br />MED NÄR DU KÖPER UNO
-        </p>
-    </div>
-    <div class="text-container">
-        <h2>Officiella Uno Regle</h2>
-        <p>
-            Här nedan hittar du de officiella Uno reglerna som du hittar i
-            paketet när du köper Uno. Perfekt för dig som inte har reglerna till
-            hands och undrar över något. Letar du efter svar på en specifik
-            fråga kanske du hittar den i vår <a
-                href="https://unoregler.com/#uno-regler-faq">FAQ</a
-            >.<br /><br /> Om du har en äldre verision av Uno kanske du saknar det
-            relativt nya blandakortet och de individuella korten. Om du gör det så
-            kan du bara strunta i de delar som beskriver dessa kort.<br /><br />
-            Du vet att du även hittar en överskådlig och snygg <a href=""
-                >Uno regler PDF</a
-            > längst ner på sidan? Den kan du spara ner till mobilen eller skriva
-            ut så har du alltid Uno reglerna nära till hands. Detta är extra bra om
-            du är på resande fot!
-        </p>
-    </div>
-</section> -->
 
 <style>
     section {

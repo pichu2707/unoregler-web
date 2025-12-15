@@ -1,38 +1,25 @@
 ---
 import "@/styles/globals.css";
----
 
-<section class="banner">
-    <div class="img-container">
-        <img
-            height="auto"
-            class="img-oficiella"
-            src="/images/faq-bannerg.webp"
-            alt="Officiella Unoregler"
-            loading="lazy"
-            width="510"
-            height="510"
-        />
+interface Props {
+    image: string;
+    title: string;
+    alt?: string;
+    text?: string;
+    width?: string | number;
+    height?: string | number;
+    loading?: "eager" | "lazy";
+}
+
+const { image, title, alt, text, width, height, loading } = Astro.props;
+---
+<section>
+    <div>
+        <img src={image} alt={alt} width={width} height={height} loading={loading} />
     </div>
-    <div class="text-container">
-        <h2>Uno Regler PDF</h2>
-        <p>
-            Här nedan hittar du de officiella reglerna för Uno som du fick med
-            dig när du köpte spelet. Uno är ett tidlöst spel och som med alla
-            andra familjespel är det lätt hänt att du tappar bort reglerna.<br
-            /><br /> Speciellt om du spelar då och då eller är på resande fot. Det
-            är därför vi har skapat en PDF du antingen kan skriva ut eller spara
-            ner till datorn, mobilen eller surfplattan. På. så sätt har du alltid
-            Uno reglerna tillgängliga ett klick bort. Perfekt när du inte har en
-            internetanslutning tillgänglig!<br /><br />Vill du istället läsa
-            reglerna online kan du klicka här: <a
-                href="https://unoregler.com/#officiella-uno-regler"
-                >Officiella Uno Regler</a
-            >. Missa inte heller vår kom igång guide: <a
-                href="https://unoregler.com/#hur-spelar-man-uno"
-                >Hur spelar man Uno?
-            </a>.
-        </p>
+    <div>
+        <h2>{title}</h2><br />
+        <p set:html={text}></p>
     </div>
 </section>
 

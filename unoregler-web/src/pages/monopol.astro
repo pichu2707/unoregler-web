@@ -1,5 +1,6 @@
 ---
 import BannerB from "@/components/BannerB.astro"
+import BannerG from "@/components/BannerG.astro"
 import BannerR from "@/components/BannerR.astro"
 import Navbar from "@/components/Navbar.astro"
 import Layout from "@/layouts/Layout.astro"
@@ -213,12 +214,309 @@ text=`<p>Har du en äldre version av Monopol hemma och vill spela enligt de regl
 <p>I denna sektion går vi igenom de gamla Monopol reglerna, inklusive hur mycket pengar varje spelare fick från början, skillnader i fastighetsauktioner och andra regler som fanns i äldre versioner.</p><br />
 
 <p>Perfekt för dig som vill återuppleva känslan av att spela Monopol som förr i tiden!</p>`
-image="images/img-roles/sv/cards/Monopol-Regler-gamla-orginal.webp" alt="Monopol Regler Gamla"
+image="images/img-roles/sv/monopol/Monopol-Regler-gamla-orginal.webp" alt="Monopol Regler Gamla"
 loading="lazy"
 width="30rem"
 height="auto"
 />
+<article class="article-body">
 
+    <h2>Så här spelar du</h2>
+    
+      <h3>Hur vinner jag?</h3>
+      <p>Du vinner om du är den enda spelaren kvar i spelet sedan alla andra har gått i konkurs.</p>
+    
+      <p>Det gör du genom att:</p>
+      <ul>
+        <li>Köpa egendom och ta betalt från andra spelare som hamnar på din egendom.</li>
+        <li>Skaffa grupper med egendomar för att höja hyran. Sedan kan du bygga hus och hotell på dem och öka intäkterna markant.</li>
+      </ul>
+    
+      <h3>Vem börjar?</h3>
+      <p>Spelarna kastar de två vita tärningarna. Den som slår högst siffra får börja.</p>
+    
+      <h3>När det är din tur</h3>
+      <ol>
+        <li>Kasta de två vita tärningarna.</li>
+        <li>Flytta din spelpjäs medurs runt spelplanen det antal steg som tärningarna visar.</li>
+        <li>Beroende på var du hamnar måste du göra vissa saker.</li>
+        <li>Om du gick till eller förbi platsen <strong>GÅ</strong> inkasserar du 4.000 från banken.</li>
+        <li>Om du slog lika får du slå om och flytta en gång till.</li>
+        <li>Om du slår lika tre gånger i rad måste du gå i fängelse.</li>
+        <li>Lämna tärningarna till spelaren till vänster om dig.</li>
+      </ol>
+    
+      <h3>Hjälp! Jag har skulder!</h3>
+      <p>Om du är skyldig banken eller en annan spelare mer pengar än du har kan du försöka skaffa pengar genom att sälja byggnader och/eller inteckna egendomar.</p>
+      <p>Om du ändå är skyldig mer pengar än du har, har du gått i <strong>konkurs</strong> och är ute ur spelet.</p>
+    
+      <ul>
+        <li>Betala den summa pengar som du kan skaffa fram.</li>
+        <li>Är du skyldig en annan spelare pengar överlämnar du alla intecknade egendomar och eventuella <em>Du slipper ut ur fängelset gratis</em>-kort.</li>
+        <li>Är du skyldig banken pengar lämnas egendomarna till banken och auktioneras ut.</li>
+      </ul>
+    
+      <h3>Var hamnade du?</h3>
+    
+      <h4>1. På en ledig egendom</h4>
+      <p>Det finns tre slags egendomar:</p>
+      <ul>
+        <li>Tomter</li>
+        <li>Transportplatser</li>
+        <li>Statliga verk</li>
+      </ul>
+      <p>Du kan köpa egendomen till priset som anges på spelplanen eller låta den auktioneras ut.</p>
+    
+      <h4>2. En egendom som ägs av en annan spelare</h4>
+      <p>Du betalar hyra enligt lagfartskortet, om egendomen inte är intecknad.</p>
+      <p><strong>Viktigt:</strong> Ägaren måste begära hyran innan nästa spelare slår tärningarna.</p>
+    
+      <h5>Transportplatser</h5>
+      <ul>
+        <li>1 transportplats: 25</li>
+        <li>2 transportplatser: 50</li>
+        <li>3 transportplatser: 100</li>
+        <li>4 transportplatser: 200</li>
+      </ul>
+    
+      <h5>Statliga verk</h5>
+      <p>Slå tärningarna och multiplicera resultatet med 4. Om ägaren har båda, multiplicera med 10.</p>
+    
+      <h3>Vänta inte på tärningarna!</h3>
+      <ul>
+        <li>Inkassera hyra</li>
+        <li>Delta i auktioner</li>
+        <li>Bygga hus och hotell</li>
+        <li>Sälja byggnader</li>
+        <li>Inteckna egendomar</li>
+        <li>Göra affärer</li>
+      </ul>
+    
+      <h3>Chans eller Allmänning</h3>
+      <p>Ta det översta kortet, följ instruktionerna och lägg det underst i högen.</p>
+    
+      <h3>Fängelse</h3>
+      <p>Om du skickas i fängelse inkasserar du inte pengar för att passera GÅ.</p>
+    
+      <h4>Så kommer du ut ur fängelset</h4>
+      <ul>
+        <li>Betala M50</li>
+        <li>Använd ett <em>Du slipper ut ur fängelset gratis</em>-kort</li>
+        <li>Vänta tre rundor och slå lika</li>
+      </ul>
+    
+      <h3>Förberedelser</h3>
+      <h4>Bankiren</h4>
+      <p>Bankiren sköter banken, auktioner och ska hålla bankens pengar åtskilda från sina egna.</p>
+    
+      <h4>Banken</h4>
+      <ul>
+        <li>Hantera pengar och lagfarter</li>
+        <li>Inkassera skatter</li>
+        <li>Sälja och auktionera egendomar</li>
+        <li>Sälja hus och hotell</li>
+      </ul>
+    
+      <h3>Vill du spela snabbt?</h3>
+      <p>Snabbtärningen gör spelet snabbare och introducerar extra regler.</p>
+    
+      <h3>Spela rätt!</h3>
+      <p>Följ de officiella reglerna för att undvika onödigt långa spel och missförstånd.</p>
+    
+      <p>Där har ni de gamla Monopol-reglerna, presenterade i sin helhet.</p>
+</article>
+<BannerG 
+title="Vår Guide till alla Monopol Regler"
+text=`<p>Vill du lära dig allt om Monopol regler, både gamla och nya? Då är detta den ultimata guiden för dig!</p><br />
+
+<p>Här går vi igenom spelets alla aspekter – från grundläggande regler och strategier till vanliga husregler och variationer. Vi jämför även gamla och nya Monopol regler, så att du kan spela exakt som du vill.</p><br />
+
+Oavsett om du är nybörjare eller en erfaren spelare kommer denna guide att hjälpa dig att förstå spelet bättre och bli en mästare på Monopol!</p>` 
+image="images/img-roles/sv/monopol/Monopol-regler-guide.webp" alt="Monopol Regler Guide"
+loading="lazy"
+width="30rem"
+height="auto"
+/>
+<article class="article-body">
+ <h2>Monopols Popularitet i Sverige</h2>
+  <p>Monopol har funnits i Sverige i decennier och är ett av de mest spelade sällskapsspelen i landet. Det svenska Monopol-brädet innehåller klassiska gator som Norrmalmstorg och Drottninggatan, vilket gör spelet extra roligt för svenska spelare. Dessutom finns det flera specialversioner, inklusive Monopol Sverige, Monopol Disney och Monopol Europa, som har bidragit till spelets popularitet.</p>
+
+  <h2>Syftet med Guiden</h2>
+  <p>Den här guiden är skapad för att ge dig den mest omfattande och detaljerade informationen om Monopol regler. Vi täcker allt från grundläggande regler till strategier och specialversioner av spelet. Oavsett om du är nybörjare eller en erfaren spelare kommer du att hitta värdefulla tips och information här.</p>
+
+  <h2>Snabb Sammanfattning av Spelet</h2>
+  <ul>
+    <li>Varje spelare börjar med en viss summa pengar.</li>
+    <li>Spelarna turas om att kasta tärningarna och flytta sina pjäser runt brädet.</li>
+    <li>Landar du på en fastighet utan ägare kan du köpa den.</li>
+    <li>Landar du på en fastighet som ägs av en annan spelare måste du betala hyra.</li>
+    <li>Genom att samla på dig fastigheter i samma färggrupp kan du bygga hus och hotell.</li>
+    <li>Om en spelare inte kan betala sina skulder blir den bankrutt och får lämna spelet.</li>
+    <li>Spelet slutar när alla utom en spelare har gått i konkurs.</li>
+  </ul>
+
+  <p>Nu är du redo att dyka djupare in i detaljerna och lära dig grunden för alla viktiga Monopol regler!</p>
+</article>
+<div>
+    <img src="images/img-roles/sv/monopol/Grundlaggande-Monopol-Regler-spelplan.webp" alt="Monopol Grundläggande Regler" loading="lazy" width="45%" height="auto"/>
+</div>
+<article class="article-body">
+<h2>Grundläggande Monopol Regler</h2>
+  <p>Här nedanför kommer vi gå igenom hur du spelar Monopol steg-för-steg. Denna guide är gjord för dig som vill lära dig att spela spelet på ett enkelt sätt. Även om du hittar de officiella reglerna ovan så kan det vara bättre att få dem förklarade på ett annat sätt för att lättare förstå. Så låt oss ta en titt tillsammans.</p>
+
+  <h3>Vad går Monopol ut på?</h3>
+  <p>Monopol är ett ekonomiskt strategispel där spelarna köper, säljer och hyr ut fastigheter i syfte att bli den sista spelaren kvar med pengar. Målet är att skapa monopol genom att äga hela färggrupper, bygga hus och hotell, samt tvinga motspelarna i konkurs.</p>
+
+  <h3>Hur man vinner Monopol</h3>
+  <ul>
+    <li>Den sista spelaren som har pengar och fastigheter kvar vinner spelet.</li>
+    <li>Övriga spelare går i konkurs när de inte längre kan betala sina skulder.</li>
+    <li>Strategiska köp och investeringar avgör spelets gång – rätt fastigheter och tidig utveckling kan ge en avgörande fördel.</li>
+  </ul>
+
+  <h3>Spelkomponenter</h3>
+  <p>För att spela Monopol behövs följande komponenter:</p>
+  <ul>
+    <li><strong>Spelbräde</strong> – Innehåller gator, specialrutor och hörnrutor som GÅ, Fängelse och Fri Parkering.</li>
+    <li><strong>Spelpjäser</strong> – Varje spelare väljer en pjäs att flytta runt brädet.</li>
+    <li><strong>Tärningar</strong> – Två sexsidiga tärningar avgör hur långt varje spelare får gå per tur.</li>
+    <li><strong>Fastighetskort</strong> – Visar pris, hyra och byggkostnader för varje fastighet.</li>
+    <li><strong>Chans- och Allmänning-kort</strong> – Slumpmässiga händelser som kan ge eller kosta pengar.</li>
+    <li><strong>Monopolpengar</strong> – Används för att köpa fastigheter, betala hyra och investera i byggnader.</li>
+    <li><strong>Hus och hotell</strong> – Ökar hyrorna på fastigheter och ger större inkomst.</li>
+    <li><strong>Bank</strong> – Hanterar pengar, fastigheter och lån. Banken är en neutral part i spelet.</li>
+  </ul>
+
+  <h3>Olika versioner av Monopol</h3>
+  <p>Det finns flera versioner av Monopol som skiljer sig i regler och design:</p>
+  <ul>
+    <li><strong>Klassiskt Monopol</strong> – Standardversionen med de ursprungliga reglerna.</li>
+    <li><strong>Monopol Sverige</strong> – Svensk version med svenska städer och gator.</li>
+    <li><strong>Monopol Elektronisk Bank</strong> – Använder digitala kort istället för kontanter.</li>
+    <li><strong>Specialutgåvor</strong> – Exempelvis Disney Monopol, Monopol Europa och Monopol Fortnite.</li>
+  </ul>
+
+  <h3>Förberedelser inför spelet</h3>
+  <p>Innan du börjar spela måste du förbereda spelplanen.</p>
+
+  <h4>Hur många spelare kan delta?</h4>
+  <ul>
+    <li>Monopol kan spelas av 2–8 spelare.</li>
+    <li>3–5 spelare rekommenderas för bästa spelupplevelse.</li>
+  </ul>
+
+  <h4>Hur man delar ut pengar och fastighetskort</h4>
+  <ul>
+    <li>Varje spelare får en startsumma på 1500 enligt standardreglerna.</li>
+    <li>Banken delar ut pengar i följande valörer:</li>
+  </ul>
+  <ul>
+    <li>2 st 500-lappar</li>
+    <li>4 st 100-lappar</li>
+    <li>1 st 50-lapp</li>
+    <li>1 st 20-lapp</li>
+    <li>2 st 10-lappar</li>
+    <li>1 st 5-lapp</li>
+    <li>5 st 1-lappar</li>
+  </ul>
+  <p>Fastighetskort förblir i banken tills någon köper en fastighet.</p>
+
+  <h4>Regler för att starta spelet</h4>
+  <ol>
+    <li>Alla spelare väljer en pjäs och placerar den på rutan <strong>GÅ</strong>.</li>
+    <li>Bestäm vem som börjar genom att alla spelare slår tärningarna. Högsta slaget startar.</li>
+    <li>Spelet går medurs. Spelarna turas om att slå tärningarna och flytta sin pjäs.</li>
+    <li>Om en spelare landar på en fastighet kan de köpa den eller låta den gå till auktion.</li>
+    <li>Spelet fortsätter tills en spelare ensam står kvar med pengar och fastigheter.</li>
+  </ol>
+
+  <p>Nu när du vet hur spelet är uppbyggt och startas är det dags att gå vidare till reglerna för pengar, banken och hur ekonomin fungerar i Monopol.</p>
+</article>
+<section>
+    <img src="images/img-roles/sv/monopol/monopol-regler-pengar-sverige.webp" alt="Monopol Regler Pengar Sverige" loading="lazy" width="45%" height="auto"/>
+</section>
+<article class="article-body">
+     <h2>Monopol Regler för Pengar och Bank</h2>
+  <p>Banken är spelets ekonomiska centrum och hanterar pengar, fastigheter och transaktioner. Att förstå hur banken fungerar och hur du bäst hanterar dina pengar är avgörande för att lyckas i Monopol.</p>
+
+  <h3>Hur mycket pengar ska varje spelare få?</h3>
+  <p>Varje spelare börjar med en viss summa pengar, beroende på vilken version av Monopol som spelas.</p>
+
+  <h4>Standardregler (klassiskt Monopol)</h4>
+  <p>Varje spelare startar med 1500 enligt följande uppdelning:</p>
+  <ul>
+    <li>2 × 500</li>
+    <li>4 × 100</li>
+    <li>1 × 50</li>
+    <li>1 × 20</li>
+    <li>2 × 10</li>
+    <li>1 × 5</li>
+    <li>5 × 1</li>
+  </ul>
+
+  <p>Monopol regler pengar 500</p>
+  <p>I vissa husregler startar spelarna med 500 istället för 1500 för att förkorta spelet.</p>
+
+  <h3>Monopol regler pengar gamla vs. nya</h3>
+  <ul>
+    <li><strong>Gamla regler:</strong> Tidigare versioner av Monopol använde en annan valutaindelning och kunde ha olika startbelopp.</li>
+    <li><strong>Nya regler:</strong> Moderna versioner följer oftast 1500-regeln men kan variera beroende på utgåva.</li>
+  </ul>
+
+  <h3>Monopol elektronisk bank regler</h3>
+  <ul>
+    <li>Istället för kontanter används betalkort och en elektronisk bankterminal.</li>
+    <li>Alla transaktioner sköts digitalt, och spelarna har inga sedlar att hantera.</li>
+    <li>Pengar kan inte “försvinna” i spelet som vid fysisk hantering av sedlar.</li>
+  </ul>
+
+  <h3>Monopol kortläsare regler</h3>
+  <p>Vissa moderna versioner använder en kortläsare som skannar fastighetskort och betalkort och har lite unika regler även om grundreglerna är desamma.</p>
+
+  <h3>Banken och dess roll</h3>
+  <p>Banken är en neutral part i Monopol och hanterar följande:</p>
+  <ul>
+    <li>Delar ut startpengar till alla spelare.</li>
+    <li>Tar emot betalningar när spelare köper fastigheter eller betalar skatter.</li>
+    <li>Betalar ut belöningar, till exempel 200 när en spelare passerar “GÅ”.</li>
+    <li>Administrerar pantsättningar – spelare kan pantsätta fastigheter i banken för att få pengar.</li>
+    <li>Auktionerar fastigheter som ingen vill köpa direkt.</li>
+  </ul>
+  <p>Innan ni börjar spela väljer ni vem som är bank. Spelaren som är bank får givetvis även vara med och spela precis som alla andra!</p>
+
+  <h3>Hur spelare kan pantsätta fastigheter</h3>
+  <ul>
+    <li>En spelare kan pantsätta en fastighet till banken för att få pengar.</li>
+    <li>När en fastighet är pantsatt kan den inte samla in hyra.</li>
+    <li>Spelaren kan lösa tillbaka fastigheten genom att betala pantsättningssumman plus ränta.</li>
+  </ul>
+
+  <h3>Hur man tjänar pengar i Monopol</h3>
+  <p>Att tjäna pengar är nyckeln till att överleva och dominera spelet. Genom att ta hyra, sälja fastigheter och använda passiva inkomstkällor kan du bygga upp din förmögenhet och få ett övertag mot motståndarna.</p>
+
+  <h4>Ta hyra från andra spelare</h4>
+  <ul>
+    <li>Om en spelare landar på en fastighet som ägs av någon annan måste de betala hyra.</li>
+    <li>Hyran ökar om fastigheten har hus eller hotell.</li>
+    <li>Att äga hela färggruppen fördubblar hyran även utan byggnader.</li>
+  </ul>
+
+  <h4>Sälja fastigheter och byggnader</h4>
+  <ul>
+    <li>Spelare kan sälja fastigheter till varandra för överenskommet pris.</li>
+    <li>Hus och hotell kan endast säljas tillbaka till banken för halva byggkostnaden.</li>
+    <li>Pantsatta fastigheter kan säljas, men köparen måste betala lösenavgiften.</li>
+  </ul>
+
+  <h4>Passiva inkomstkällor i spelet</h4>
+  <ul>
+    <li><strong>Passera “GÅ”</strong> – varje gång en spelare passerar “GÅ” får de 200 från banken.</li>
+    <li><strong>Chans- och Allmänning-kort</strong> – vissa kort ger pengar direkt.</li>
+    <li><strong>Hyresinkomster</strong> – den bästa långsiktiga inkomstkällan i spelet.</li>
+  </ul>
+
+  <p>Nu när du är en Monopol-ekonomi expert är det dags att gå vidare till hur spelet faktiskt spelas – steg för steg.</p>
+</article>
 </Layout>
 <style>
 
