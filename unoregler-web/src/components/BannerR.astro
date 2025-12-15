@@ -1,0 +1,161 @@
+---
+import "@/styles/globals.css";
+import Image from "astro/components/Image.astro";
+
+interface Props {
+    image: string;
+    title: string;
+    alt?: string;
+    text?: string;
+    width?: string | number;
+    height?: string | number;
+}
+
+const { image, title, alt, text, width, height } = Astro.props;
+---
+
+<section class="banner">
+<div class="img-container">
+    <img src={ image } alt={ alt } width={ width } height={ height } />
+    </p>
+</div>    
+<div class="text-container">
+    <h2>{ title }</h2>
+    <p set:html={ text }></p>
+</div>
+</section>
+
+<style>
+    section {
+        background-color: var(--red-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 4rem;
+        gap: 4rem;
+    }
+
+    img {
+        width: 30rem;
+    }
+
+    h2 {
+        align-self: baseline;
+        margin: 0 0 0 0;
+    }
+
+    p{
+        margin: 0;
+    }
+
+    a {
+        color: var(--yellow-color);
+    }
+    .img-container {
+        display: flex;
+        flex-direction: column;
+        background-color: #f8f8f8;
+        border-radius: 25px;
+        align-items: center;
+        padding: 2rem;
+        gap: 1.5rem;
+        width: auto;
+    }
+
+    .text-container {
+        display: flex;
+        flex-direction: column;
+        color: white;
+        width: 31rem;
+    }
+
+    @media (min-width: 769px) and (max-width: 1200px) {
+        section {
+            display: flex;
+            flex-direction: column;
+            padding: 4rem;
+            gap: 4rem;
+        }
+
+        h2 {
+            color: white;
+        }
+        .img-container {
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f8f8;
+            border-radius: 25px;
+            align-items: center;
+            padding: 2rem;
+            gap: 1.5rem;
+            width: 30rem;
+            height: 52%;
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            width: 31rem;
+            line-height: 1.2;
+        }
+
+        .title-banner,
+        .subtext-banner {
+            color: var(--red-color);
+            font-weight: bold;
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        .title-banner {
+            font-size: 4rem;
+        }
+
+        .subtext-banner {
+            font-size: 2rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        section {
+            display: flex;
+            flex-direction: column;
+            padding: 4rem;
+            gap: 4rem;
+        }
+
+        .img-container {
+            display: flex;
+            flex-direction: column;
+            background-color: #f8f8f8;
+            border-radius: 25px;
+            align-items: center;
+            padding: 1.5rem;
+            gap: 1rem;
+            width: 100%;
+        }
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            width: 100%;
+            line-height: 1;
+        }
+
+        .title-banner,
+        .subtext-banner {
+            color: #d72500;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        .title-banner {
+            font-size: 3rem;
+        }
+
+        .subtext-banner {
+            font-size: 1.5rem;
+        }
+    }
+</style>

@@ -11,6 +11,7 @@ import Components from "@/components/Components.astro";
 import Navbar from "@/components/Navbar.astro";
 import Carts from "@/components/Carts.astro";
 import Accordion from "@/components/Accordion.astro";
+import BannerR from "@/components/BannerR.astro";
 
 interface Props {
     title: string;
@@ -115,6 +116,15 @@ const { title, description } = Astro.props;
 >
     <Navbar />
     <Carts />
+    <BannerR 
+    text=`<p>Med vår how-to guide kommer du komma igång och spela Uno på nolltid. Guiden är väldigt lik vår stora guide till casino utan svensk licens och passar dig som aldrig spelat Uno och dig som vill friska upp minnet. Vi går igenom hur du spelar Uno och kommer igång snabbt. Vill du djupdyka i reglerna hittar du även de officiella Uno reglerna här på sidan.
+    <br /><strong>Tid:</strong><ul><li>3 minuter</li></ul><strong>Papper och penna till poängräkning</strong><strong>Uno kortlek</strong><ul><li>Antal spelare: 2-10</li>
+    </ul></p>`
+    image="images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
+    title="En snabbguide: Hur spelar man Uno?"
+    alt="En snabbguide"
+    width="25%"
+    height="25%"/>
     <Rules />
     <BannerB />
     <section class="content-body-white">
