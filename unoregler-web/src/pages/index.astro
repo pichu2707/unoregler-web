@@ -7,17 +7,105 @@ import BannerB from "@/components/BannerB.astro";
 import BannerG from "@/components/BannerG.astro";
 import Obs from "@/components/Obs.astro";
 import BannerY from "@/components/BannerY.astro";
-import Accordeon from "@/components/Accordeon.astro";
 import Components from "@/components/Components.astro";
 import Navbar from "@/components/Navbar.astro";
 import Carts from "@/components/Carts.astro";
+import Accordion from "@/components/Accordion.astro";
 
 interface Props {
     title: string;
     description: string;
 }
 
+const faqItems = [
+    {
+        summary: "Hur spelar man Uno?",
+        content:
+            "Uno är ett oerhört populärt kortspel som kan spelas av 2 till 10 personer från 7 år. Uno reglerna är enkla och kan spelas av unga såväl som gamla. Du börjar med 7 kort och spelet går ut på att du ska göra dig av med alla dina kort du har på handen. Den som gör det först vinner omgången. Efter det räknar ni ihop poängen och börjar en ny omgång. När du har ett ord kvar måste du ropa ut “Uno!”.Vill du sätta igång och köra Uno fort börja då med vår guide: Hur spelar man Uno? eller så kan du läsa de officiella Uno reglerna här om du undrar hur man spelar Uno med alla regler från paketet.",
+    },
+    {
+        summary: "Hur många kort i Uno?",
+        content:`<p>Ett Uno paket innehåller totalt 112 kort. <ol><li>19 blå kort – 0-9</li><li>19 gröna kort – 0-9</li><li>19 röda kort – 0-9</li><li>19 gula kort – 0-9</li><li>8 dra-två-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 vänd-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 hoppa-över-kort – 2 per färg i blått, grönt, rött och gult</li><li>4 färgvalskort (joker)</li><li>4 dra-fyra-kort (joker)</li><li>1 blandakort</li><li>3 individuella kort (joker)</li></ol></p>`,
+    },
+    {
+        summary: "Vad betyder Uno?",
+        content:"Kortspelet “Uno” är uppkallat efter den italenska siffran “ett” (1) och ropas ut av dig när du har lagt ditt näst sista kort under spelet. Namnet Uno betyder på svenska “trivas, vara till freds”.",
+    },
+        {
+        summary: "När ska man säga Uno?",
+        content:"Du måste säga Uno när du lägger ditt näst sista kort du har på handen. Om du inte säger Uno kan du bestraffas och måste ta upp 2 kort. Men för att du ska straffas måste någon påpeka att du inte sagt Uno. Detta måste göras innan nästa spelare lägger sitt kort på KASTA-högen eller drar ett kort från DRA-högen. Om ingen gör detta och du inte har sagt “Uno!” blir du <strong>inte</strong> straffad.",
+    },
+    {
+        summary: "När ska man säga Uno?",
+        content:`Du måste säga Uno när du lägger ditt näst sista kort du har på handen. Om du inte säger Uno kan du bestraffas och måste ta upp 2 kort. Men för att du ska straffas måste någon påpeka att du inte sagt Uno. Detta måste göras innan nästa spelare lägger sitt kort på KASTA-högen eller drar ett kort från DRA-högen. Om ingen gör detta och du inte har sagt “Uno!” blir du <strong>inte</strong> straffad.`,
+    },
+    {
+        summary: "Vad händer om man glömmer säga Uno?",
+        content:`<p>
+            Om du inte säger Uno när du har lagt ditt näst sista kort och har
+            ett kort på handen kan du bli bestraffad. För att bli straffad måste
+            följande ske: ul>
+            <li>
+                En annan spelare måste påpeka att du inte sagt Uno trots att du
+                har ett kort kvar på handen.
+            </li>
+            <li>Detta måste ske innan nästa spelare börjat spela.</li>
+            Om en annan spelare lägger ett kort i kasta-högen eller drar ett kort från
+            dra-högen och ingen påpekat att du inte sagt Uno kommer du undan.</p>`,
+    },
+        {
+        summary: "Vad betyder korten i Uno?",
+        content:`<p>
+            En vanlig Uno kortlek innehåller 112 kort och kan delas in i olika
+            kategorier:
+            <strong>Sifferkort</strong>
+            Kommer i siffrorna 0-9 i fyra olika färger.
+            <strong>Specialkort</strong>
+            <ul>
+                <li>Dra-två-kort – Nästa spelare måste dra 2 kort.</li>
+                <li>Vänd-kort – Spelet fortsätter i motsatt riktning.</li>
+                <li>
+                    Hoppa-över-kort – Nästa spelare på tur förlorar sin tur.
+                </li>
+                <li>Färgvalskort – Spelaren som lägger kortet väljer färg.</li>
+                <li>
+                    Dra-fyra-kort – Spelaren som lägger kortet väljer färg och
+                    nästa splare drar 4 kort.
+                </li>
+                <li>
+                    Blandakort – Spelaren som lägger kortet samlar in alla
+                    spelares kort, blandar dessa och delar ut igen.
+                </li>
+                <li>
+                    Individuella kort – Anpassningsbara kort du kan skriva egna
+                    regler på.
+                </li>
+            </ul>
+        </p>`,
+    },
+    {
+        summary:"Måste jag lägga ett kort jag tagit upp från dra-högen?",
+        content:"Om du drar upp ett kort från dra-högen och du kan lägga kortet på KASTA-högen får du göra det på en gång. Du behöver dock inte lägga kortet om du inte vill, även om du kan.",
+    },
+    {
+        summary:"Finns det speciella Uno regler för 2 personer?",
+        content:"Om ni som spelar Uno är två personer d.v.s. en-mot-en så finns det inga speciella regler. Spelet spelas precis som vanligt. Det som blir lite speciellt är att om du lägger ett vänd-kort så är det din tur igen. Detsamma gäller om du lägger ett hoppa-över-kort.",
+    },
+    {
+        summary:"Får man enligt Uno reglerna gå ut med två kort?",
+        content:"Om det är din tur och du inte kan lägga ett kort så ska du dra ett kort från DRA-högen. Om kortet du drar upp går att lägga på KASTA-högen får du göra det med en gång. OBS: Du behöver inte lägga kortet du drar upp, även om du kan om du inte vill. Om du inte kan lägga kortet behåller du det i din hand och spelet går vidare till nästa spelare.",
+    },
+    {
+        summary:"Vad gör man enligt Uno reglerna om man inte kan lägga ett kort?",
+        content:"Om det är din tur och du inte kan lägga ett kort så ska du dra ett kort från DRA-högen. Om kortet du drar upp går att lägga på KASTA-högen får du göra det med en gång. OBS: Du behöver inte lägga kortet du drar upp, även om du kan om du inte vill. Om du inte kan lägga kortet behåller du det i din hand och spelet går vidare till nästa spelare.Uno är ett oerhört populärt kortspel som kan spelas av 2 till 10 personer från 7 år. Uno reglerna är enkla och kan spelas av unga såväl som gamla. Du börjar med 7 kort och spelet går ut på att du ska göra dig av med alla dina kort du har på handen. Den som gör det först vinner omgången. Efter det räknar ni ihop poängen och börjar en ny omgång. När du har ett ord kvar måste du ropa ut “Uno!”.Villdu sätta igång och köra Uno fort börja då med vår guide: Hur spelar man Uno? eller så kan du läsa de officiella Uno reglerna här om du undrar hur man spelar Uno med alla regler från paketet.",
+    },
+    {
+        summary:"Får man gå ut på specialkort i Uno?",
+        content:"Ja, du får gå ut på alla specialkort i Uno. Nästa spelare måste även fullfölja det som det spelade specialkortet visar, till exempel plocka upp kort. Det här blir extra viktigt om spelet fortsätter eller om ni räknar poäng.",
+    },
+]
 const { title, description } = Astro.props;
+
 //TODO: Revisar todos los estilos de imágenes en diferentes tamaños
 ---
 
@@ -381,7 +469,7 @@ const { title, description } = Astro.props;
         <h2>GRATISGÅVOR HÄR</h2>
     </div>
     <BannerG />
-    <Accordeon />
+    <Accordion items={faqItems} />
     <BannerY />
     <section class="section-uno-regler-cta">
         <div class="uno-regler-cta">

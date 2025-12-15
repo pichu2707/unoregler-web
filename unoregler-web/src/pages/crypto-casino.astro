@@ -4,6 +4,7 @@ import "@/styles/boton.css"
 import "@/styles/toplistcasinos.css"
 import Navbar from "@/components/Navbar.astro"
 import Layout from "../layouts/Layout.astro"
+import Accordion from "@/components/Accordion.astro"
 
 interface Props {
     data?: {
@@ -36,6 +37,48 @@ const defaultData: NonNullable<Props["data"]> = [
     }, 
 ];
 
+const faqItems = [
+    {
+        summary:"Hur sätter jag in Bitcoin på ett kryptocasino?",
+        content:"För svenskar är det inte olagligt att spela på kryptocasino men plattformarna har ingen svensk licens. Du ansvarar därför för att undersöka operatörens legitimitet, förstå skatteregler samt tillämpa egenskydd som insättningsgränser. Välj sajter med erkänd licens, tvåfaktorsinloggning och transparenta regler så minskar du riskerna utan att bryta svensk lag och kan fokusera på själva spelupplevelsen."
+    },
+    {
+        summary:"Hur sätter jag in Bitcoin på ett kryptocasino?",
+        content:"Öppna först en privat kryptoplånbok och köp Bitcoin via börs eller e-plånbok som Skrill. I casinokassan kopierar du sajtens BTC-adress, anger belopp i din wallet och bekräftar. Efter två till tre nätverksbekräftelser krediteras saldot. Dubbelkolla adress och minimumgräns innan skick för att undvika förlorade mynt eller avvisad transaktion. Processen tar ofta mindre än fem minuter. Klart!"
+    },
+    {
+        summary:"Är vinster i krypto skattefria?",
+        content:"Vinster från EU-licenserade kryptocasino, exempelvis MGA på Malta, är skattefria för svenska spelare. Vinster från Curaçao, Anjouan eller andra utomeuropeiska licenser beskattas däremot som kapitalinkomst med 30 procent. Värdet räknas i svenska kronor efter aktuell växelkurs vid vinsttillfället även om du låter mynten ligga kvar eller byter dem senare. Skattedeklaration görs i ruta 7–21 på blanketten."
+    },
+    {
+        summary:"Vad är provably fair och varför är det viktigt?",
+        content:"Provably fair är en blockkedjebaserad metod som låter dig bevisa varje spelrundas rättvisa. Casinot genererar ett server-seed vars hash visas innan spelet startar. Du adderar eget client-seed och tillsammans med en nonce skapas slumpen. När rundan avslutas avslöjas server-seedet som gör det kryptografiskt omöjligt att manipulera resultatet utan att bli upptäckt. Verifieringsverktyg online återskapar lätt utslaget."
+    },
+    {
+        summary:"Hur snabbt får jag ut mina vinster?",
+        content:"Uttag går normalt snabbare än traditionella metoder eftersom transfern sker direkt på blockkedjan. Små belopp i Litecoin, Tron eller Solana landar ofta inom två minuter. Bitcoin och Ethereum kan ta 10 till 30 minuter beroende på nätbelastning och vald avgift. Casinots manuella godkännande kan dock fördröja första uttaget av säkerhetsskäl. Räkna ändå sällan med mer än en timme."
+    },
+    {
+        summary:"Vilka kryptovalutor accepteras oftast?",
+        content:"Förutom Bitcoin erbjuder de flesta kryptocasino insättningar i Ethereum, Litecoin, Tether, USD Coin, Dogecoin, Binance Coin, Tron, Solana, Ripple och Cardano. Utbudet beror på licens och betalprocessor men minst fem mynt brukar finnas. Stabilcoins som USDT och USDC används allt mer eftersom de eliminerar kursrisk samtidigt som transaktionerna är snabba och billiga. Översikten uppdateras kontinuerligt."
+    },
+    {
+        summary:"Vad händer om värdet på min krypto faller efter vinsten?",
+        content:"Om kryptons värde faller efter att du vunnit påverkar det bara dig om du fortfarande håller mynten. Skatt och omsättningskrav räknas nämligen på marknadskursen vid vinstögonblicket. Vill du säkra beloppet kan du växla till stable coin eller fiat direkt efter uttag. Då skyddar du vinsten mot oönskade prisrörelser. Många casinon erbjuder inbyggd swap-funktion för syftet omedelbart."
+    },
+    {
+        summary:"Går det att spela anonymt?",
+        content:"Vissa kryptocasino låter dig registrera konto med bara e-postadress och wallet som ger hög pseudonymitet. Total anonymitet finns dock sällan eftersom seriösa operatörer följer KYC-regler vid stora uttag. Räknar du med att plocka ut större belopp bör du därför vara beredd att lämna ID-handlingar. Annars riskerar du frusna medel vid verifieringen i slutskedet av processen."
+    },
+    {
+        summary:"Hur skyddar jag mig från spelberoende utan Spelpaus?",
+        content:"Utan Spelpaus måste du sätta upp egna skydd. Aktivera casinots insättningsgränser redan vid registrering, använd BetBlocker eller Gamban för att spärra spelsidor och håll separat budget i kryptoplånboken. Sätt tidsalarm på telefonen och ta regelbundna pauser. Känner du oro kontakta Stödlinjen eller internationella forum för hjälp, helst innan problemen förvärras och undersök självuteslutning hos operatören."
+    },
+    {
+        summary:"Kan jag spela från mobilen med krypto?",
+        content:"Ja, de flesta crypto casinon är mobiloptimerade och accepterar insättningar via QR-koder som skannas med din wallet-app. Hela processen tar sekunder eftersom adressen fylls i automatiskt. På iOS och Android kan du ofta spara sidan som webbapp för snabb åtkomst. Provably fair-spelen laddar dessutom lätt vilket sparar data och batteri under långa spelsessioner på resande fot."
+    },
+]
 const { data = defaultData } = Astro.props;
 ---
 
@@ -665,7 +708,7 @@ Tekniken fortsätter också att driva utvecklingen framåt. <strong>Layer 2-nät
         <p>För svenskar är det inte olagligt att spela på kryptocasino men plattformarna har ingen svensk licens. Du ansvarar därför för att undersöka operatörens legitimitet, förstå skatteregler samt tillämpa egenskydd som insättningsgränser. Välj sajter med erkänd licens, tvåfaktorsinloggning och transparenta regler så minskar du riskerna utan att bryta svensk lag och kan fokusera på själva spelupplevelsen.</p>
     </div>
 </section>
-
+<Accordion items={faqItems}/>
 </Layout>
 
 <style>
