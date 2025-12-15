@@ -1,0 +1,17 @@
+---
+import Components from "@/components/Components.astro"
+import Navbar from "@/components/Navbar.astro"
+import Layout from "@/layouts/Layout.astro"
+import "@/styles/globals.css"
+
+
+---
+<Layout title="Blog" description="Läs våra senaste blogginlägg om Uno och kortspel.">
+    <Navbar />
+    <article class="article-head">        
+        <h1 class=header-blog">Blog</h1>
+        <p class="content-head">Välkommen till vår blogg! Här hittar du de senaste nyheterna och artiklarna om Uno och andra kortspel.</p>
+    </article>
+    <Components />
+    
+</Layout>

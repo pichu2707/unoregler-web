@@ -1,42 +1,8 @@
 ---
-import "@/styles/globals.css";
-
-interface Props {
-    articles: {
-        title: string;
-        description: string;
-        url: string;
-        image: string;
-    }[];
-}
+const { title, description, image } = Astro.props;
 ---
-
-<section>
-    <div>
-        <h2>Spela Uno Online</h2>
-        <p>
-            Här på vår sida kan du spela Uno online gratis utan att ladda ner
-            eller registrera dig. Vi erbjuder en snabb och enkel spelupplevelse
-            direkt i din webbläsare. Du kan utmana dig själv mot datorn spela
-            det klassiska spelet gratis och utan nedladdning.
-        </p>
-        <a
-            href="https://unoregler.com/uno-regler/spela-uno-online/"
-            target="_blank"
-            ><button class="btn-play-uno">Spela Uno Online</button></a
-        >
-    </div>
-</section>
-<section>
-    <h2>Artiklar</h2>
-    {
-        Astro.props.articles.map((article) => (
-            <article>
-                <img src={article.image} alt={article.title} />
-                <h3>{article.title}</h3>
-                <p>{article.description}</p>
-                <a href={article.url} target="_blank" />
-            </article>
-        ))
-    }
-</section>
+<article class="post-card">
+  <img src={image} alt={title} />
+  <h2>{title}</h2>
+  <p>{description}</p>
+</article>

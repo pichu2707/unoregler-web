@@ -50,3 +50,11 @@ ul {
 details {
   font-size: 18px;
 }
+
+.article-head {
+    padding: 20px 0;
+    justify-items: center;
+    text-align: center;
+    color: white;
+    background: #000;
+}
