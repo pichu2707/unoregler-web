@@ -105,6 +105,7 @@ const faqItems = [
         content:"Ja, du får gå ut på alla specialkort i Uno. Nästa spelare måste även fullfölja det som det spelade specialkortet visar, till exempel plocka upp kort. Det här blir extra viktigt om spelet fortsätter eller om ni räknar poäng.",
     },
 ]
+
 const { title, description } = Astro.props;
 
 //TODO: Revisar todos los estilos de imágenes en diferentes tamaños
@@ -126,7 +127,27 @@ const { title, description } = Astro.props;
     width="25%"
     height="25%"/>
     <Rules />
-    <BannerB />
+    <BannerB 
+    image="/images/unoregler.com-logo.webp"
+    loading="lazy"
+    height="auto"
+    title="Officiella Uno Regle"
+    text=`<p>
+            Här nedan hittar du de officiella Uno reglerna som du hittar i
+            paketet när du köper Uno. Perfekt för dig som inte har reglerna till
+            hands och undrar över något. Letar du efter svar på en specifik
+            fråga kanske du hittar den i vår <a
+                href="https://unoregler.com/#uno-regler-faq">FAQ</a
+            >.<br /><br /> Om du har en äldre verision av Uno kanske du saknar det
+            relativt nya blandakortet och de individuella korten. Om du gör det så
+            kan du bara strunta i de delar som beskriver dessa kort.<br /><br />
+            Du vet att du även hittar en överskådlig och snygg <a href=""
+                >Uno regler PDF</a
+            > längst ner på sidan? Den kan du spara ner till mobilen eller skriva
+            ut så har du alltid Uno reglerna nära till hands. Detta är extra bra om
+            du är på resande fot!
+        </p>`
+    />
     <section class="content-body-white">
         <article class="article-explain-carts">
             <div class="text-content">
@@ -478,7 +499,29 @@ const { title, description } = Astro.props;
     <div class="carta-roja">
         <h2>GRATISGÅVOR HÄR</h2>
     </div>
-    <BannerG />
+    <BannerG 
+    image="/images/faq-bannerg.webp"
+    alt="Officiella Unoregler"
+    loading="lazy"
+    width="510"
+    height="510"
+    title="Uno FAQ – Vanliga frågor"
+    text=`<p>
+            Undrar du över något specifikt är chansen stor att du hittar svaret
+            på din fråga i vår Uno FAQ. Här hittar du nämligen svaren på de
+            allra vanligaste frågorna som har med spelet att göra.<br /><br /> Vill
+            du däremot komma igång fort rekommenderar vi vår <a
+                href="https://unoregler.com/#hur-spelar-man-uno">Uno guide</a
+            > eller att du läser Uno reglerna. Vill du däremot spara ner eller skriva
+            ut reglerna kan du gå ner till vår <a
+                href="https://unoregler.com/#uno-regler-faq">Uno regler PDF</a
+            > här.<br /><br /> Saknas det någon fråga är du välkommen att höra av
+            dig till oss så kanske vi kan hjälpa dig att hitta ett svar på din fråga.
+            Vi kanske dessutom kan lägga till den bland frågorna som du hittar här
+            nere och på så sätt hjälpa andra som undrar samma sak!
+        </p>`
+        />
+
     <Accordion items={faqItems} />
     <BannerY />
     <section class="section-uno-regler-cta">

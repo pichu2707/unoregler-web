@@ -1,36 +1,25 @@
 ---
 import "@/styles/globals.css";
----
 
-<section class="banner">
-    <div class="img-container">
-        <img
-            height="auto"
-            class="img-oficiella"
-            src="/images/faq-bannerg.webp"
-            alt="Officiella Unoregler"
-            loading="lazy"
-            width="510"
-            height="510"
-        />
-    </div>
-    <div class="text-container">
-        <h2>Uno FAQ – Vanliga frågor</h2>
-        <p>
-            Undrar du över något specifikt är chansen stor att du hittar svaret
-            på din fråga i vår Uno FAQ. Här hittar du nämligen svaren på de
-            allra vanligaste frågorna som har med spelet att göra.<br /><br /> Vill
-            du däremot komma igång fort rekommenderar vi vår <a
-                href="https://unoregler.com/#hur-spelar-man-uno">Uno guide</a
-            > eller att du läser Uno reglerna. Vill du däremot spara ner eller skriva
-            ut reglerna kan du gå ner till vår <a
-                href="https://unoregler.com/#uno-regler-faq">Uno regler PDF</a
-            > här.<br /><br /> Saknas det någon fråga är du välkommen att höra av
-            dig till oss så kanske vi kan hjälpa dig att hitta ett svar på din fråga.
-            Vi kanske dessutom kan lägga till den bland frågorna som du hittar här
-            nere och på så sätt hjälpa andra som undrar samma sak!
-        </p>
-    </div>
+interface Props {
+    image: string;
+    title: string;
+    alt?: string;
+    text?: string;
+    width?: string | number;
+    height?: string | number;
+    loading?: "eager" | "lazy";
+}
+
+const { image, title, alt, text, width, height } = Astro.props;
+---
+<section>
+<div>
+    <img src={ image } alt={ alt } width={ width } height={ height } />
+</div>
+<div>
+    <h2>{ title }</h2><br />
+    <p set:html={ text }></p>
 </section>
 
 <style>
