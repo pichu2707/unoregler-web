@@ -1,7 +1,31 @@
 ---
+import Accordion from "@/components/Accordion.astro";
 import Navbar from "@/components/Navbar.astro";
 import Layout from "@/layouts/Layout.astro";
 import "@/styles/globals.css";
+
+const faqItems = [
+    {
+        summary: "Kan jag vinna genom att använda Uno Reverse Card som mitt sista kort?",
+        content:
+            "Ja, du kan vinna genom att spela ett Uno Reverse Card som ditt sista kort. Så länge kortet följer spelreglerna (till exempel att färgen eller korttypen matchar det sista kortet på aflegstapeln), räknas det som ett giltigt drag. Om det är ditt sista kort, måste du givetvis säga “Uno” innan du spelar det för att undvika straff.",
+    },
+        {
+        summary: "Vad händer om två Uno Reverse Cards spelas efter varandra?",
+        content:
+            "Enligt de officiella reglerna kan du inte lägga ett Uno Reverse Card på ett annat kort. Men många av oss spelar med Uno husregler och det brukar då vara tillåtet att lägga specialkort på andra specialkort. När två Uno Reverse Cards spelas direkt efter varandra vänder spelriktningen två gånger och återgår till den ursprungliga riktningen. Detta kan skapa förvirring bland spelarna, men i praktiken fortsätter spelet som om inga kort spelats. I en större grupp kan det användas för att snabbt vända tillbaka spelet mot samma spelare.",
+    },
+        {
+        summary: "Hur fungerar Reverse-kortet i tvåspelarmatcher?",
+        content:
+            "I en tvåspelarmatch fungerar Uno Reverse Card som ett “hoppa över”-kort. När du spelar det, byter turen direkt tillbaka till dig själv, vilket ger dig möjlighet att dra ett till kort och potentiellt förändra spelgången. Detta gör kortet extremt kraftfullt i en duell, där varje drag har stor betydelse.",
+    },
+        {
+        summary: "Har Reverse-kortet olika regler i olika Uno-versioner, som Uno Flip eller Uno No Mercy?",
+        content:
+            "Ja, i vissa Uno-versioner som Uno Flip och Uno No Mercy kan reglerna för Uno Reverse Card vara lite annorlunda. I Uno Flip påverkar Reverse-kortet både den ljusa och mörka sidan av kortleken, vilket kan leda till ännu fler strategiska vändningar. I Uno No Mercy finns andra specialregler där Reverse-kortet kan användas för att orsaka oväntade effekter, vilket gör spelet mer kaotiskt och oförutsägbart.",
+    },
+]
 ---
 <Layout title="Uno Reverse Card - Unoregler.com" description="Välkommen till din ultimata guide om Uno Reverse Card (Uno vänd kort)! Uno är inte bara ett av världens mest älskade kortspel, utan också ett spel som har">
 <Navbar />
@@ -142,5 +166,38 @@ import "@/styles/globals.css";
 </section>
 <article class="article-body">
 <h2>Vanliga frågor om Uno Reverse Card</h2>
+</article>
+<Accordion items={faqItems} />
+<article class="article-body">
+ <h2>Slutsats</h2>
+  <p>Uno Reverse Card är ett av de mest mångsidiga och strategiska korten i Uno. Med förmågan att vända spelriktningen kan detta kort förändra utgången av spelet och skapa nya möjligheter för att överlista dina motståndare. Oavsett om du spelar i en tvåspelarmatch eller en större grupp, ger Uno Reverse Card dig möjligheten att kontrollera spelets gång och planera smarta drag.</p>
+
+  <p>Vi uppmuntrar dig att dela dina egna strategier och erfarenheter med Uno Reverse Card. Har du använt det för att vinna en match eller göra en otrolig comeback? Låt oss veta i kommentarerna!</p>
+
+  <h2>Andra populära artiklar</h2>
+
+  <h3>Monopol</h3>
+  <p>Monopol är ett spel som finns i många svenska hem. Vill du lära dig hur du spelar och alla Monopol regler kan du göra det här.</p>
+
+  <h3>Utländska casinon</h3>
+  <p>Att spela på utländska casinon har blivit allt mer populärt bland svenska spelare. Många väljer detta alternativ för att få fler bonusar och färre restriktioner än på den svenska spelmarknaden. Det finns dock viktiga saker att tänka på, som licenser och skatteregler.</p>
+
+  <h3>MGA casinon</h3>
+  <p>Om du vill spela på ett casino skattefritt är det enklaste sättet att välja ett casino med MGA-licens. Casinon licensierade av Malta Gaming Authority erbjuder en säker spelupplevelse och är helt skattefria för svenska spelare.</p>
+
+  <h3>Skattefria casinon</h3>
+  <p>Svenska spelare föredrar ofta skattefria casinon, där vinsterna är helt skattefria tack vare EU-regler. För att vara säker på att du inte behöver betala skatt på dina vinster bör du välja casinon med en licens från ett land inom EES.</p>
+
+  <h3>Vändtia – det klassiska kortspelet</h3>
+  <p>Vändtia är ett av de mest populära kortspelen i Sverige och spelas ofta med familj och vänner. Spelet kräver både strategi och tur, där målet är att bli av med sina kort innan motståndarna gör det.</p>
+
+  <h3>Texas Hold’em – världens mest populära pokerspel</h3>
+  <p>För den som är intresserad av poker är Texas Hold’em den mest populära varianten. Spelet är en kombination av skicklighet och psykologi, där du försöker bygga den bästa möjliga handen eller bluffa dig till vinsten.</p>
+
+  <h3>Skip-Bo – ett strategiskt kortspel</h3>
+  <p>Skip-Bo är ett underhållande kortspel där spelarna tävlar om att bli av med sina kort först. Spelet kräver både planering och taktik för att kunna blockera sina motståndare och själv vinna rundan.</p>
+
+  <h3>Andra populära kort- och brädspel</h3>
+  <p>Om du gillar kortspel och strategispel kan du även läsa om Plump, Backgammon, och olika patiensspel som Las Vegas patiens.</p>
 </article>
 </Layout>
