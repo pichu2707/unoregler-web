@@ -7,7 +7,6 @@ import BannerB from "@/components/BannerB.astro";
 import BannerG from "@/components/BannerG.astro";
 import Obs from "@/components/Obs.astro";
 import BannerY from "@/components/BannerY.astro";
-import Components from "@/components/Components.astro";
 import Navbar from "@/components/Navbar.astro";
 import Carts from "@/components/Carts.astro";
 import Accordion from "@/components/Accordion.astro";
@@ -24,17 +23,33 @@ const faqItems = [
         content:
             "Uno är ett oerhört populärt kortspel som kan spelas av 2 till 10 personer från 7 år. Uno reglerna är enkla och kan spelas av unga såväl som gamla. Du börjar med 7 kort och spelet går ut på att du ska göra dig av med alla dina kort du har på handen. Den som gör det först vinner omgången. Efter det räknar ni ihop poängen och börjar en ny omgång. När du har ett ord kvar måste du ropa ut “Uno!”.Vill du sätta igång och köra Uno fort börja då med vår guide: Hur spelar man Uno? eller så kan du läsa de officiella Uno reglerna här om du undrar hur man spelar Uno med alla regler från paketet.",
     },
-    {
+        {
         summary: "Hur många kort i Uno?",
         content:`<p>Ett Uno paket innehåller totalt 112 kort. <ol><li>19 blå kort – 0-9</li><li>19 gröna kort – 0-9</li><li>19 röda kort – 0-9</li><li>19 gula kort – 0-9</li><li>8 dra-två-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 vänd-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 hoppa-över-kort – 2 per färg i blått, grönt, rött och gult</li><li>4 färgvalskort (joker)</li><li>4 dra-fyra-kort (joker)</li><li>1 blandakort</li><li>3 individuella kort (joker)</li></ol></p>`,
     },
     {
+        summary: "Hur många kort ska man ha i Uno?",
+        content:`Många undrar hur många kort börjar man med i Uno. Enligt de officiella reglerna börjar varje spelare med <strong>7 stycken kort.</strong>`,
+    },
+    {
+    summary: "Får man lägga två kort i Uno?",
+    content:`Enligt de officiella reglerna <strong>får en spelare endast lägga ett kort åt gången</strong>. Många väljer dock att spela med egna husregler (egna regler) och då är en av de vanligaste reglerna att du kan lägga två likadana kort på en gång.`,
+},
+    {
+    summary: "Får man lägga fler kort samtidigt i Uno?",
+    content:`De officiella Uno reglerna säger tydligt att <strong>du får endast lägga ett kort åt gången</strong>. Däremot är det väldigt vanligt att spela med egna regler (husregler) och där många använder sig av en regel att det är okej att lägga två eller flera kort på en gång.`,
+},
+   {
+        summary: "Vilka kort får man gå ut på i Uno",
+        content:`Många undrar vilka kort man inte får gå ut på i Uno. En vanlig missuppfattning är att du inte får avsluta en omgång med ett specifikt kort. Detta stämmer inte och du kan gå ut på vilket kort du vill enligt reglerna som finns i förpackningen.
+
+        Räknar ni poäng och du går ut på ett Dra-två-kort eller Dra-fyra kort ska dessutom nästa spelare ta upp korten innan poängen räknas ihop.
+
+        Många väljer dock att spela på ett sådant sätt att du inte kan gå ut på vilka kort som helst (egna regler även känt som husregler). Då är det helt upp till er att bestämma vilka kort som ni inte får gå ut på i Uno.`,
+    },
+    {
         summary: "Vad betyder Uno?",
         content:"Kortspelet “Uno” är uppkallat efter den italenska siffran “ett” (1) och ropas ut av dig när du har lagt ditt näst sista kort under spelet. Namnet Uno betyder på svenska “trivas, vara till freds”.",
-    },
-        {
-        summary: "När ska man säga Uno?",
-        content:"Du måste säga Uno när du lägger ditt näst sista kort du har på handen. Om du inte säger Uno kan du bestraffas och måste ta upp 2 kort. Men för att du ska straffas måste någon påpeka att du inte sagt Uno. Detta måste göras innan nästa spelare lägger sitt kort på KASTA-högen eller drar ett kort från DRA-högen. Om ingen gör detta och du inte har sagt “Uno!” blir du <strong>inte</strong> straffad.",
     },
     {
         summary: "När ska man säga Uno?",

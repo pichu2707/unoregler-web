@@ -1,0 +1,45 @@
+---
+import Layout from "@/layouts/Layout.astro";
+//info@informis.se
+//Trabajarlo con nodemailer
+---
+<Layout
+    title="Kontakta oss - Uno Regler"
+    description="Kontakta Uno Regler för frågor, support eller samarbeten. Vi finns här för att hjälpa dig med allt som rör våra produkter och tjänster."
+>
+<h1>Kontakta oss</h1>
+<p>Har du frågor, förslag eller kommentarer om Uno, andra spel eller vårt innehåll? Vi skulle gärna vilja höra från dig. Fyll i formuläret så svarar vi så snart som möjligt.</p>
+<form 
+id="contact-form" 
+method="POST"
+>
+<label for="name">Namn:</label><br />
+<input type="text" id="name" name="name" placeholder="name" />
+
+<label for="email">E-post:</label><br />
+<input type="email" id="email" name="email" placeholder="email" required /><br /><br />
+<label for="message">Meddelande:</label><br />
+<textarea id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
+<button type="submit">Skicka</button>
+</form>
+</Layout>
+
+<script>
+import { actions } from 'astro:actions';
+const form = document.getElementById('contact-form');
+
+const handleSubmit = async( event: Event) => {
+    event.preventDefault();
+    const form = event.target as HTMLFormElement;
+    const sendFormData = new FormData(form);
+    const result = await actions.sendSubscription(sendFormData);
+    if( result.data?.success) {
+        console.log('Form submitted successfully');
+        form.reset();
+    }
+};
+
+if( form && form instanceof HTMLFormElement ) {
+    form.addEventListener('submit',e => handleSubmit(e) );
+} 
+</script>
