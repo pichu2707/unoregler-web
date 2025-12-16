@@ -1,17 +1,55 @@
 ---
-import Components from "@/components/Components.astro"
-import Navbar from "@/components/Navbar.astro"
-import Layout from "@/layouts/Layout.astro"
+import Navbar from "@/components/Navbar.astro";
+import PostCard from "@/components/PostCard.astro";
+import Layout from "@/layouts/Layout.astro";
 import "@/styles/globals.css"
 
 
+const posts = [
+    {
+        title:"Monopol Regler - Nya & Gamla regler + Omfattande Guide",
+        description:"Lär dig alla Monopol Regler här. Monopol är ett brädspel som spelats i Sverige i flera generationer. Lär dig hur du spelar Monopol här.",
+        image:"/images/img-roles/sv/monopol/Husregler-–-De-vanligaste-reglerna-i-Sverige.webp",
+        url:"/blog/monopo"
+    },
+    {
+        title:"Crypto Casino Guide 2025 – Spela säkert med Bitcoin & krypto", 
+        description:"Utförlig guide till kryptocasino med licenser, bonusar, skatt och provably fair-spel. Lär dig sätta in med Bitcoin och välj rätt casino med trygghet.",
+        image:"/images/crypto-casino.webp",
+        url:"/blog/crypto-casino"
+    },
+    {
+        title:"MGA Casino utan Svensk Licens – Den Ultimata Guiden för 2025",
+    description:"Ett MGA casino utan svensk licens är ett online casino som har en licens från Malta. MGA casinon är extremt populära bland svenska spelare.",
+        image:"/images/img-roles/sv/vad-ar-ett-mga-casino.webp",
+        url:"/blog/mga-casino"
+    },
+]
+
+const page = Number(Astro.url.searchParams.get('page') ?? '1');
+const postsPerPage = 10;
+const paginatedPosts = posts.slice((page - 1) * postsPerPage, page * postsPerPage);
+const totalPages = Math.ceil(posts.length / postsPerPage);
 ---
-<Layout title="Blog" description="Läs våra senaste blogginlägg om Uno och kortspel.">
+<Layout title="Blogg - UnoRegler.com" description="Utforska vår blogg för de senaste uppdateringarna, tipsen och strategierna om Uno och andra kortspel. Håll dig informerad med våra insiktsfulla artiklar och nyheter.">
     <Navbar />
-    <article class="article-head">        
-        <h1 class=header-blog">Blog</h1>
-        <p class="content-head">Välkommen till vår blogg! Här hittar du de senaste nyheterna och artiklarna om Uno och andra kortspel.</p>
-    </article>
-    <Components />
-    
-</Layout>
+{paginatedPosts.map(post => (
+  <PostCard
+    title={post.title}
+    description={post.description}
+    image={post.image}
+    url={post.url}
+  />
+))}
+<nav>
+  {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
+    <a 
+      href={`?page=${pageNum}`} 
+      style={`margin: 0 5px; ${pageNum === page ? 'font-weight: bold;' : ''}`}
+    >
+      {pageNum}
+    </a>
+  ))}
+</nav>
+</Layout
+>

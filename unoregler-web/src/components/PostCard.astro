@@ -1,0 +1,30 @@
+---
+const { title, description, image, url } = Astro.props;
+---
+<article class="post-card">
+  <a href={ url }>
+    <img src={image} alt={title} />
+    <h2>{title}</h2>
+    <p>{description}</p>
+  </a>
+</article>
+
+<style>
+  .post-card a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+  width: 100%;
+}
+.post-card {
+  /* Opcional: para que la tarjeta tenga un área visible */
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.post-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+</style>
