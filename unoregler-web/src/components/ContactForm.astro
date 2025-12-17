@@ -1,0 +1,117 @@
+---
+
+---
+<section class="section-form">
+    <form 
+        id="contact-form" 
+        class="contact-grid"
+        method="POST"
+    >
+        <div class="input-date">
+            <label for="name">Namn:</label><br />
+            <input class="input-name input-text" id="name" name="name" placeholder="name" />
+            <label for="email">E-post:</label><br />
+            <input class="input-email input-text" type="email" id="email" name="email" placeholder="email" required /><br /><br />
+        </div>
+        <div class="full-width">
+            <label for="message">Meddelande:</label><br />
+            <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
+        </div>
+        <button class="btn-submit" type="submit">Skicka</button>
+        <div id="status" class="hidden"></div>
+    </form>
+</section>
+</Layout>
+
+<style>
+    form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 600px;
+        margin-top: 20px;
+    }
+
+    label {
+        margin-bottom: 5px;
+        font-size: 16px;
+        font-family: 'Lato', sans-serif;
+    }
+
+    section.section-form {
+        justify-items: center;
+        padding: 20px;
+    }
+    
+
+    .full-width {
+        grid-column: 1 / 3;
+    }
+    .hidden {
+        display: none;
+    }
+
+    .input-text {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        background: #f3f3f3;
+        border-radius: 4px;
+        font-size: 16px;
+        font-family: 'Lato', sans-serif;
+    }
+
+    .btn-submit {
+        background-color: var(--red-color);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        font-family: 'Lato', sans-serif;
+        transition: ease-in-out 0.3s;
+    }
+
+    .btn-submit:hover {
+        background-color: var(--blue-color);
+        transition: ease-in-out 0.3s;
+    }
+
+    #status {
+        margin-top: 15px;
+        font-size: 16px;
+        font-family: 'Lato', sans-serif;
+        background-color: var(--green-color);
+        color: var(--yellow-color);
+        padding: 10px 20px;
+        transition: ease-in-out 0.2s;
+    }
+
+</style>
+
+<script>
+import { actions } from 'astro:actions';
+
+const form = document.getElementById('contact-form') as HTMLFormElement;
+const statusDiv = document.getElementById('status');
+
+
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const formData = new FormData(form);
+
+    // Llamada directa a la acción
+    const { error } = await actions.contact(formData);
+
+    statusDiv.classList.remove('hidden');
+    if (error) {
+        statusDiv.textContent = `Error: ${error.message}`;
+    } else {
+        statusDiv.textContent = 'Meddelandet skickades framgångsrikt!';
+        form.reset();
+    }
+});
+
+</script>
