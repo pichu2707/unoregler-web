@@ -17,7 +17,9 @@
             <label for="message">Meddelande:</label><br />
             <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
         </div>
-        <button class="btn-submit" type="submit">Skicka</button>
+        <div class="full-width">
+            <button class="btn-submit" type="submit">Skicka</button>
+        </div>
         <div id="status" class="hidden"></div>
     </form>
 </section>
@@ -64,9 +66,11 @@
 
     .btn-submit {
         background-color: var(--red-color);
+        margin-bottom: 15px;
         color: white;
         padding: 10px 20px;
         border: none;
+        width: 100%;
         border-radius: 4px;
         cursor: pointer;
         font-size: 16px;
@@ -76,6 +80,7 @@
 
     .btn-submit:hover {
         background-color: var(--blue-color);
+        margin-bottom: 15px;
         transition: ease-in-out 0.3s;
     }
 

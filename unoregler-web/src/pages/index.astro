@@ -11,6 +11,7 @@ import Navbar from "@/components/Navbar.astro";
 import Carts from "@/components/Carts.astro";
 import Accordion from "@/components/Accordion.astro";
 import BannerR from "@/components/BannerR.astro";
+import ContactForm from "@/components/ContactForm.astro";
 
 interface Props {
     title: string;
@@ -593,48 +594,74 @@ const { title, description } = Astro.props;
             >
         </div>
     </section>
-    <section></section>
-    <style>
-        .section-uno-regler-cta {
-            display: flex;
-            flex-direction: row;
-            justify-content: center;
-            gap: 3rem;
-            padding: 2.5rem;
-        }
-        .uno-regler-cta {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 1rem;
-        }
+    <section class="prefooter-play-uno">
+<h2>Spela Uno Online</h2>
+<p>Här på vår sida kan du spela Uno online gratis utan att ladda ner eller registrera dig. Vi erbjuder en snabb och enkel spelupplevelse direkt i din webbläsare. Du kan utmana dig själv mot datorn spela det klassiska spelet gratis och utan nedladdning.</p>
+<a href="/play-uno-online" class="btn-play-uno-pdf"
+                >SPELA UNO ONLINE</a
+            >
+    </section>
+    <section class="features-articles">
 
-        .article-explain-carts {
-            display: grid;
-            grid-template-columns: minmax(510px, 1fr);
-            gap: 2rem;
-            background-color: #fff;
-            padding: 2rem;
-        }
-
-        h2 {
-            color: black;
-        }
-
-        .carta-roja {
-            max-width: 350px;
-            max-height: 150px;
-            background-image: url("/images/carta-roja.webp");
-        }
-
-        .cart-red p.cart-parrafo {
-            color: var(--red-color);
-            font-size: 1.1rem;
-            font-weight: 800;
-            font-family: "Lato", sans-serif;
-            margin: 0;
-            line-height: 1.5rem;
-            width: 130px;
-        }
-    </style>
+    </section>
+<div class="container-contact-form">
+    <ContactForm />
+</div>
 </Layout>
+
+<style>
+
+.prefooter-play-uno{
+    background-color: black;
+    color: white;
+    justify-items: center;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.container-contact-form {
+    background: #000;
+}
+
+.section-uno-regler-cta {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+        padding: 2.5rem;
+    }
+
+.uno-regler-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.article-explain-carts {
+    display: grid;
+    grid-template-columns: minmax(510px, 1fr);
+    gap: 2rem;
+    background-color: #fff;
+    padding: 2rem;
+}
+
+
+.carta-roja {
+    max-width: 350px;
+    max-height: 150px;
+    background-image: url("/images/carta-roja.webp");
+}
+
+.cart-red p.cart-parrafo {
+    color: var(--red-color);
+    font-size: 1.1rem;
+    font-weight: 800;
+    font-family: "Lato", sans-serif;
+    margin: 0;
+    line-height: 1.5rem;
+    width: 130px;
+}
+
+    </style>
