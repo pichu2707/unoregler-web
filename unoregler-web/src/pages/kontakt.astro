@@ -21,25 +21,33 @@ method="POST"
 <label for="message">Meddelande:</label><br />
 <textarea id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
 <button type="submit">Skicka</button>
+<div id="status"></div>
 </form>
 </Layout>
 
 <script>
 import { actions } from 'astro:actions';
-const form = document.getElementById('contact-form');
 
-const handleSubmit = async( event: Event) => {
-    event.preventDefault();
-    const form = event.target as HTMLFormElement;
-    const sendFormData = new FormData(form);
-    const result = await actions.sendSubscription(sendFormData);
-    if( result.data?.success) {
-        console.log('Form submitted successfully');
+const form = document.getElementById('contact-form') as HTMLFormElement;
+
+const statusDiv = document.getElementById('status');
+if (statusDiv) {
+    statusDiv.textContent = "¡Mensaje enviado!";
+}
+
+form.addEventListener( 'submit', async (e) => {
+    e.preventDefault();
+    const formData = new FormData(form);
+
+    //Llamada directa a la acción
+    const { data, error } = await actions.contact(formData);
+
+    if( error ) {
+        statusDiv!.textContent = `Error: ${error.message}`;
+    } else {
+        statusDiv!.textContent = 'Meddelandet skickades framgångsrikt!';
         form.reset();
     }
-};
+});
 
-if( form && form instanceof HTMLFormElement ) {
-    form.addEventListener('submit',e => handleSubmit(e) );
-} 
 </script>

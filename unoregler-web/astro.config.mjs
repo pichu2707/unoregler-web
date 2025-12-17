@@ -15,7 +15,7 @@ export default defineConfig({
             prefixDefaultLocale: false,
         }
     },
-
+    output: 'server', // Habilita SSR por defecto
     adapter: node(
         {
             mode: 'standalone',
