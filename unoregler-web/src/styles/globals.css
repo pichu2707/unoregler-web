@@ -3,6 +3,11 @@
   --yellow-color: #efd326;
   --blue-color: #0956bb;
   --green-color: #359810;
+}
+
+font {
+  font-family: "Lato", Helvetica, Arial, Lucida, sans-serif;
+  color: #fff;
   font-size: 18px;
 }
 
@@ -12,10 +17,6 @@ body {
 
 }
 
-font {
-  font-family: "Lato", Helvetica, Arial, Lucida, sans-serif;
-  color: #fff;
-}
 
 h1 {
   font-family: "Lato", sans-serif;
@@ -28,7 +29,12 @@ h1 {
 
 h2 {
   font-size: 2.5rem;
-  text-align: center;
+  margin: 0;
+}
+
+h3 {
+  font-size: 2rem;
+  margin: 1rem 0;
 }
 
 p {
@@ -44,13 +50,30 @@ a {
   text-decoration: none;
 }
 
-ul {
+li {
   font-size: 18px;
+  font-family: "Lato", sans-serif;
+  line-height: 2rem;
 }
 
 details {
   font-size: 18px;
 }
+
+#faq-uno-regler{
+    width: 100%;
+    max-width: 1080px;
+    margin: auto;
+    justify-items: center;
+    justify-self: center;
+}
+
+article {
+        display: grid;
+        width: 1080px;
+        min-width: 250px;
+        justify-self: center;
+    }
 
 .article-head {
     padding: 20px 0;
@@ -60,16 +83,9 @@ details {
     background: #000;
 }
 
-article {
-        display: grid;
-        width: 980px;
-        min-width: 250px;
-        justify-self: center;
-    }
 
 .article-explain-carts {
     display: grid;
     grid-template-columns: minmax(510px, 1fr);
-    gap: 2rem;
     padding: 2rem;
 }

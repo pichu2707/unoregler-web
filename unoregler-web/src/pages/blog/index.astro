@@ -33,15 +33,35 @@ const totalPages = Math.ceil(posts.length / postsPerPage);
 ---
 <Layout title="Blogg - UnoRegler.com" description="Utforska vår blogg för de senaste uppdateringarna, tipsen och strategierna om Uno och andra kortspel. Håll dig informerad med våra insiktsfulla artiklar och nyheter.">
     <Navbar />
-{paginatedPosts.map(post => (
-  <PostCard
-    title={post.title}
-    description={post.description}
-    image={post.image}
-    url={post.url}
-  />
-))}
-<nav>
+    <section>
+      <h1>Blogg</h1>
+      <p>Allt om Uno, andra populära spel och mycket mer: strategier, nyfikenheter och nyheter för kortspels- och spelälskare.</p>
+    </section>
+<div class="posts-grid">
+  {/* Post destacado arriba */}
+  {paginatedPosts.length > 0 && (
+    <div class="post-card post-card-large">
+      <PostCard
+        title={paginatedPosts[0].title}
+        description={paginatedPosts[0].description}
+        image={paginatedPosts[0].image}
+        url={paginatedPosts[0].url}
+      />
+    </div>
+  )}
+  {/* Los demás posts en dos columnas */}
+  {paginatedPosts.slice(1).map((post) => (
+    <div class="post-card">
+      <PostCard
+        title={post.title}
+        description={post.description}
+        image={post.image}
+        url={post.url}
+      />
+    </div>
+  ))}
+</div>
+<nav class="pagination">
   {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
     <a 
       href={`?page=${pageNum}`} 
@@ -53,3 +73,58 @@ const totalPages = Math.ceil(posts.length / postsPerPage);
 </nav>
 </Layout
 >
+
+<style>
+body{
+  background-color: black;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.post-card {
+  background: #000;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-card-large {
+  grid-column: 1 / -1;
+  font-size: 1.1em;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 2rem 0;
+}
+
+.pagination a {
+  background: #222;
+  color: #fff;
+  padding: 0.5em 1em;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+  display: inline-block;
+}
+
+.pagination a:hover,
+.pagination a[style*="font-weight: bold"] {
+  background: #e63946;
+  color: #fff;
+  font-weight: bold;
+  transform: scale(1.15);
+  z-index: 1;
+}
+
+
+</style>

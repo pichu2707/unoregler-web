@@ -9,6 +9,7 @@
   ],
   "compilerOptions": {
     "baseUrl": ".",
+    "types": ["astro/client"],
     "paths": {
       "@/*": [
         "src/*"
