@@ -4,18 +4,21 @@ import BannerG from "@/components/BannerG.astro"
 import BannerR from "@/components/BannerR.astro"
 import BannerY from "@/components/BannerY.astro"
 import Navbar from "@/components/Navbar.astro"
+import NavbarBlog from "@/components/NavbarBlog.astro"
 import Layout from "@/layouts/Layout.astro"
 import "@/styles/globals.css"
 ---
 <Layout title="Monopol Regler - Nya & Gamla regler + Omfattande Guide" description="Lär dig alla Monopol Regler här. Monopol är ett brädspel som spelats i Sverige i flera generationer. Lär dig hur du spelar Monopol här.">
-<Navbar />
+<NavbarBlog />
 <article class="article-head">
     <div>
         <h1>Monopol Regler</h1>
-    <img src="unoregler-web\public\images\img-roles\sv\monopol\Officiella-Monopol-Regler-navigera.webp" alt="Officiella Monopol Regler Navigera">
-    <img src="unoregler-web\public\images\img-roles\sv\monopol\Las-de-gamla-Monopol-regler.webp" alt="Läs de gamla Monopol regler">
-    <img src="unoregler-web\public\images\img-roles\sv\monopol\Kom-igang-med-Var-Guide-till-Monopol.webp" alt="Kom igång med Vår Guide till Monopol">
-    <img src="unoregler-web\public\images\img-roles\sv\monopol\Vanliga-fragor-om-monopol.webp" alt="Vanliga frågor om Monopol">
+        <div class="monopol-cards">
+          <img src="/images/img-roles/sv/monopol/Officiella-Monopol-Regler-navigera.webp" alt="Officiella Monopol Regler Navigera">
+          <img src="/images/img-roles/sv/monopol/Las-de-gamla-Monopol-regler.webp" alt="Läs de gamla Monopol regler">
+          <img src="/images/img-roles/sv/monopol/Kom-igang-med-Var-Guide-till-Monopol.webp" alt="Kom igång med Vår Guide till Monopol">
+          <img src="/images/img-roles/sv/monopol/Vanliga-fragor-om-monopol.webp" alt="Vanliga frågor om Monopol">
+        </div>
             <p>
                 Välkommen till vår stora guide till alla Monopol regler. Monopol är ett av världens mest populära brädspel och har fångat spelarnas intresse i generationer. Precis som <a href="/">Uno</a> är det ett spel som är en favorit även här i Sverige. Det är ett strategispel där du kämpar om fastigheter, pengar och makt. Målet är att skapa monopol genom att köpa och utveckla fastigheter tills dina motspelare går i konkurs.
             </p>
@@ -1008,4 +1011,16 @@ h2 {
     color: black;
 }
 
+.article-head {
+    justify-items: center;
+    text-align: center;
+    color: white;
+    width: 100%;
+}
+
+.monopol-cards img {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr) 1fr);
+  max-width: 250px;
+}
 </style>
