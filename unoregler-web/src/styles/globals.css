@@ -3,6 +3,7 @@
   --yellow-color: #efd326;
   --blue-color: #0956bb;
   --green-color: #359810;
+  font-size: 18px;
 }
 
 body {
@@ -57,4 +58,19 @@ details {
     text-align: center;
     color: white;
     background: #000;
+}
+
+article {
+        display: grid;
+        width: 980px;
+        min-width: 250px;
+        justify-self: center;
+    }
+
+.article-explain-carts {
+    display: grid;
+    grid-template-columns: minmax(510px, 1fr);
+    gap: 2rem;
+    background-color: #fff;
+    padding: 2rem;
 }
