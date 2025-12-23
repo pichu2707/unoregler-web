@@ -79,7 +79,7 @@ description='Spela Uno online gratis direkt i webbläsaren – inga nedladdninga
         <p>Att spela Uno online på vår webbplats är enkelt och roligt, både för nybörjare och erfarna spelare. Här är en steg-för-steg-guide för att komma igång.</p>
     </article>
     <article class="article-body">
-        <div>
+        <div class="enumerate-container">
             <p class="enumerate-green">8</p>
             <h3>Starta spelet</h3>
         </div>
@@ -88,7 +88,7 @@ description='Spela Uno online gratis direkt i webbläsaren – inga nedladdninga
         </p>
     </article>
     <article class="article-body">
-        <div>
+        <div class="enumerate-container">
             <p class="enumerate-yellow">3</p>
             <h3>Välj dina inställningar</h3>
         </div>
@@ -97,7 +97,7 @@ description='Spela Uno online gratis direkt i webbläsaren – inga nedladdninga
         </p>
     </article>
     <article class="article-body">
-        <div>
+        <div class="enumerate-container">
             <p class="enumerate-blue">5</p>
             <h3>Uno Online-regler</h3>
         </div>
@@ -109,7 +109,7 @@ description='Spela Uno online gratis direkt i webbläsaren – inga nedladdninga
             </ul>
     </article>
     <article class="article-body">
-        <div>
+        <div class="enumerate-container">
             <p class="enumerate-green">8</p>
             <h3>Specialkort och deras effekter</h3>
         </div>
@@ -121,7 +121,7 @@ description='Spela Uno online gratis direkt i webbläsaren – inga nedladdninga
         </ul>
     </article>
     <article class="article-body">
-        <div>
+        <div class="enumerate-container">
             <p class="enumerate-red">0</p>
             <h3>Nu kan du spela Uno online!</h3>
         </div>
@@ -189,6 +189,7 @@ Med Uno:s online-flerspelarläge kan du enkelt spela mot vänner och andra spela
 <BannerY
 image='public/images/uno-online-tips-og-strategier.webp'
 alt='tips och strategier för uno online'
+width='1080'
 title='Tips och strategier för Uno Online'
 loading='lazy'
 text='<p>Vill du öka dina chanser att vinna när du spelar Uno online?<br /> <strong>Här är några användbara tips och strategier som hjälper</strong> dig att bli en bättre spelare, både mot vänner och mot okända motståndare.</p>'
@@ -223,6 +224,106 @@ text='<p>Vill du öka dina chanser att vinna när du spelar Uno online?<br /> <s
     Här besvarar jag på ett tydligt sätt de vanligaste frågorna så att du kan njuta av spelet utan krångel.
     </p>`
 />
+<section class="prefooter">
+<h2>Varför spela Uno online på unoregler.com?</h2>
+<p>Att spela Uno online med oss på unoregler.com har många fördelar som gör upplevelsen smidig och rolig:</p>
+<ul>
+    <li>
+        <h3>Ingen nedladdning eller installation</h3>
+        <p>Vår plattform kräver inga nedladdningar eller installationer. Du kan börja spela Uno online gratis direkt i webbläsaren utan krångel.</p>
+    </li>
+    <li>
+        <h3>Gratis att spela</h3>
+        <p>Allt vårt innehåll är helt gratis! Oavsett om du spelar en kort match eller spenderar timmar med spelet kostar det ingenting.</p>
+    </li>
+    <li>
+        <h3>Intuitivt användargränssnitt</h3>
+        <p>Vår plattform erbjuder ett enkelt och intuitivt gränssnitt som är lätt att förstå, även för nybörjare. Du kommer snabbt in i spelet och kan fokusera på att ha roligt.</p>
+    </li>
+    <li>
+        <h3>Kommande funktioner: Flerspelarläge</h3>
+        <p>Vi planerar snart att introducera flerspelarlägen för upp till fyra spelare, vilket gör det möjligt att spela med vänner och andra spelare online.</p>
+    </li>
+</ul>
+
+</section>
 <Accordion items={faqItems}
 id="faq-uno-regler"/>
 </Layout>
+
+<style>
+.article-body{
+    max-width: 1080px;
+    margin: 0;
+}
+
+.bloc-section{
+    display: grid;
+    max-width: 1080px;
+    margin: 0;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    align-items: baseline;
+    justify-self: center;
+}
+
+.bloc-green, .bloc-red, .bloc-blue{
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.bloc-blue {
+  border: 10px solid var(--blue-color);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem;
+}
+.bloc-red {
+  border: 10px solid var(--red-color);
+  border-radius: 0;
+  padding: 1rem;
+}
+.bloc-green {
+  border: 10px solid var(--green-color);
+  border-radius: 8px 0 0 8px;
+  padding: 1rem;
+}
+
+.enumerate-container{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.enumerate-green, .enumerate-red, .enumerate-blue, .enumerate-yellow{
+    font-size: 2rem;
+    font-weight: bold;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.enumerate-green{
+    background-color: var(--green-color);
+    color: #fff;
+}
+
+.enumerate-red{
+    background-color: var(--red-color);
+    color: #fff;
+}
+
+.enumerate-blue{
+    background-color: var(--blue-color);
+    color: #fff;
+}
+
+.enumerate-yellow{
+    background-color: var(--yellow-color);
+    color: #fff;
+}
+
+</style>

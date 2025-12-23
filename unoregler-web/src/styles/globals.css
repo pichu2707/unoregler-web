@@ -1,3 +1,9 @@
+/* Borde azul para bloc-blue */
+.bloc-blue {
+  border: 2px solid var(--blue-color);
+  border-radius: 8px;
+  padding: 1rem;
+}
 :root {
   --red-color: #d72500;
   --yellow-color: #efd326;
