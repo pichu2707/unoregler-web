@@ -2,14 +2,15 @@
 import "@/styles/globals.css";
 
 interface Item {
+    id?: string;
     summary: string;
     content: string; // HTML content as string
     open?: boolean;
 }
 
-const { items = [] } = Astro.props as { items: Item[] };
+const { items = [], id } = Astro.props as { items: Item[]; id?: string };
 ---
-<section>
+<section id={id}>
     {items.map(({ summary, content, open }, i ) => (
         <details name="accordion" open={open} data-i={i}>
             <summary>{summary}</summary>

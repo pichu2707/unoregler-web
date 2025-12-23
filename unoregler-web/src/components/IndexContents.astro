@@ -100,7 +100,7 @@ import "@/styles/globals.css"
             kort från handen efter att du tagit upp ett kort.
         </p>
     </article>
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <h3>Specialkortens funktioner</h3>
             <img
@@ -110,6 +110,8 @@ import "@/styles/globals.css"
             height="250"
             loading="lazy"
             />
+        </div>
+        <div>
             <p>
                 <strong>Dra-två-kort</strong> – När du lägger det här kortet
                 måste nästa spelare dra 2 kort och stå över sin tur. Kortet kan
@@ -119,7 +121,7 @@ import "@/styles/globals.css"
             </p>
         </div>
     </article>
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="../../public/images/uno-return.webp"
@@ -128,6 +130,8 @@ import "@/styles/globals.css"
             height="250"
             loading="lazy"
             />
+        </div>
+        <div>
             <p>
                 <strong>Vänd-kort</strong> – När du lägger det här kortet byter
                 spelet riktgning. Om spelet går åt vänster byter ni håll åt höger
@@ -138,7 +142,7 @@ import "@/styles/globals.css"
             </p>
         </div>
     </article>
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="../../public/images/block-cards.webp"
@@ -157,7 +161,7 @@ import "@/styles/globals.css"
             om denna spelare inleder spelet.
         </p>
     </article>
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="images/uno-colors.webp"
@@ -177,7 +181,7 @@ import "@/styles/globals.css"
             om givaren, vilken färg spelet ska fortsätta med.
         </p>
     </article>
-    <article class="../../public/article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="images/uno-cards-4.webp"
@@ -202,7 +206,7 @@ import "@/styles/globals.css"
     img="images/Uno-Obs.webp"
     content="Om du tror att någon har lagt ett joker-dra-fyra-kort till dig på felaktigt sätt (dvs. Spelaren har ett matchande kort) kan du utmana spelaren. Den utmanade spelaren måste visa sin hand för dig (den som utmanat). Om du hade rätt får den utmanade spelaren dra fyra kort istället för dig. Men om du hade fel och den utmanade spelaren hade rätt måste du dra 4 kort PLUS ytterligare 2 kort (6 kort totalt)!"
     />
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="images/move-cards.webp"
@@ -225,7 +229,7 @@ import "@/styles/globals.css"
             det fortsatta spelet.
         </p>
     </article>
-    <article class="article-explain-carts">
+    <article class="article-explain-carts two-columns">
         <div>
             <img
             src="images/comodin-cards.webp"
@@ -355,5 +359,12 @@ import "@/styles/globals.css"
         min-height: 250px;
         width: 40%;
         min-width: 250px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: minmax(300px, 1fr) 2.5fr;
+    gap: 2rem;
+    align-items: center;
 }
 </style>

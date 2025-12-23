@@ -128,22 +128,24 @@ const { title, description } = Astro.props;
 ---
 
 <Layout
-    title="Uno Regler - Your Guide to Uno Rules and Online Play"
-    description="Welcome to Uno Regler, your ultimate guide to playing Uno online and understanding the rules in multiple languages."
+    title="Alla Uno regler lättillgängliga - Hur spelar man Uno?"
+    description="Här hittar du alla Uno regler till spelet. Du kommer igång på nolltid med vår guide. Vi lär dig hur du spelar Uno. Gratis lathund du kan ha med dig!"
 >
     <Navbar />
     <Carts />
     <BannerR 
+    id="hur-spelar-man-uno"
     text=`<p>Med vår how-to guide kommer du komma igång och spela Uno på nolltid. Guiden är väldigt lik vår stora guide till casino utan svensk licens och passar dig som aldrig spelat Uno och dig som vill friska upp minnet. Vi går igenom hur du spelar Uno och kommer igång snabbt. Vill du djupdyka i reglerna hittar du även de officiella Uno reglerna här på sidan.
     <br /><strong>Tid:</strong><ul><li>3 minuter</li></ul><strong>Papper och penna till poängräkning</strong><strong>Uno kortlek</strong><ul><li>Antal spelare: 2-10</li>
     </ul></p>`
     image="images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
-    title="En snabbguide: Hur spelar man Uno?"
+    title ="En snabbguide: Hur spelar man Uno?"
     alt="En snabbguide"
     width="25%"
     height="25%"/>
     <Rules />
     <BannerB 
+    id="officiella-uno-reglerna"
     image="/images/unoregler.com-logo.webp"
     loading="lazy"
     height="auto"
@@ -153,7 +155,7 @@ const { title, description } = Astro.props;
             paketet när du köper Uno. Perfekt för dig som inte har reglerna till
             hands och undrar över något. Letar du efter svar på en specifik
             fråga kanske du hittar den i vår <a
-                href="https://unoregler.com/#uno-regler-faq">FAQ</a
+                href="#faq-uno-regler">FAQ</a
             >.<br /><br /> Om du har en äldre verision av Uno kanske du saknar det
             relativt nya blandakortet och de individuella korten. Om du gör det så
             kan du bara strunta i de delar som beskriver dessa kort.<br /><br />
@@ -180,10 +182,10 @@ const { title, description } = Astro.props;
             på din fråga i vår Uno FAQ. Här hittar du nämligen svaren på de
             allra vanligaste frågorna som har med spelet att göra.<br /><br /> Vill
             du däremot komma igång fort rekommenderar vi vår <a
-                href="https://unoregler.com/#hur-spelar-man-uno">Uno guide</a
+                href="#hur-spelar-man-uno">Uno guide</a
             > eller att du läser Uno reglerna. Vill du däremot spara ner eller skriva
             ut reglerna kan du gå ner till vår <a
-                href="https://unoregler.com/#uno-regler-faq">Uno regler PDF</a
+                href="#faq-uno-regler">Uno regler PDF</a
             > här.<br /><br /> Saknas det någon fråga är du välkommen att höra av
             dig till oss så kanske vi kan hjälpa dig att hitta ett svar på din fråga.
             Vi kanske dessutom kan lägga till den bland frågorna som du hittar här
@@ -191,7 +193,7 @@ const { title, description } = Astro.props;
         </p>`
         />
 
-    <Accordion items={faqItems} />
+    <Accordion items={faqItems} id="faq-uno-regler"/>
     <BannerY 
     title="Uno Regler PDF"
     image="/images/faq-bannerg.webp"
@@ -209,10 +211,10 @@ const { title, description } = Astro.props;
             Uno reglerna tillgängliga ett klick bort. Perfekt när du inte har en
             internetanslutning tillgänglig!<br /><br />Vill du istället läsa
             reglerna online kan du klicka här: <a
-                href="https://unoregler.com/#officiella-uno-regler"
+                href="#officiella-uno-reglerna"
                 >Officiella Uno Regler</a
             >. Missa inte heller vår kom igång guide: <a
-                href="https://unoregler.com/#hur-spelar-man-uno"
+                href="#hur-spelar-man-uno"
                 >Hur spelar man Uno?
             </a>.
         </p>`
@@ -263,12 +265,6 @@ const { title, description } = Astro.props;
 </Layout>
 
 <style>
-    /* article {
-            display: grid;
-            width: 980px;
-            min-width: 250px;
-            justify-self: center;
-        } */
 
 .prefooter-play-uno{
     background-color: black;
@@ -291,12 +287,12 @@ const { title, description } = Astro.props;
         padding: 2.5rem;
     }
 
-/* .uno-regler-cta {
+.uno-regler-cta {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 1rem;
-} */
+}
 
 
 .carta-roja {

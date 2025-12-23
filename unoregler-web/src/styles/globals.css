@@ -71,6 +71,5 @@ article {
     display: grid;
     grid-template-columns: minmax(510px, 1fr);
     gap: 2rem;
-    background-color: #fff;
     padding: 2rem;
 }
