@@ -2,10 +2,37 @@
 import BannerB from '@/components/BannerB.astro';
 import BannerY from '@/components/BannerY.astro';
 import BannerG from '@/components/BannerG.astro';
+import Accordion from '@/components/Accordion.astro';
 import Navbar from '@/components/Navbar.astro';
 import Layout from '@/layouts/Layout.astro';
 import '@/styles/globals.css';
 
+const faqItems = [
+    {
+        summary:'Behöver jag skapa ett konto för att spela?',
+        content: 'Nej, du kan börja spela direkt utan att skapa något konto.'
+    },
+    {
+        summary:'Vilka enheter är kompatibla?',
+        content: 'Du kan spela Uno Online från vilken dator eller mobil enhet som helst med en modern webbläsare och internetuppkoppling.'
+    },
+    {
+        summary:'Vilka specialkort finns i Uno Online?',
+        content: 'Det finns kort som Hoppa över, Vänd, Dra två (+2), Joker och Joker Dra fyra (+4), alla med speciella effekter som kan förändra spelets gång.'
+    },
+    {
+        summary:'Hur använder man specialkorten strategiskt?',
+        content: 'Använd dem vid rätt tillfälle för att blockera motståndare, planera din hand och följ noga vad dina motståndare gör för att maximera dina vinstchanser.'
+    },
+    {
+        summary:'Vad händer om jag glömmer att trycka på “1” när jag har ett kort kvar?',
+        content: 'Om du glömmer att trycka på knappen “1” när du har ett kort kvar måste du dra två kort som straff.'
+    },
+    {
+        summary:'Finns det olika svårighetsnivåer?',
+        content: 'Ja, när du spelar mot AI kan du välja mellan 1–3 motståndare med olika svårighetsnivåer för att anpassa utmaningen efter din erfarenhet.'
+    },
+]
 ---
 <Layout
 title='Spela Uno Online Gratis – utan nedladdning'
@@ -196,4 +223,6 @@ text='<p>Vill du öka dina chanser att vinna när du spelar Uno online?<br /> <s
     Här besvarar jag på ett tydligt sätt de vanligaste frågorna så att du kan njuta av spelet utan krångel.
     </p>`
 />
+<Accordion items={faqItems}
+id="faq-uno-regler"/>
 </Layout>
