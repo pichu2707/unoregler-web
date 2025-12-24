@@ -6,6 +6,8 @@ import node from '@astrojs/node';
 
 import sitemap from "@astrojs/sitemap";
 
+import cloudflare from "@astrojs/cloudflare";
+
 // https://astro.build/config
 export default defineConfig({
     i18n: {
@@ -16,11 +18,7 @@ export default defineConfig({
         }
     },
     output: 'server', // Habilita SSR por defecto
-    adapter: node(
-        {
-            mode: 'standalone',
-        }
-    ),
+    adapter: cloudflare(),
 
     env: {
         schema: {
