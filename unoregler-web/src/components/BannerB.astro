@@ -52,15 +52,14 @@ const { id, image, title, alt, text, width, height } = Astro.props;
     a {
         color: var(--yellow-color);
     }
+    
     .img-container {
         display: flex;
         flex-direction: column;
         background-color: #f8f8f8;
         border-radius: 25px;
         align-items: center;
-        padding: 2rem;
-        gap: 1.5rem;
-        height: auto;
+        width: 30rem;
     }
 
     .text-container {
@@ -68,6 +67,7 @@ const { id, image, title, alt, text, width, height } = Astro.props;
         flex-direction: column;
         color: white;
         width: 31rem;
+        line-height: 1.2;
     }
 
 
