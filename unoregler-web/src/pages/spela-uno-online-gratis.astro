@@ -223,11 +223,6 @@ const faqItems = [
             <div class="card-bloc-red">
                 <img src="/public/images/Uno-Obs.webp" alt="" />
                 <h3>Joker Dra Fyra (+4)</h3>
-                <p></p>
-            </div>
-            <div class="card-bloc-red">
-                <img src="/public/images/Uno-Obs.webp" alt="" />
-                <h3>Joker Dra Fyra (+4)</h3>
                 <p>
                     Tillåter dig att välja en färg och tvingar nästa spelare att
                     dra fyra kort. I online-versionen kan du bara spela detta
@@ -240,7 +235,7 @@ const faqItems = [
             text="<p>Just nu kan du inte spela Uno online direkt från vår webbplats med dina vänner, eftersom du behöver ladda ner spelet till din mobil.<br />Du kan göra det via den officiella appen på <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
             image="public/images/Uno-Obs.webp"
             alt="spela uno online med vänner"
-            width="550"
+            width="350"
         />
         <article class="article-body">
             <h2>Hur man spelar Uno online med vänner</h2>
@@ -279,7 +274,7 @@ const faqItems = [
         <BannerY
             image="public/images/uno-online-tips-og-strategier.webp"
             alt="tips och strategier för uno online"
-            width="1080"
+            width="550"
             title="Tips och strategier för Uno Online"
             loading="lazy"
             text="<p>Vill du öka dina chanser att vinna när du spelar Uno online?<br /> <strong>Här är några användbara tips och strategier som hjälper</strong> dig att bli en bättre spelare, både mot vänner och mot okända motståndare.</p>"
@@ -326,6 +321,7 @@ const faqItems = [
         <BannerG
             image="public/images/frequently-asked-questions-about-uno-online.webp"
             alt="spela uno online gratis"
+            width="500px" 
             title="Vanliga frågor om Uno Online"
             loading="lazy"
             text=`<p><strong>Har du frågor om hur Uno Online fungerar?</strong><br />
@@ -385,10 +381,9 @@ const faqItems = [
 
         .bloc-section {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            max-width: 1080px;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
             margin: 0;
-            align-items: baseline;
+            align-items: stretch;
             justify-self: center;
         }
 
@@ -398,6 +393,9 @@ const faqItems = [
             padding: 1rem;
             border-radius: 8px;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
         }
 
         .bloc-blue {
@@ -459,27 +457,37 @@ const faqItems = [
 
         .special-bloc {
             max-width: 1080px;
-            margin: 0;
-            border: 1px solid var(--red-color);
-
+            margin: 2rem auto;
+            border: 10px solid var(--red-color);
+            border-bottom: 30px solid var(--red-color);
+            border-radius: 8px;
+            
             img {
                 max-width: 100%;
                 width: 100px;
                 height: auto;
+                margin: 0 auto;
             }
         }
 
         .red-bloc {
             background-color: var(--red-color);
             color: #fff;
+            padding: 1rem 0;
+
+            p {
+                padding: 0;
+            }
         }
 
         .card-bloc-red {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
             gap: 1rem;
             align-items: center;
             justify-content: center;
         }
+
+        
     </style></Layout
 >
