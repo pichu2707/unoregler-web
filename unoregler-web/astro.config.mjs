@@ -6,7 +6,7 @@ import node from '@astrojs/node';
 
 import sitemap from "@astrojs/sitemap";
 
-import cloudflare from "@astrojs/cloudflare";
+// import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
@@ -18,9 +18,9 @@ export default defineConfig({
             prefixDefaultLocale: false,
         }
     },
-    output: 'static',
-    // output: 'server', // Habilita SSR por defecto
-    adapter: cloudflare(),
+    // output: 'static',
+    output: 'server', // Habilita SSR por defecto
+    // adapter: cloudflare(),
 
     env: {
         schema: {
@@ -65,5 +65,5 @@ export default defineConfig({
             //     }
             // }
         }
-    )],
-    });
+        )],
+});
