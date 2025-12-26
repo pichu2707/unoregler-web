@@ -105,3 +105,12 @@ footer {
   width: 100%;
   padding: 0;
 }
+
+img {
+    max-width: 550px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+    padding: 20px 0;
+}
