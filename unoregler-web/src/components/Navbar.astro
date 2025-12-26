@@ -1,14 +1,26 @@
 ---
 import "@/styles/globals.css";
+import "@/styles/navbar.css";
 ---
 
-<nav class="navbar">
+<nav class="navbar" id="navbar">
     <div class="logo">
         <a href="/">
             <img src="/images/unoregler.com-logo.webp" alt="logo" />
         </a>
     </div>
-    <ul>
+    <!-- Botón del menú móvil -->
+    <button 
+        class="hamburger" 
+        data-menu-toggle
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <ul data-menu>
         <li><a href="/">Uno Rules</a></li>
         <li><a href="/spela-uno-online-gratis">Play uno online for free</a></li>
         <li><a href="#">Play more games free</a></li>
@@ -17,7 +29,9 @@ import "@/styles/globals.css";
         <li><a href="/kontakt">Contact</a></li>
     </ul>
 </nav>
-
+<script>
+    import '@/scripts/menu.js';
+</script>
 <style>
     .navbar {
         display: flex;
@@ -26,29 +40,103 @@ import "@/styles/globals.css";
         padding: 10px 20px;
         background-color: #000;
         margin: 0 auto;
-        padding: 0;
+        position: relative;
+        z-index: 100;
     }
     .logo {
         width: 100px;
     }
-    ul {
+    .logo img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        z-index: 110;
+        padding-right: 20px;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 40px;
+        height: 5px;
+        margin-bottom: 7px;
+        background-color: var(--red-color);
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+
+    ul[data-menu] {
         display: grid;
         gap: 5px;
         grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-        width: 80%;
+        width: 100%;
+        transition: all 0.3s;
+        background: none;
+        position: static;
     }
-    li {
+
+    ul[data-menu] li {
         list-style: none;
-        background: #d72500;
+        background: var(--red-color);
         align-content: center;
         height: 75px;
         align-items: center;
         text-align: center;
     }
-    a {
+    ul[data-menu] a {
         text-decoration: none;
         color: white;
         padding: 10px 15px;
         display: block;
     }
+    @media (max-width: 780px) {
+        .hamburger {
+            display: flex;
+            display: block;
+        }
+
+        ul[data-menu] {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 60px;
+            left: 0;
+            width: 100vw;
+            background: #000;
+            z-index: 105;
+            grid-template-columns: 1fr;
+        }
+        ul[data-menu].menu-open {
+            display: flex !important;
+        }
+        ul[data-menu] li {
+            width: 100vw;
+            height: 50px;
+            background: black;
+        }
+        ul[data-menu] a {
+            padding: 15px;
+        }
+
+        .menu-open li {
+            border-bottom: 1px solid var(--red-color);
+            list-style: none;
+        }
+
+        .menu-open li a {
+            color: white;
+            padding: 20px 0;
+        }
+    } 
 </style>
