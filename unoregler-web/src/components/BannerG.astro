@@ -2,6 +2,7 @@
 import "@/styles/globals.css";
 
 interface Props {
+    id?: string;
     image: string;
     title: string;
     alt?: string;
@@ -11,9 +12,9 @@ interface Props {
     loading?: "eager" | "lazy";
 }
 
-const { image, title, alt, text, width, height } = Astro.props;
+const { id, image, title, alt, text, width, height } = Astro.props;
 ---
-<section class="banner">
+<section class="banner" id={id}>
     <div class="img-container">
     <img src={ image } alt={ alt } width={ width } height={ height } />
 </div>

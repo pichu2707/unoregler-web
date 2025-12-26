@@ -4,7 +4,6 @@ import "@/styles/globals.css"
 ---
 
 
-<section class="content-body-white">
     <article class="article-explain-carts">
         <div class="text-content">
             <h2>Innehåll</h2>
@@ -63,9 +62,9 @@ import "@/styles/globals.css"
         </ol>
         <div>
             <img
-            src="../../public/images/img-roles/sv/cards/borja-spela.webp"
+            class="img-containerg"
+            src="/images/img-roles/sv/cards/borja-spela.webp"
             alt="borja-spela"
-            width="1080"
             loading="lazy"
             />
         </div>
@@ -313,7 +312,9 @@ import "@/styles/globals.css"
             /><br /> Om ingen spelare har blivit av med alla sina kort när DRA-högen
             är tom, blandas KASTA-högen igen och spelet fortsätter.
         </p>
-        <img src="../../public/images/img-roles/sv/cards/Uno-regler.webp" alt="uno-regler" />
+        <img 
+        class="img-container"
+        src="/public/images/img-roles/sv/cards/Uno-regler.webp" alt="uno-regler" />
     </article>
     <article class="article-explain-carts">
         <h2>Poängräkning</h2>
@@ -345,7 +346,6 @@ import "@/styles/globals.css"
             den spelare som har lägst poäng.
         </p>
     </article>
-</section>
 
 <style>
     img {
@@ -356,10 +356,26 @@ import "@/styles/globals.css"
         min-width: 250px;
 }
 
+.article-explain-carts{
+    display: block;
+    max-width: 100%;
+    width: 100%;
+}
 .two-columns {
     display: grid;
-    grid-template-columns: minmax(300px, 1fr) 2.5fr;
+    grid-template-columns: minmax(300px, 1fr);
     gap: 2rem;
     align-items: center;
+    padding: 20px 20px;
+}
+html, body{
+margin: 0; 
+padding: 0;
+overflow-x: hidden;
+width: 100%;
+}
+
+section.banner{
+box-sizing: border-box;
 }
 </style>

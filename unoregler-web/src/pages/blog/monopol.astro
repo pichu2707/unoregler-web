@@ -3,7 +3,6 @@ import BannerB from "@/components/BannerB.astro"
 import BannerG from "@/components/BannerG.astro"
 import BannerR from "@/components/BannerR.astro"
 import BannerY from "@/components/BannerY.astro"
-import Navbar from "@/components/Navbar.astro"
 import NavbarBlog from "@/components/NavbarBlog.astro"
 import Layout from "@/layouts/Layout.astro"
 import "@/styles/globals.css"
@@ -15,10 +14,21 @@ import "@/styles/globals.css"
       <div>
           <h1>Monopol Regler</h1>
           <div class="monopol-cards">
-            <img src="/images/img-roles/sv/monopol/Officiella-Monopol-Regler-navigera.webp" alt="Officiella Monopol Regler Navigera">
-            <img src="/images/img-roles/sv/monopol/Las-de-gamla-Monopol-regler.webp" alt="Läs de gamla Monopol regler">
-            <img src="/images/img-roles/sv/monopol/Kom-igang-med-Var-Guide-till-Monopol.webp" alt="Kom igång med Vår Guide till Monopol">
-            <img src="/images/img-roles/sv/monopol/Vanliga-fragor-om-monopol.webp" alt="Vanliga frågor om Monopol">
+            <a href="#officiella-monopol-regler-navigera">
+              <img 
+              id="officiella-monopol-regler-navigera"
+              src="/images/img-roles/sv/monopol/Officiella-Monopol-Regler-navigera.webp" 
+              alt="Officiella Monopol Regler Navigera">
+            </a>
+            <a href="#gamla-monopol-regler">
+              <img src="/images/img-roles/sv/monopol/Las-de-gamla-Monopol-regler.webp" alt="Läs de gamla Monopol regler">
+            </a>
+            <a href="#kom-igang-med-var-guide-till-monopol">
+              <img src="/images/img-roles/sv/monopol/Kom-igang-med-Var-Guide-till-Monopol.webp" alt="Kom igång med Vår Guide till Monopol">
+            </a>
+            <a href="#faq-monopol">
+              <img src="/images/img-roles/sv/monopol/Vanliga-fragor-om-monopol.webp" alt="Vanliga frågor om Monopol">
+            </a>
           </div>
               <p>
                   Välkommen till vår stora guide till alla Monopol regler. Monopol är ett av världens mest populära brädspel och har fångat spelarnas intresse i generationer. Precis som <a href="/">Uno</a> är det ett spel som är en favorit även här i Sverige. Det är ett strategispel där du kämpar om fastigheter, pengar och makt. Målet är att skapa monopol genom att köpa och utveckla fastigheter tills dina motspelare går i konkurs.
@@ -213,7 +223,8 @@ Eftersom banken har hand om pengarna har banken också hand om lagfartsbevisen, 
 
   <p>Där har ni de officiella Monopol reglerna som ni får med i förpackningen när ni köper spelet! För er som har en gammal version av spelet kan ni använda dessa regler vi precis gått igenom. Med det sagt kommer vi även nu gå igenom de gamla reglerna precis som ni fick dem också.</p>
 </article>
-<BannerB 
+<BannerB
+id="gamla-monopol-regler" 
 title="Monopol Regler (gamla): Läs de Gamla reglerna"
 text=`<p>Har du en äldre version av Monopol hemma och vill spela enligt de regler som gällde förr? Då är du på rätt plats! Monopol har genom åren uppdaterats flera gånger, vilket innebär att vissa regler har förändrats.</p><br />
 
@@ -331,7 +342,8 @@ height="auto"
     
       <p>Där har ni de gamla Monopol-reglerna, presenterade i sin helhet.</p>
 </article>
-<BannerG 
+<BannerG
+id="kom-igang-med-var-guide-till-monopol" 
 title="Vår Guide till alla Monopol Regler"
 text=`<p>Vill du lära dig allt om Monopol regler, både gamla och nya? Då är detta den ultimata guiden för dig!</p><br />
 
@@ -996,6 +1008,7 @@ height="auto"
   <p>Med dessa strategier är du väl rustad att vinna mot dina motståndare.</p>
 </article>
 <BannerY 
+id="faq-monopol"
 title="Vanliga frågor om Monopol"
 text=`Har du funderingar kring Monopol regler? Här besvarar vi de vanligaste frågorna om spelet! Hur mycket pengar får varje spelare? Vad händer om en spelare inte kan betala hyran? Får man köpa fastigheter från andra spelare? Vi går igenom både de officiella reglerna och de mest populära husreglerna så att du kan spela Monopol på det sätt som passar dig bäst.
 
@@ -1079,10 +1092,11 @@ h2 {
     width: 100%;
 }
 
-.monopol-cards img {
+.monopol-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr) 1fr);
-  max-width: 250px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
 }
 
 .img-monopol{

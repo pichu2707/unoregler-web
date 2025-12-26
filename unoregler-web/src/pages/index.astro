@@ -145,11 +145,10 @@ const { title, description } = Astro.props;
         text=`<p>Med vår how-to guide kommer du komma igång och spela Uno på nolltid. Guiden är väldigt lik vår stora guide till casino utan svensk licens och passar dig som aldrig spelat Uno och dig som vill friska upp minnet. Vi går igenom hur du spelar Uno och kommer igång snabbt. Vill du djupdyka i reglerna hittar du även de officiella Uno reglerna här på sidan.
     <br /><strong>Tid:</strong><ul><li>3 minuter</li></ul><strong>Papper och penna till poängräkning</strong><strong>Uno kortlek</strong><ul><li>Antal spelare: 2-10</li>
     </ul></p>`
-        image="images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
+        image="/images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
         title="En snabbguide: Hur spelar man Uno?"
         alt="En snabbguide"
-        width="25%"
-        height="25%"
+        width="100%"
     />
     <Rules />
     <BannerB
@@ -176,11 +175,10 @@ const { title, description } = Astro.props;
     />
     <IndexContents />
     <BannerG
+    id="faq-vanliga"
         image="/images/faq-bannerg.webp"
         alt="Officiella Unoregler"
         loading="lazy"
-        width="510"
-        height="510"
         title="Uno FAQ – Vanliga frågor"
         text=`<p>
             Undrar du över något specifikt är chansen stor att du hittar svaret
@@ -200,12 +198,11 @@ const { title, description } = Astro.props;
 
     <Accordion items={faqItems} id="faq-uno-regler" />
     <BannerY
+        id="pdf-med"
         title="Uno Regler PDF"
         image="/images/faq-bannerg.webp"
         alt="Uno Regler PDF"
         loading="lazy"
-        width="510"
-        height="510"
         text=`<p>
             Få de kompletta Uno-reglerna i en <strong>praktisk PDF, helt gratis!</strong> Du får även en fullständig <strong>infographic</strong> som sammanfattar spelet på ett tydligt och lättförståeligt sätt.<br
             /><br /> Både PDF:en och infografiken är perfekta att <strong>skriva ut eller spara på din enhet</strong>.
@@ -214,15 +211,13 @@ const { title, description } = Astro.props;
     <section class="section-uno-regler-cta">
         <div class="uno-regler-cta">
             <img
-                class="img-regle-pdf"
-                src="images/img-roles/sv/cards/Uno-regler-pdf.webp"
+                class="img-regle-pdf container-img"
+                src="/images/img-roles/sv/cards/Uno-regler-pdf.webp"
                 alt="uno-regler pdf"
                 loading="lazy"
-                width="510"
-                height="510"
             />
             <a
-                href="images/img-roles/sv/Uno-regler-PDF.pdf"
+                href="/images/img-roles/sv/Uno-regler-PDF.pdf"
                 download
                 class="btn-play-uno-pdf">LADDA NER UNO REGLER PDF</a
             >
@@ -258,6 +253,7 @@ const { title, description } = Astro.props;
 </Layout>
 
 <style>
+
     .prefooter-play-uno {
         background-color: black;
         color: white;
@@ -277,6 +273,25 @@ const { title, description } = Astro.props;
         justify-content: center;
         gap: 3rem;
         padding: 2.5rem;
+        max-width: 1080px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    @media (max-width: 900px) {
+        .section-uno-regler-cta {
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.5rem 10px;
+        }
+        .uno-regler-cta img {
+            max-width: 100%;
+            height: auto;
+        }
+        .uno-regler-cta {
+            width: 100%;
+        }
     }
 
     .uno-regler-cta {
@@ -300,5 +315,9 @@ const { title, description } = Astro.props;
         margin: 0;
         line-height: 1.5rem;
         width: 130px;
+    }
+
+    body {
+        background-color: #FFF;
     }
 </style>
