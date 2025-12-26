@@ -44,7 +44,6 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
         </div>
     </article>
     <section class="container-table">
-        <div class="table-top-svensks">
             <table>
                 <thead>
                     <tr>
@@ -128,7 +127,6 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
                     </tr>
                 </tbody>
             </table>
-        </div>
     </section>
     <article class="article-body">
         <div>
@@ -407,9 +405,9 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
                 src="/images/img-roles/sv/vad-ar-ett-mga-casino.webp"
                 alt="Vad är ett MGA casino?"
                 loading="lazy"
-                width="1080"
-                height="608"
+                width="100%"
             />
+
         </div>
         <h2>Vad är ett MGA Casino?</h2>
         <p>
@@ -437,9 +435,10 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
 </Layout>
 
 <style>
+
     .header-blog{
         background-color: #000;
-        padding: 40px 20px;
+        padding: 40px ;
     }
 
     h2 {
@@ -449,6 +448,7 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
     table {
         font-size: 1.5rem;
         border: 1px solid;
+        max-width: 1080px;
         width: 100%;
         border-radius: 5px;
         border-collapse: collapse;
@@ -476,14 +476,60 @@ import TopplistaSv from "@/components/TopplistaSv.astro";
     }
 
     .container-table table {
-        width: 1080px;
+        width: 100%;
+        max-width: 1080px;
     }
 
     .article-body {
         width: 100%;
+        max-width: 1080px;
         justify-items: center;
         background-color: #fff;
         color: black;
         padding: 40px 0;
+    }
+
+/* Media Query para móviles (ejemplo: hasta 768px) */
+@media (max-width: 768px) {
+
+table, thead, tbody, th, td, tr {
+    display: block; /* Transforma la tabla en elementos de bloque */
+    
+    }
+
+thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+}
+
+tr {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+td {
+    border: none;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 14px;
+    text-align: left;
+}
+
+/* Usamos pseudo-elemento '::before' para mostrar el encabezado */
+td::before {
+    content: attr(data-label); /* El texto del header se pone aquí */
+    position: absolute;
+    left: 10px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: bold;
+    text-align: left;
+}
+
+    .container-table table {
+        maX-width: 350px;
+    }
     }
 </style>

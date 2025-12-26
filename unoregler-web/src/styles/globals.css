@@ -12,8 +12,10 @@ font {
 }
 
 body {
-  margin: 0 auto;
-  background-color: #fff;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  overflow-x: hidden;
 }
 
 
@@ -74,12 +76,11 @@ article {
   width: 100%;
   min-width: 250px;
   justify-self: center;
+  padding: 0;
 }
 
 footer {
   width: 100%;
-  margin: auto;
-  padding: 20px;
   justify-content: center;
 
 }
@@ -102,4 +103,5 @@ footer {
 .article-body {
   max-width: 1080px;
   width: 100%;
+  padding: 0;
 }
