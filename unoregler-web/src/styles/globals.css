@@ -122,6 +122,7 @@ details {
   margin: auto;
   justify-items: center;
   justify-self: center;
+  padding:0 0 40px 0;
 }
 
 article {
