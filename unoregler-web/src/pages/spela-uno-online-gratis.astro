@@ -50,7 +50,7 @@ const faqItems = [
         class="game-container"
         style="display: flex; flex-direction: column; align-items: center; margin-bottom: 2rem;"
     >
-        <h2 style="margin: 1rem 0;">Spela Uno Online Gratis</h2>
+        <h2 class="title-game">Spela Uno Online Gratis</h2>
         <iframe
             src="/game/index.html"
             title="UNO Online Local"
@@ -373,6 +373,18 @@ const faqItems = [
     </section>
 
 <style>
+
+    .game-container {
+        background-color: black;
+        padding: 40px 0;
+    }
+
+    .title-game {
+        color: white;
+        margin: 1rem 0;
+        text-align: center;
+    }
+
     .article-body {
         max-width: 1080px;
         margin: 0;
@@ -436,16 +448,22 @@ const faqItems = [
     .enumerate-green {
         background-color: var(--green-color);
         color: #fff;
+        font-style: normal;
+
     }
 
     .enumerate-red {
         background-color: var(--red-color);
         color: #fff;
+        font-style: normal;
+
     }
 
     .enumerate-blue {
         background-color: var(--blue-color);
         color: #fff;
+        font-style: normal;
+
     }
 
     .enumerate-yellow {
