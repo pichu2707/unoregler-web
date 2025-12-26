@@ -76,7 +76,8 @@ article {
   width: 100%;
   min-width: 250px;
   justify-self: center;
-  padding: 0;
+  padding: 40px 20px;
+
 }
 
 footer {
@@ -85,7 +86,6 @@ footer {
 
 }
 .article-head {
-    padding: 20px 0;
     justify-items: center;
     text-align: center;
     color: white;
@@ -103,14 +103,11 @@ footer {
 .article-body {
   max-width: 1080px;
   width: 100%;
-  padding: 0;
 }
 
 img {
-    max-width: 550px;
     width: 100%;
     height: auto;
     display: block;
     margin: auto;
-    padding: 20px 0;
 }

@@ -1,16 +1,18 @@
 ---
 import "@/styles/globals.css";
 import Layout from "@/layouts/Layout.astro";
+import NavbarBlog from "@/components/NavbarBlog.astro";
 ---
 <Layout
     title="Hur många kort i Uno? Här är allt du behöver veta! - Unoregler.com"
     description="Upptäck hur många kort som ingår i ett standard Uno-kortlek. Lär dig om de olika typerna av kort och deras funktioner i spelet Uno."
     >
-<section>
+    <NavbarBlog />
+<section class="img-header">
     <img 
     src="/images/img-roles/sv/hur-manga-kort/hur-manga-kort-i-uno-finns-det.webp" 
     alt="hur många kort i uno"
-    width="350" />
+    width="100" />
 </section>
 <article class="article-body">
 <h2>Hur många kort i Uno? Här är den ultimata guiden!</h2>
@@ -106,3 +108,19 @@ import Layout from "@/layouts/Layout.astro";
   <p><strong>Backgammon</strong> kan till en början verka vara komplicerat men med vår backgammon guide kommer du lära dig att spela på nolltid.</p>
 </article>
 </Layout>
+
+<style>
+  .img-header{
+    width: 100%;
+    padding-top: 20px;
+    /* margin: 0 auto 20px auto; */
+  }
+
+  img {
+    max-width: 1080px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+  }
+</style>
