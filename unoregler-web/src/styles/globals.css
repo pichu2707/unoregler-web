@@ -23,7 +23,6 @@ h1 {
   font-size: 3rem;
   text-align: center;
   font-weight: 700;
-  line-height: 2rem;
 }
 
 h2 {
@@ -62,20 +61,28 @@ details {
 }
 
 #faq-uno-regler{
-    width: 100%;
-    max-width: 1080px;
-    margin: auto;
-    justify-items: center;
-    justify-self: center;
+  width: 100%;
+  max-width: 1080px;
+  margin: auto;
+  justify-items: center;
+  justify-self: center;
 }
 
 article {
-        display: grid;
-        width: 1080px;
-        min-width: 250px;
-        justify-self: center;
-    }
+  display: grid;
+  max-width: 1080px;
+  width: 100%;
+  min-width: 250px;
+  justify-self: center;
+}
 
+footer {
+  width: 100%;
+  margin: auto;
+  padding: 20px;
+  justify-content: center;
+
+}
 .article-head {
     padding: 20px 0;
     justify-items: center;
@@ -91,13 +98,6 @@ article {
     padding: 2rem;
 }
 
-footer {
-  width: 100%;
-  margin: auto;
-  padding: 20px;
-  justify-content: center;
-
-}
 
 .article-body {
   max-width: 1080px;

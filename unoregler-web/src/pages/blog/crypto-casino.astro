@@ -2,9 +2,9 @@
 import "@/styles/globals.css"
 import "@/styles/boton.css"
 import "@/styles/toplistcasinos.css"
-import Navbar from "@/components/Navbar.astro"
 import Layout from "@/layouts/Layout.astro"
 import Accordion from "@/components/Accordion.astro"
+import NavbarBlog from "@/components/NavbarBlog.astro"
 
 interface Props {
     data?: {
@@ -83,49 +83,49 @@ const { data = defaultData } = Astro.props;
 ---
 
 <Layout title="Crypto Casino Guide 2025 – Spela säkert med Bitcoin & krypto" description="Utförlig guide till kryptocasino med licenser, bonusar, skatt och provably fair-spel. Lär dig sätta in med Bitcoin och välj rätt casino med trygghet.">
-<Navbar />
-<section>
+<NavbarBlog />
+<section class="header-blog">
     <h1 class="toplist--casino-heading">Crypto­ casinon – Den kompletta guiden för svenska spelare 2025</h1>
     <article class="article-head">     
         <p>Crypto casino­n växer fram som en av de mest omskrivna trenderna i spelvärlden just nu. Med Bitcoin (BTC) , Ethereum (ETH) och andra kryptovalutor som betalmedel lockas svenska spelare av snabba insättningar, låga avgifter och en känsla av större frihet.
-    
-    Samtidigt är marknaden komplex eftersom crypto ­casinon saknar svensk licens vilket innebär både risker och möjligheter. I denna guide går vi igenom allt du behöver veta så att du kan fatta välgrundade beslut innan du spelar med dina digitala mynt.
-</p>
-    
-    <p>Av: Uno Larsson</p>
-    <p>Senast uppdaterad: 23/10/2025</p>
+            
+            Samtidigt är marknaden komplex eftersom crypto ­casinon saknar svensk licens vilket innebär både risker och möjligheter. I denna guide går vi igenom allt du behöver veta så att du kan fatta välgrundade beslut innan du spelar med dina digitala mynt.
+        </p>
+        
+        <p>Av: Uno Larsson</p>
+        <p>Senast uppdaterad: 23/10/2025</p>
     </article>
-</section>
-<section class="toplist-casino">
-    {
-        data.map(( item ) => (
-        <div class="casino-row-container">
-            <div class="toplist-casino-color">
-                <h3>{item.title}</h3>
-            </div>
-<div class="toplist-casino-crypto">
-<p class="toplist--casino-crypto-text">{item.subtitle}</p>
-</div>
-<div class="toplist-casino-list">
-<ul class="checklist">
-{item.features.map(( feature ) => (
-<li>{feature}</li>
-))}
-</ul>
-</div>
-<div class="toplist-casino-rate">
-    <p>{item.rating || "5.0"}</p>
-    <p class="rate-stars">★★★★★</p>
-</div>
-<div class="toplist-casino-btn">
-<a href={item.link ||  "https://toptaxfreecasinos.com/"}
-                        class="btn-casino"
-                    >&#10003; SPELAR HÄR</a>
-</div>
-        </div>    
-    ))
-
-    }
+    <section class="toplist-casino">
+        {
+            data.map(( item ) => (
+            <div class="casino-row-container">
+                <div class="toplist-casino-color">
+                    <h3>{item.title}</h3>
+                </div>
+    <div class="toplist-casino-crypto">
+    <p class="toplist--casino-crypto-text">{item.subtitle}</p>
+    </div>
+    <div class="toplist-casino-list">
+    <ul class="checklist">
+    {item.features.map(( feature ) => (
+    <li>{feature}</li>
+    ))}
+    </ul>
+    </div>
+    <div class="toplist-casino-rate">
+        <p>{item.rating || "5.0"}</p>
+        <p class="rate-stars">★★★★★</p>
+    </div>
+    <div class="toplist-casino-btn">
+    <a href={item.link ||  "https://toptaxfreecasinos.com/"}
+                            class="btn-casino"
+                        >&#10003; SPELAR HÄR</a>
+    </div>
+            </div>    
+        ))
+    
+        }
+    </section>
 </section>
 <article class="article-body">
     <h2>Bästa crypto casino – augusti 2025 topplista</h2>
@@ -756,5 +756,10 @@ tr {
     background-color: #fff;
     color: black;
     padding: 40px 0;
+}
+
+.header-blog{
+    background-color: #000;
+    padding: 40px 20px;
 }
 </style>
