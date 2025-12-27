@@ -167,7 +167,7 @@ const faqItems = [
 <article class="article-body">
 <h2>Vanliga frågor om Uno Reverse Card</h2>
 </article>
-<Accordion items={faqItems} />
+<Accordion items={faqItems} id="faq-uno-regler"/>
 <article class="article-body">
  <h2>Slutsats</h2>
   <p>Uno Reverse Card är ett av de mest mångsidiga och strategiska korten i Uno. Med förmågan att vända spelriktningen kan detta kort förändra utgången av spelet och skapa nya möjligheter för att överlista dina motståndare. Oavsett om du spelar i en tvåspelarmatch eller en större grupp, ger Uno Reverse Card dig möjligheten att kontrollera spelets gång och planera smarta drag.</p>
@@ -201,3 +201,25 @@ const faqItems = [
   <p>Om du gillar kortspel och strategispel kan du även läsa om Plump, Backgammon, och olika patiensspel som Las Vegas patiens.</p>
 </article>
 </Layout>
+
+<style>
+      img {
+        display: grid;
+        margin: 0 auto;
+        height: auto;
+        min-height: 250px;
+        width: 100%;
+        max-width: 1080px;
+        min-width: 250px;
+        object-fit: contain;
+        max-height: 500px;
+}
+
+    .article-body, .prefooter {
+        max-width: 1080px;
+        margin: 0;
+        padding: 40px 20px;
+    }
+
+
+</style>
