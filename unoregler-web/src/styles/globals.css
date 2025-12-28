@@ -37,6 +37,7 @@ html, body{
   overflow-x: hidden;
   width: 100%;
 }
+
 body {
   /* Títulos y párrafos responsivos */
   h1 {
@@ -171,6 +172,17 @@ footer {
 .article-body ul{
   padding: 0;
 }
+
+.article-prefooter {
+  background: #000;
+  color: white;
+  max-width: 100%;
+  width: 100%;
+  padding: 40px 0;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
 @media (max-width: 600px) {
   .article-body,
   .article-head,
@@ -190,4 +202,8 @@ img {
     width: 100%;
     height: auto;
 }
+}
+
+.container-img{
+  max-height: 550px;
 }

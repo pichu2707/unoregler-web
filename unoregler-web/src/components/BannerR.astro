@@ -9,14 +9,15 @@ interface Props {
     text?: string;
     width?: string | number;
     height?: string | number;
+    loading?: "eager" | "lazy";
 }
 
-const { id, image, title, alt, text, width, height } = Astro.props;
+const { id, image, title, alt, text, width, height, loading } = Astro.props;
 ---
 
 <section class="banner">
 <div class="img-container">
-    <img id={ id } src={ image } alt={ alt } width={ width } height={ height } />
+    <img id={ id } src={ image } alt={ alt } width={ width } height={ height } loading={ loading ?? "eager" } />
     </p>
 </div>    
 <div class="text-container">
