@@ -1,4 +1,61 @@
 ---
+import Accordion from "@/components/Accordion.astro";
+import BannerB from "@/components/BannerB.astro";
+import BannerG from "@/components/BannerG.astro";
+import BannerR from "@/components/BannerR.astro";
+import BannerY from "@/components/BannerY.astro";
+import ContactForm from "@/components/ContactForm.astro";
+import NavbarBlog from "@/components/NavbarBlog.astro";
+import Obs from "@/components/Obs.astro";
+import Layout from "@/layouts/Layout.astro";
+
+const faqItems = [
+    {
+        summary: "Vad är skillnaden mellan Uno och Uno Show ’Em No Mercy?",
+        content: "Både Uno och Uno Show ’Em No Mercy har samma grundläggande mål – att vara först med att bli av med alla kort på handen. Men Uno Show ’Em No Mercy introducerar nya mekaniker, actionkort och strategier som gör spelet mer intensivt, strategiskt och oförutsägbart. Här är de viktigaste skillnaderna mellan versionerna."
+    },
+    {
+        summary: "Hur många kort finns det i Uno No Mercy?",
+        content: `Det finns <strong>112 kort</strong> i Uno No Mercy-leken, inklusive nya actionkort som <strong>Wild Draw 6</strong> och <strong>Wild Draw 10.</strong>`
+    },
+    {
+        summary: "Hur många spelare kan spela Uno No Mercy?",
+        content: `<strong>Uno No Mercy</strong> kan spelas med <strong>2 till 10 spelare</strong>, vilket gör det perfekt både för små och stora grupper.`
+    },
+    {
+        summary: "Vad är Mercy Rule i Uno No Mercy?",
+        content: `I ett <strong>2-spelarspel</strong> fungerar <strong>Reverse-korten</strong> som skip, och målet är detsamma: bli av med alla dina kort eller slå ut motståndaren genom staplade straffkort.
+        Var dock <strong>försiktig med Wild Reverse Draw 4-kortet</strong>, eftersom det gör att <strong>du själv måste dra 4 kort</strong> när det spelas!`
+    },
+    {
+        summary: "Vad betyder korten i Uno No Mercy?",
+        content: `I Uno No Mercy tvingar actionkort som Wild Draw 10 nästa spelare att dra 10 kort, och Discard All-kortet låter dig kasta alla kort med samma färg. Kortens effekter inför strategiska vändningar i spelet.`
+    },
+    {
+        summary: "Hur vinner man Uno No Mercy?",
+        content: `Du kan vinna Uno No Mercy genom att antingen bli av med alla dina kort eller slå ut motståndare genom att stapla straffkort och tvinga dem att dra fler än 25 kort.`
+    },
+    {
+        summary: "Hur många Draw 10-kort finns i Uno No Mercy?",
+        content: `Hur många Draw 10-kort finns i Uno No Mercy?`
+    },
+    {
+        summary: "Vem tillverkar Uno No Mercy?",
+        content: `Uno No Mercy är tillverkat av Mattel, skaparna av det ursprungliga UNO-spelet.`
+    },
+    {
+        summary: "Var kan man köpa Uno No Mercy?",
+        content: `Du kan köpa Uno No Mercy hos populära återförsäljare som Amazon, Target och Walmart. Spelet finns också i utvalda leksaksaffärer och online-spelbutiker.`
+    },
+    {
+        summary: "Varför är Uno No Mercy så dyrt?",
+        content: `Uno No Mercy är dyrare på grund av dess begränsade tillgänglighet, unika actionkort och höga efterfrågan. Spelets stora popularitet driver upp priset.`
+    },
+    {
+        summary: "When did Uno No Mercy come out?",
+        content: `Uno No Mercy was released in 2023, introducing new rules and action cards that transformed classic UNO into a more competitive game.`
+    },
+]
 ---
 <Layout title="Uno No Mercy-regler och de bästa tipsen" description="Lär dig Uno Show ’Em No Mercy regler svenska och hur du spelar som ett proffs. Här hittar du Uno No Mercy-regler och de bästa tipsen för varje omgång." >
     <NavbarBlog />
@@ -14,9 +71,9 @@
     </article>
     <BannerB
         title="Ladda ner Uno No Mercy-reglerna i PDF"
-        description=`<strong>UNO Show ’Em No Mercy tar det klassiska UNO-spelet till en ny nivå med nya actionkort</strong> som Wild Draw 10, Discard All och Skip Everyone, samt <strong>specialregler som 7:or-byten, 0:or-passar och Mercy Rule</strong>, vilket gör varje runda helt oförutsägbar jämfört med <a href="/">traditionellt UNO-regler.</a><br />
+        text=`<strong>UNO Show ’Em No Mercy tar det klassiska UNO-spelet till en ny nivå med nya actionkort</strong> som Wild Draw 10, Discard All och Skip Everyone, samt <strong>specialregler som 7:or-byten, 0:or-passar och Mercy Rule</strong>, vilket gör varje runda helt oförutsägbar jämfört med <a href="/">traditionellt UNO-regler.</a><br />
         I det här avsnittet går vi igenom <strong>alla officiella regler</strong>, så att du är redo för nästa omgång <strong>UNO Show ’Em No Mercy</strong> och kan njuta av en helt ny nivå av UNO-kul!`
-        img="/images/uno-no-mercy/uno-no-mercy-pdf-regler.webp"
+        image="/images/uno-no-mercy/uno-no-mercy-pdf-regler.webp"
     />
     <article class="article-body">
     <h2>UNO Show ’Em No Mercy™ i korthet</h2>
@@ -52,4 +109,321 @@
     <article class="article-body">
         <p>När din tur är över fortsätter spelet med nästa spelare.</p>
     </article>
+    <Obs 
+    img="/images/Uno-Obs.webp"
+    content="Om det inte finns några kort kvar i draghögen, blanda kasthögen och skapa en ny draghög."
+    />
+<article class="article-body">
+<h2>Ropa “UNO!”</h2>
+<p>Så fort du bara har <strong>1 kort</strong> på handen måste du ropa <strong>“UNO”</strong> för att varna de andra spelarna att du är på väg att vinna.<br />
+Om någon däremot hinner ropa <strong>“UNO”</strong> innan dig (och innan nästa spelare börjar sin tur), måste du dra <strong>2 kort!</strong></p>
+
+<h2>Vinna</h2>
+<p>När en spelare spelar sitt sista kort vinner hen. Alternativt, om alla andra spelare har slagits ut ur spelet (se Mercy Rule), vinner du. Dags att blanda korten och spela igen!</p>
+
+<h2>SPECIALREGLER</h2>
+<h3>Stapling (Stacking)</h3>
+<p>Om någon spelar ett <strong>Draw Card</strong> (+2, +4, +6, +10) kan du <strong>“stapla”</strong> straffet genom att spela ett Draw Card från din hand med samma eller högre värde. Om du gör det läggs kortets värde till det totala straffet för nästa spelare.<br />
+Till exempel: om någon spelar ett +4-kort på dig och du kan lägga ett +6 ovanpå, tvingas nästa spelare nu att dra <strong>10 kort</strong> (om de inte kan spela ett Draw +6 eller högre, då går det vidare till nästa spelare).<br />
+Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med eller högre än värdet på det senaste kortet som spelats. Den spelaren måste då ta <strong>hela straffet</strong> för alla staplade Draw Cards. Aj!</p>
+<h3>Mercy</h3>
+<p>Om en spelare någonsin har <strong>25 kort eller fler</strong> på handen, är hen ute ur spelet. Lägg deras kort åt sidan tills leken tar slut och behöver blandas om.</p>
+</article>
+<article class="article-body">
+    <div class="images-cards">
+        <img src="" alt="" />
+        <p><strong>7:or – Byta kort</strong><br />
+        När du spelar ett <strong>7-kort</strong> i valfri färg måste du <strong>byta din hand</strong> med en annan spelare du väljer. Spelet fortsätter sedan i den nuvarande ordningen.</p>
+    </div>
+    <div class="images-cards">
+        <img src="" alt="" />
+        <p><strong>0:or – Passa kort</strong><br />
+        När du spelar ett <strong>0-kort</strong> i valfri färg måste <strong>alla spelare</strong> ge sina kort till nästa spelare i den nuvarande spelriktningen.</p>
+    </div>
+</article>
+<h2>Actionkort</h2>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Draw Two-kort</strong></p>
+        <p>Nästa spelare i den nuvarande ordningen måste dra 2 kort och förlora sin tur.</p>
+    </div>
+</article>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Draw Four-kort</strong></p>
+        <p>När detta kort spelas måste nästa spelare dra 4 kort och förlora sin tur.</p>
+    </div>
+</article>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Skip-kort</strong></p>
+        <p>När detta kort spelas förlorar nästa spelare i den nuvarande ordningen sin tur.</p>
+    </div>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Reverse-kort</strong></p>
+        <p>När detta kort spelas <strong>änds spelriktningen.</strong> Om spelet gick medsols, går det nu moturs och vice versa.
+        Med endast två spelare <strong>hoppar Reverse över den andra spelaren,</strong> vilket låter dig ta en extra tur.</p>
+    </div>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Discard All-kort</strong></p>
+        <p>Kasta <strong>alla kort</strong> på handen som matchar färgen på Discard All-kortet. Lägg de extra korten <strong>under</strong> Discard All-kortet.</p>
+    </div>
+</article>
+<article class="two-columns">
+    <div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Skip Everyone-kort</strong></p>
+        <p>Hoppa över <strong> alla andra spelare</strong> och ta en <strong>extra tur</strong>.</p>
+    </div>
+</article>
+<section>
+    <h2>Wild-kort</h2>
+</section>
+<article class="two-columns">
+<div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <strong>Wild Reverse Draw 4-kort</strong>
+        <p>Hoppa över <strong> alla andra spelare</strong> och ta en <strong>extra tur</strong>.</p>
+    </div>
+</article>
+<article class="two-columns">
+<div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Wild Draw 6-kort</strong></p>
+        <p>Nästa spelare måste dra 6 kort och förlora sin tur.</strong>.</p>
+    </div>
+</article>
+<article class="two-columns">
+<div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Wild Draw 10-kort</strong></p>
+        <p>Nästa spelare måste dra 10 kort och förlora sin tur.</p>
+    </div>
+</article>
+<article class="two-columns">
+<div>
+        <img
+        src=""
+        class="img-mercy"
+        alt="mercy cards"
+        height="550"
+        loading="lazy"
+        />
+    </div>
+    <div>
+        <p><strong>Wild Color Roulette-kort</strong></p>
+        <p>Nästa spelare <strong>väljer en färg</strong>. Därefter måste de <strong>vända kort från draghögen ett i taget</strong> tills de får ett kort med den valda färgen <strong>(Wild-kort räknas inte).</strong>
+        Alla avslöjade kort läggs sedan till deras hand, och spelaren <strong>förlorar sin tur.</strong>.</p>
+    </div>
+</article>
+<article class="article-body">
+    <h2>Poängräkning (Valfritt sätt att vinna)</h2>
+<p>När en spelare vinner en omgång får hen poäng baserat på korten som finns kvar i motståndarnas händer.
+Kortens värde:</p>
+<p><strong> &rarr; Alla sifferkort (0–9) ……………………………………… Kortets värde</strong></p>
+<p><strong> &rarr; Färgglada actionkort ……………………………………… 20 poäng
+ (Skip, Reverse, Draw 2, Draw 4, Discard All, Skip Everyone)</strong></p>
+<p><strong> &rarr; Wild-actionkort ………………………………………… 50 poäng
+ (Wild Reverse Draw 4, Wild Draw 6, Wild Draw 10, Wild Color Roulette)</strong></p>
+<p><strong>Bonus för att slå ut spelare:</strong>
+250 poäng för varje spelare som slås ut ur spelet under omgången (ignorera korten som fanns i deras hand när de blev utslagna).<br />
+Håll en löpnade poängräkning för varje spelare från omgång till omgång. När en spelare når 1000 poäng är hen vinnaren.</p>
+</article>
+<BannerR
+image="/images/uno-no-mercy/uno-no-mercy-rules-summary.webp"
+text=`Nedan hittar du de <strong>officiella Uno-reglerna</strong> som följer med spelet när du köper det.
+👉 Om du har en äldre version av Uno kanske du <strong>inte har de nya shuffle-korten eller specialkorten.</strong> I så fall kan du helt enkelt <strong>hoppa över de avsnitten</strong> som beskriver dessa kort!<br /> 3 minuters läsning`
+title="Så spelar du Uno No Mercy – steg-för-steg-guide"
+/>
+<article class="article-body">
+<img src="" alt="">
+<h2>Steg 1: Dela ut korten</h2>
+<p>Alla spelare drar ett kort, och spelaren med högst kort blir givare (kort med symboler räknas som noll). Givaren blandar och delar ut 7 kort till varje spelare.
+Detta fungerar som i vanligt UNO, men i UNO No Mercy finns fler kort och fler actionmöjligheter, så var beredd på ett riktigt vilt spel!</p>
+<img src="" alt="">
+<h2>Steg 2: Förbered DRAGHÖGEN</h2>
+<p>Lägg de kvarvarande korten med baksidan uppåt i mitten av bordet för att skapa DRAGHÖGEN. Här drar du kort om du inte har något spelbart kort.
+I UNO No Mercy, om korten tar slut, blanda kasthögen för att skapa en ny DRAGHÖG.</p>
+<img src="" alt="">
+<h2>Steg 3: Lägg ut det första kortet</h2>
+<p>Givaren drar det översta kortet från DRAGHÖGEN och vänder det för att starta KASTHÖGEN.
+Om det första kortet är ett actionkort (t.ex. Wild Draw 10, Discard All eller Skip Everyone), ignorera det och dra ett nytt kort tills du får ett sifferkort att starta med.</p>
+<img src="" alt="">
+<h2>Steg 4: Börja spela Uno No Mercy</h2>
+<p>Spelaren till vänster om givaren börjar. Spela ett kort från din hand som matchar färgen, numret eller symbolen på det översta kortet i KASTHÖGEN.
+Om du spelar ett actionkort, tillämpa dess effekt direkt (se Action Cards i Steg 6).</p>
+<img src="" alt="">
+<h2>Steg 5: Dra ett kort</h2>
+<p>Om du inte har något spelbart kort måste du dra kort från DRAGHÖGEN tills du hittar ett kort som kan spelas.
+När du drar ett matchande kort kan du spela det direkt eller spara det för senare strategi.</p>
+<img src="" alt="">
+<h2>Steg 6: Speciala actionkort och Wild-kort</h2>
+<ul>
+    <li>Draw Two-kort: Tvingar nästa spelare att dra 2 kort och förlora sin tur.</li>
+    <li>Draw Four-kort: Nästa spelare drar 4 kort och förlorar sin tur.</li>
+    <li>Wild Draw 6-kort: Nästa spelare drar 6 kort och hoppar sin tur.</li>
+    <li>Wild Draw 10-kort: Nästa spelare drar 10 kort och hoppar sin tur – ett av de mest kraftfulla korten i spelet.</li>
+    <li>Skip Everyone-kort: Hoppar över alla andra spelare och låter dig ta en extra tur.</li>
+    <li>Discard All-kort: Kasta alla kort av samma färg från din hand, vilket hjälper dig att bli av med flera kort på en gång.</li>
+    <li>7:or – Byta kort: När du spelar en 7 måste du byta hand med en spelare du väljer, vilket ger en strategisk twist.</li>
+    <li>0:or – Passa kort: När du spelar en 0 måste alla spelare ge sina kort till nästa spelare i den nuvarande spelriktningen.</li>
+    <li>Reverse-kort: Vänder spelriktningen. I ett tvåspelarläge fungerar det som ett skip, så att du får en extra tur.</li>
+    <li>Wild Reverse Draw 4-kort: Vänder spelriktningen och tvingar nästa spelare i den nya riktningen att dra 4 kort och förlora sin tur.</li>
+    <li>Wild Color Roulette-kort: Nästa spelare väljer en färg, och avslöjar kort från DRAGHÖGEN tills de hittar ett kort med den färgen. Alla avslöjade kort läggs i deras hand, och de förlorar sin tur.</li>
+    <li>Skip-kort: Hoppar över nästa spelare, vilket gör att de förlorar sin tur. I ett tvåspelarläge fungerar det som ett reverse, så att du får en extra tur.</li>
+</ul>
+<h2>Steg 7: Stapling i UNO No Mercy</h2>
+<p>Om ett Draw Card (+2, +4, +6, +10) spelas kan du stapla ett Draw Card med samma eller högre värde för att skicka straffet till nästa spelare.
+Detta fortsätter tills någon inte kan stapla, och den spelaren måste ta hela straffet för alla staplade kort. Detta gör spelet ännu mer kaotiskt!</p>
+<img src="" alt="">
+<h2>Steg 8: Ropa “UNO!” i UNO No Mercy</h2>
+<p>När du bara har ett kort kvar måste du ropa “UNO!”. Om någon hinner påpeka att du inte gjorde det innan din nästa tur, måste du dra 2 kort.
+Precis som i klassiskt UNO, men mycket viktigare i UNO No Mercy eftersom straffen kan bygga upp sig snabbt!</p>
+<img src="" alt="">
+<h2>Steg 9: Mercy Rule</h2>
+<p>Om en spelare har 25 kort eller fler på handen elimineras de från spelet enligt Mercy Rule.
+De kvarvarande spelarna fortsätter att spela tills endast en spelare är kvar eller någon spelar sitt sista kort och vinner omgången.</p>
+<img src="" alt="">
+<h2>Steg 10: Vem vinner?</h2>
+<p>I UNO No Mercy kan du vinna på två sätt:
+Vara först med att spela alla dina kort, eller
+Slå ut alla andra spelare med hjälp av Mercy Rule.
+När en spelare vinner, blanda korten och börja en ny omgång!</p>
+<img src="" alt="">
+<h2>Steg 11: Poängräkning (Valfritt)</h2>
+<p>Om du väljer att hålla poäng, räknas poäng baserat på korten som finns kvar i motståndarnas händer:</p>
+<ul>
+    <li>
+        Sifferkort (0–9): Kortets värde
+    </li>
+    <li>
+        Skip, Reverse, Draw 2, Draw 4, Discard All & Skip Everyone: 20 poäng vardera
+    </li>
+    <li>
+        Wild-kort (Wild Reverse Draw 4, Wild Draw 6, Wild Draw 10, Wild Color Roulette): 50 poäng
+    </li>
+    <li>
+        Du får även 250 bonuspoäng för varje spelare som slås ut med Mercy Rule.
+    </li>
+</ul>
+<p>
+<strong>Den första spelaren som når 1000 poäng vinner spelet.</strong>
+</p>
+</article>
+<BannerG
+image="/images/faq-bannerg.webp"
+text=`<strong>Har du frågor om Uno No Mercy?</strong> Du är inte ensam! Den här versionen av UNO lägger till nya regler, specialkort och strategier som kan väcka några frågor. Därför har vi skapat denna FAQ för att täcka de vanligaste frågorna.<br />
+👉 Oavsett om du är <strong>nybörjare</strong> eller en <strong>erfaren UNO-fan</strong>, kommer denna FAQ att <strong>reda ut förvirring</strong> och hjälpa dig att <strong>njuta av spelet</strong>. Kolla svaren nedan för att <strong>bemästra UNO Show ’Em No Mercy!</strong>`
+title="UNO Show ’Em No Mercy FAQ"
+/>
+<Accordion items={faqItems} id="faq-uno-regler"/>
+<BannerY
+image="/images/no-mercy/no-mercy-faq.webp"
+text=`Ladda ner vår <strong>gratis Uno No Mercy PDF</strong> med alla <strong>actionkort, staplingsregler och vinnstrategier.</strong> Perfekt för hemma eller på språng.<br />
+<strong>Du kan skriva ut, spara eller dela med vänner. Ha reglerna nära och njut av UNO Show ’Em No Mercy.</strong>
+`
+title="Uno No Mercy Regler PDF"
+/>
+<article class="article-body">
+    <h2>Tips: Vinnstrategier för UNO No Mercy</h2>
+    <ol>
+        <li><strong>Planera dina kort:</strong> Håll koll på actionkort och sifferkort för att maximera dina drag.</li>
+        <li><strong>Använd stapling smart:</strong> Kombinera Draw Cards för att lägga press på motståndarna.</li>
+        <li><strong>Ropa “UNO” i tid:</strong> Undvik straff genom att alltid ropa UNO när du har ett kort kvar</li>
+        <li><strong>Byt händer strategiskt med 7:or:</strong> Välj rätt spelare att byta med för att få fördel.</li>
+        <li><strong>Håll koll på Mercy Rule:</strong> Dra nytta av situationer där spelare riskerar att nå 25 kort.</li>
+        <li><strong>Spara Wild Cards:</strong> Använd dem i kritiska situationer för att vända spelet till din fördel.</li>
+    </ol>
+</article>
+<article class="article-prefooter">
+<h3>Spela Uno Online</h3>
+<p>Här på vår sida kan du spela Uno online gratis utan att ladda ner eller registrera dig. Vi erbjuder en snabb och enkel spelupplevelse direkt i din webbläsare. Du kan utmana dig själv mot datorn spela det klassiska spelet gratis och utan nedladdning.</p>
+<a href="/spela-uno-online-gratis" class="btn-play-uno-pdf btn-prefooter">Spela Uno Online</a>`
+</article>
+<article class="article-prefooter">
+<h3>Bidrag och Feedback</h3>
+<ContactForm />
+<p><strong>Uno</strong>, som har varit med oss sedan 1971, är ett väldigt uppskattat spel i stugorna runt om i Sverige och i världen. Flera generationer har spelat spelet hemma, med vänner, på dagis och i skolan.<br />
+<strong>Unoregler.com</strong> är ett fristående projekt som vill främja och underlätta att spela ett av världens mest populära och roliga kortspel. Detta gör vi genom att förklara hur du spelar Uno i vår guide, men du hittar även de riktiga uno reglerna som medföljer i paketet här. Vi vet själva att många inte har reglerna från förpackningen kvar och att husreglerna kan skilja sig åt ordentligt!<br />
+Vi vill rikta ett stort tack till alla er som bidragit till sidan och kommit med feedback. Målet har alltid varit – och kommer alltid att vara – att erbjuda allt innehåll helt gratis. Detta är möjligt tack vare stödet från våra partners här nedanför som gör det möjligt att betala alla kostnader för sidan. <strong>Stort tack till er!</strong></p>
+</article>
 </Layout>
