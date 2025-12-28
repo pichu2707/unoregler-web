@@ -230,6 +230,7 @@ const faqItems = [
                 </p>
             </div>
         </section>
+        <div class="spaces"> </div>
         <BannerB
             title="Spela Uno online med vänner"
             text="<p>Just nu kan du inte spela Uno online direkt från vår webbplats med dina vänner, eftersom du behöver ladda ner spelet till din mobil.<br />Du kan göra det via den officiella appen på <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
@@ -327,7 +328,7 @@ const faqItems = [
     Här besvarar jag på ett tydligt sätt de vanligaste frågorna så att du kan njuta av spelet utan krångel.
     </p>`
         />
-        <section class="prefooter">
+        <article class="article-body">
             <h2>Varför spela Uno online på unoregler.com?</h2>
             <p>
                 Att spela Uno online med oss på unoregler.com har många fördelar
@@ -368,11 +369,15 @@ const faqItems = [
                     </p>
                 </li>
             </ul>
-        </section>
+        </article>
         <Accordion items={faqItems} id="faq-uno-regler" />
     </section>
 
 <style>
+
+    .spaces{
+        padding: 40px;
+    }
 
     .game-container {
         background-color: black;
@@ -386,9 +391,10 @@ const faqItems = [
     }
 
     .article-body, .prefooter {
-        max-width: 1080px;
-        margin: 0;
-        padding: 40px 20px;
+    max-width: 1080px;
+    width: 100%;
+    padding: 40px 0;
+    box-sizing: border-box;
     }
 
     .bloc-section {
@@ -472,6 +478,7 @@ const faqItems = [
     }
 
     .special-bloc {
+        margin: 0 auto;
         max-width: 1080px;
         border: 10px solid var(--red-color);
         border-bottom: 30px solid var(--red-color);
