@@ -143,3 +143,9 @@
 body.menu-open {
     overflow: hidden;
 }
+
+.navbar ul {
+  margin-left: auto;
+  display: flex;
+  gap: 24px; /* opcional */
+}

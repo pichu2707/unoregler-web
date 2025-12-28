@@ -20,7 +20,7 @@ import "@/styles/navbar.css";
         <span></span>
         <span></span>
     </button>
-    <ul data-menu>
+    <ul data-menu class="active-menu">
         <li><a href="/">Uno Rules</a></li>
         <li><a href="/spela-uno-online-gratis">Play uno online for free</a></li>
         <li><a href="#">Play more games free</a></li>
@@ -76,30 +76,33 @@ import "@/styles/navbar.css";
         transition: 0.3s;
     }
 
-    ul[data-menu] {
-        display: grid;
-        gap: 5px;
-        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-        width: 100%;
-        transition: all 0.3s;
-        background: none;
-        position: static;
+ul[data-menu] {
+    margin-left: auto;     /* empuja el menú a la derecha */
+    width: auto;           /* clave: no ocupar todo el nav */
+    display: flex;         /* en vez de grid */
+    gap: 12px;
+    position: static;
+    background: none;
     }
 
-    ul[data-menu] li {
-        list-style: none;
-        background: var(--red-color);
-        align-content: center;
-        height: 75px;
-        align-items: center;
-        text-align: center;
-    }
-    ul[data-menu] a {
-        text-decoration: none;
-        color: white;
-        padding: 10px 15px;
-        display: block;
-    }
+/* Ajusta los items para que no sean “bloques” enormes en desktop */
+ul[data-menu] li {
+  height: auto;
+  width: 200px;
+  background: var(--red-color);  /* opcional si no quieres cajas rojas */
+  display: flex;
+  align-items: center;
+  height: 75px;
+  justify-content: center;
+}
+
+ul[data-menu] a {
+  display: inline-block;
+  padding: 10px 12px;
+  color: white;
+  text-decoration: none;
+}
+
     @media (max-width: 780px) {
         .hamburger {
             display: flex;
