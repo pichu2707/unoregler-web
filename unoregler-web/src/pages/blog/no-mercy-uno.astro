@@ -8,6 +8,7 @@ import ContactForm from "@/components/ContactForm.astro";
 import NavbarBlog from "@/components/NavbarBlog.astro";
 import Obs from "@/components/Obs.astro";
 import Layout from "@/layouts/Layout.astro";
+import '@/styles/boton.css';
 
 const faqItems = [
     {
@@ -73,7 +74,7 @@ const faqItems = [
         title="Ladda ner Uno No Mercy-reglerna i PDF"
         text=`<strong>UNO Show ’Em No Mercy tar det klassiska UNO-spelet till en ny nivå med nya actionkort</strong> som Wild Draw 10, Discard All och Skip Everyone, samt <strong>specialregler som 7:or-byten, 0:or-passar och Mercy Rule</strong>, vilket gör varje runda helt oförutsägbar jämfört med <a href="/">traditionellt UNO-regler.</a><br />
         I det här avsnittet går vi igenom <strong>alla officiella regler</strong>, så att du är redo för nästa omgång <strong>UNO Show ’Em No Mercy</strong> och kan njuta av en helt ny nivå av UNO-kul!`
-        image="/images/uno-no-mercy/uno-no-mercy-pdf-regler.webp"
+        image="/images/img-roles/en/no-mercy/official-uno-no-mercy-rules.webp"
     />
     <article class="article-body">
     <h2>UNO Show ’Em No Mercy™ i korthet</h2>
@@ -94,7 +95,7 @@ const faqItems = [
 <h2>Nu spelar vi UNO!</h2>
 <p>När det är din tur försöker du bli av med dina kort genom att spela ETT KORT på kasthögen.</p>
     </article>
-    <section>
+    <section class="section-no-mercy">
         <div class="bloc-no-mercy">
             <p><strong>Om du HAR ett matchande kort på handen får du SPELA DET på kasthögen.</strong></p>
             <ol>
@@ -129,23 +130,25 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
 <h3>Mercy</h3>
 <p>Om en spelare någonsin har <strong>25 kort eller fler</strong> på handen, är hen ute ur spelet. Lägg deras kort åt sidan tills leken tar slut och behöver blandas om.</p>
 </article>
-<article class="article-body">
+<article class="two-columns article-explain-carts">
     <div class="images-cards">
-        <img src="" alt="" />
+        <img src="/images/no-mercy/uno-0-pass.webp" alt="0 pass" />
         <p><strong>7:or – Byta kort</strong><br />
         När du spelar ett <strong>7-kort</strong> i valfri färg måste du <strong>byta din hand</strong> med en annan spelare du väljer. Spelet fortsätter sedan i den nuvarande ordningen.</p>
     </div>
     <div class="images-cards">
-        <img src="" alt="" />
+        <img src="/images/no-mercy/uno-7-swap-card.webp" alt="7 swap card" />
         <p><strong>0:or – Passa kort</strong><br />
         När du spelar ett <strong>0-kort</strong> i valfri färg måste <strong>alla spelare</strong> ge sina kort till nästa spelare i den nuvarande spelriktningen.</p>
     </div>
 </article>
-<h2>Actionkort</h2>
-<article class="two-columns">
+<article class="article-body">
+    <h2>Actionkort</h2>
+</article>
+<article class="two-columns article-explain-carts">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-draw-2-card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -157,10 +160,10 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
         <p>Nästa spelare i den nuvarande ordningen måste dra 2 kort och förlora sin tur.</p>
     </div>
 </article>
-<article class="two-columns">
+<article class="two-columns article-explain-carts">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-draw-4-card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -172,10 +175,10 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
         <p>När detta kort spelas måste nästa spelare dra 4 kort och förlora sin tur.</p>
     </div>
 </article>
-<article class="two-columns">
+<article class="two-columns article-explain-carts">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-skip-card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -186,10 +189,11 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
         <p><strong>Skip-kort</strong></p>
         <p>När detta kort spelas förlorar nästa spelare i den nuvarande ordningen sin tur.</p>
     </div>
-<article class="two-columns">
+</article>  
+<article class="two-columns article-explain-carts">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-reverse-card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -201,10 +205,12 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
         <p>När detta kort spelas <strong>änds spelriktningen.</strong> Om spelet gick medsols, går det nu moturs och vice versa.
         Med endast två spelare <strong>hoppar Reverse över den andra spelaren,</strong> vilket låter dig ta en extra tur.</p>
     </div>
+</article>
 <article class="two-columns">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-discard-all-cards.webp"
+        alt="discard all cards"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -219,7 +225,7 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
 <article class="two-columns">
     <div>
         <img
-        src=""
+        src="/images/no-mercy/uno-no-mercy-skip-everyone-card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -231,13 +237,13 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
         <p>Hoppa över <strong> alla andra spelare</strong> och ta en <strong>extra tur</strong>.</p>
     </div>
 </article>
-<section>
+<article class="article-body">
     <h2>Wild-kort</h2>
-</section>
+</article>
 <article class="two-columns">
 <div>
         <img
-        src=""
+        src="/images/no-mercy/Uno-Wild-Reverse-Draw-4-Card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -252,7 +258,7 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
 <article class="two-columns">
 <div>
         <img
-        src=""
+        src="/images/no-mercy/Uno-Wild-Draw-6-Card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -267,7 +273,7 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
 <article class="two-columns">
 <div>
         <img
-        src=""
+        src="/images/no-mercy/Uno-Wild-Draw-10-Card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -282,7 +288,7 @@ Detta fortsätter tills någon inte kan spela ett Draw Card som är lika med ell
 <article class="two-columns">
 <div>
         <img
-        src=""
+        src="/images/no-mercy/Uno-Wild-Color-Roulette-Card.webp"
         class="img-mercy"
         alt="mercy cards"
         height="550"
@@ -417,7 +423,7 @@ title="Uno No Mercy Regler PDF"
 <article class="article-prefooter">
 <h3>Spela Uno Online</h3>
 <p>Här på vår sida kan du spela Uno online gratis utan att ladda ner eller registrera dig. Vi erbjuder en snabb och enkel spelupplevelse direkt i din webbläsare. Du kan utmana dig själv mot datorn spela det klassiska spelet gratis och utan nedladdning.</p>
-<a href="/spela-uno-online-gratis" class="btn-play-uno-pdf btn-prefooter">Spela Uno Online</a>`
+<a href="/spela-uno-online-gratis" class="btn-play-uno-pdf btn-prefooter">Spela Uno Online</a>
 </article>
 <article class="article-prefooter">
 <h3>Bidrag och Feedback</h3>
@@ -427,3 +433,39 @@ title="Uno No Mercy Regler PDF"
 Vi vill rikta ett stort tack till alla er som bidragit till sidan och kommit med feedback. Målet har alltid varit – och kommer alltid att vara – att erbjuda allt innehåll helt gratis. Detta är möjligt tack vare stödet från våra partners här nedanför som gör det möjligt att betala alla kostnader för sidan. <strong>Stort tack till er!</strong></p>
 </article>
 </Layout>
+<style>
+
+.section-no-mercy{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: stretch;
+    padding: 20px;
+    max-width: 1080px;
+    margin: 0 auto;
+    border: 2px solid ;
+
+}
+
+.bloc-no-mercy {
+    flex: 1;
+    border: 2px solid #000;
+    padding: 20px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    align-items: center;
+    padding: 20px 20px;
+}
+
+.btn-prefooter {
+    text-align: center;
+    margin: 40px 0;
+    max-width: 310px;
+    justify-self: center;
+}
+
+</style>
