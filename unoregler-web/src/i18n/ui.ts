@@ -74,6 +74,7 @@ export const labels = {
         'home.rules_step9_li_3': 'Kort av samma färg och dra 4 kort: 50 poäng',
         'home.rules_step9_li_4': 'Blanda kort och enskilda kort: 40 poäng',
 
+<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Innehåll',
         'home.content_total_cards_strong': '112 kort enligt nedan:',
@@ -171,6 +172,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poäng efter varje runda',
         'home.alt_scoring_p_3': 'När en spelare uppnått 500 poäng, vinner den spelare som har lägst poäng.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
         'playOnline.description': 'Spela Uno online gratis direkt i webbläsaren – inga nedladdningar eller registrering krävs. Njut av samma regler och spänning som i det fysiska spelet!',
@@ -251,6 +254,7 @@ export const labels = {
         'home.rules_step9_li_3': 'Färgvalskort & Dra-fyra-kort: 50 poäng',
         'home.rules_step9_li_4': 'Blandakort & Individuella kort: 40 poäng',
 
+<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Innehåll',
         'home.content_total_cards_strong': '112 kort enligt nedan:',
@@ -348,6 +352,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poäng efter varje runda',
         'home.alt_scoring_p_3': 'När en spelare uppnått 500 poäng, vinner den spelare som har lägst poäng.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Spil Uno Online Gratis | Nyd Det Klassiske Kortspil Nu',
         'playOnline.description': 'Spil Uno online gratis på vores platform – ingen downloads eller registrering krævet! Udfordre AI-modstandere og oplev det klassiske Uno-spil direkte i din browser.',
@@ -381,6 +387,7 @@ export const labels = {
         'home.card4_h2': 'PDF MED',
         'home.card4_p': 'HVORDAN SPILLER MAN UNO?',
         'home.by_label': 'Av:',
+<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-kort',
@@ -521,6 +528,10 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poeng etter hver runde',
         'home.alt_scoring_p_3': 'Når en spiller når 500 poeng, vinner spilleren med lavest poengsum.',
 
+=======
+        //Home Rules
+        //TODO: Translate all home rules labels
+>>>>>>> f360f46 (Actualización de traducciones)
         //Spill Uno
         'playOnline.title': 'Spill Uno Online Gratis | Nyt Det Klassiske Kortspillet Nå',
         'playOnline.description': 'SSpill Uno online gratis direkte i din nettleser – ingen nedlastinger eller registrering nødvendig! Utfordre AI-motstandere og opplev spenningen fra det klassiske kortspillet Uno.',
@@ -557,6 +568,7 @@ export const labels = {
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas de Uno',
+<<<<<<< HEAD
         'home.rules_step1_h3': 'Repartir las cartas',
         'home.rules_step1_p': 'Cada jugador roba una carta. El jugador con la carta más alta es el repartidor. Las cartas especiales cuentan como cero. El repartidor baraja y reparte 7 cartas a cada jugador.',
         'home.rules_step2_h3': 'Crear el montón de ROBO',
@@ -569,6 +581,26 @@ export const labels = {
         'home.rules_step4_p': 'El primer jugador (a la izquierda del repartidor) comienza. Debe coincidir en color, número o símbolo con la carta superior del descarte.',
         'home.rules_step5_h3': 'Robar carta',
         'home.rules_step5_p': 'Si no puedes jugar una carta, roba una del montón de ROBO. Si puedes jugarla, hazlo inmediatamente.',
+=======
+
+        'home.rules_step1_h3': 'Repartir las cartas',
+        'home.rules_step1_p': 'Cada jugador roba una carta. El jugador con la carta más alta es el repartidor. Las cartas especiales cuentan como cero. El repartidor baraja y reparte 7 cartas a cada jugador.',
+
+        'home.rules_step2_h3': 'Crear el montón de ROBO',
+        'home.rules_step2_p_1': 'Coloca el resto de las cartas boca abajo en el centro de la mesa. De aquí se roban las cartas durante la partida y se llama',
+        'home.rules_step2_strong_draw_pile': 'montón de ROBO',
+
+        'home.rules_step3_h3': 'Colocar la primera carta',
+        'home.rules_step3_p_1': 'El repartidor saca la primera carta y la coloca boca arriba junto al montón de ROBO. Se inicia así un nuevo montón llamado',
+        'home.rules_step3_strong_discard_pile': 'montón de DESCARTE',
+
+        'home.rules_step4_h3': 'Empezar a jugar Uno',
+        'home.rules_step4_p': 'El primer jugador (a la izquierda del repartidor) comienza. Debe coincidir en color, número o símbolo con la carta superior del descarte.',
+
+        'home.rules_step5_h3': 'Robar carta',
+        'home.rules_step5_p': 'Si no puedes jugar una carta, roba una del montón de ROBO. Si puedes jugarla, hazlo inmediatamente.',
+
+>>>>>>> f360f46 (Actualización de traducciones)
         'home.rules_step6_h3': 'Cartas especiales',
         'home.rules_step6_draw_two_title': 'Roba dos:',
         'home.rules_step6_draw_two_text': 'El siguiente jugador roba dos cartas y pierde su turno.',
@@ -584,10 +616,20 @@ export const labels = {
         'home.rules_step6_shuffle_text': 'Se recogen todas las cartas y se redistribuyen.',
         'home.rules_step6_custom_title': 'Cartas personalizadas:',
         'home.rules_step6_custom_text': 'Cartas con reglas propias.',
+<<<<<<< HEAD
         'home.rules_step7_h3': '¡No olvides decir Uno!',
         'home.rules_step7_p': 'Cuando te quede una carta debes decir “Uno”. Si no lo haces, robas dos cartas.',
         'home.rules_step8_h3': 'Quién gana',
         'home.rules_step8_p': 'Gana el jugador que se queda sin cartas.',
+=======
+
+        'home.rules_step7_h3': '¡No olvides decir Uno!',
+        'home.rules_step7_p': 'Cuando te quede una carta debes decir “Uno”. Si no lo haces, robas dos cartas.',
+
+        'home.rules_step8_h3': 'Quién gana',
+        'home.rules_step8_p': 'Gana el jugador que se queda sin cartas.',
+
+>>>>>>> f360f46 (Actualización de traducciones)
         'home.rules_step9_h3': 'Contar puntos',
         'home.rules_step9_p_1': 'Los puntos se cuentan al final de cada ronda.',
         'home.rules_step9_link_casino': 'casino sin licencia española',
@@ -597,6 +639,7 @@ export const labels = {
         'home.rules_step9_li_3': 'Comodín y +4: 50 puntos',
         'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos',
 
+<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Sisältö',
         'home.content_total_cards_strong': '112 korttia seuraavasti:',
@@ -694,6 +737,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pisteet jokaisen kierroksen jälkeen',
         'home.alt_scoring_p_3': 'Kun joku saavuttaa 500 pistettä, voittaa se pelaaja, jolla on vähiten pisteitä.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Pelaa Uno Online
         'playOnline.title': 'Pelaa Uno Online Ilmaiseksi | Uno-pelikokemus Netissä',
         'playOnline.description': 'Nauti Uno Online -pelistä täysin ilmaiseksi ilman latauksia! Pelaa Uno suoraan selaimessasi ja haasta tekoäly vastustajaksi. Opettele strategiat ja hallitse pelin säännöt helposti. Aloita Uno-peli nyt ja koe digitaalisen korttipelin jännitys!',
@@ -728,7 +773,10 @@ export const labels = {
         'home.card4_h2': 'PDF WITH',
         'home.card4_p': 'HOW DO YOU PLAY UNO?',
         'home.by_label': 'By:',
+<<<<<<< HEAD
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Uno cards',
         'home.rules_step1_h3': 'Deal the cards',
@@ -769,6 +817,7 @@ export const labels = {
         'home.rules_step9_li_1': 'Number cards: face value (0–9)',
         'home.rules_step9_li_2': 'Draw 2, Reverse, Skip: 20 points',
         'home.rules_step9_li_3': 'Wild and Draw 4: 50 points',
+<<<<<<< HEAD
         'home.rules_step9_li_4': 'Shuffle and custom cards: 40 points',
 
         // Home IndexContents
@@ -867,6 +916,9 @@ export const labels = {
         'home.alt_scoring_p_1': 'You can also score by adding up each player’s',
         'home.alt_scoring_p_2_strong': 'points after each round',
         'home.alt_scoring_p_3': 'When a player reaches 500 points, the player with the lowest score wins.',
+=======
+        'home.rules_step9_li_4': 'Shuffle and custom cards: 40 points'
+>>>>>>> f360f46 (Actualización de traducciones)
 
         //Play Uno Online
         'playOnline.title': 'Play Uno Online for Free | No Download or Signup Required',
@@ -942,6 +994,7 @@ export const labels = {
         'home.rules_step9_li_1': 'Cartas numéricas: valor (0–9)',
         'home.rules_step9_li_2': '+2, reversa y salto: 20 puntos',
         'home.rules_step9_li_3': 'Comodín y +4: 50 puntos',
+<<<<<<< HEAD
         'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos',
 
         // Home IndexContents
@@ -1040,6 +1093,9 @@ export const labels = {
         'home.alt_scoring_p_1': 'También se puede puntuar sumando los',
         'home.alt_scoring_p_2_strong': 'puntos de cada jugador tras cada ronda',
         'home.alt_scoring_p_3': 'Cuando un jugador llega a 500 puntos, gana el jugador con menos puntos.',
+=======
+        'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos'
+>>>>>>> f360f46 (Actualización de traducciones)
 
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
@@ -1074,6 +1130,7 @@ export const labels = {
         'home.card4_h2': 'PDF MIT',
         'home.card4_p': 'WIE SPIELT MAN UNO?',
         'home.by_label': 'Von:',
+<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-Karten',
@@ -1117,6 +1174,8 @@ export const labels = {
         'home.rules_step9_li_3': 'Farbwahl und +4: 50 Punkte',
         'home.rules_step9_li_4': 'Misch- und Spezialkarten: 40 Punkte',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Uno Online Kostenlos Spielen | Ohne Anmeldung oder Download',
         'playOnline.description': 'Spiele Uno online kostenlos direkt im Browser – keine Anmeldung, kein Download nötig! Genieße das klassische Kartenspiel und fordere die KI heraus. Jetzt Uno online spielen und Spaß haben!',
@@ -1150,6 +1209,7 @@ export const labels = {
         'home.card4_h2': 'PDF AVEC',
         'home.card4_p': 'COMMENT JOUER AU UNO ?',
         'home.by_label': 'Par :',
+<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartes Uno',
@@ -1290,6 +1350,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'points de chaque joueur après chaque manche',
         'home.alt_scoring_p_3': 'Quand un joueur atteint 500 points, le joueur qui a le moins de points gagne.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Jouer à Uno Online Gratuitement | Pas de Téléchargement',
         'playOnline.description': 'Jouez à Uno Online gratuitement sans inscription ni téléchargement. Profitez de l\'expérience classique du jeu de cartes Uno Online directement dans votre navigateur. Commencez à jouer à Uno Online dès maintenant !',
@@ -1323,6 +1385,7 @@ export const labels = {
         'home.card4_h2': 'PDF COM',
         'home.card4_p': 'COMO SE JOGA UNO?',
         'home.by_label': 'Por:',
+<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas Uno',
@@ -1463,6 +1526,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pontos de cada jogador após cada ronda',
         'home.alt_scoring_p_3': 'Quando um jogador atinge 500 pontos, vence o jogador com menos pontos.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -1496,6 +1561,7 @@ export const labels = {
         'home.card4_h2': 'PDF COM',
         'home.card4_p': 'COMO JOGAR UNO?',
         'home.by_label': 'Por:',
+<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas de Uno',
@@ -1636,6 +1702,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pontos de cada jogador após cada ronda',
         'home.alt_scoring_p_3': 'Quando um jogador atinge 500 pontos, vence o jogador com menos pontos.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -1669,6 +1737,7 @@ export const labels = {
         'home.card4_h2': 'PDF CON',
         'home.card4_p': 'COME SI GIOCA A UNO?',
         'home.by_label': 'Di:',
+<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Carte Uno',
@@ -1828,6 +1897,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'punti di ogni giocatore dopo ogni mano',
         'home.alt_scoring_p_3': 'Quando un giocatore raggiunge 500 punti, vince il giocatore con meno punti.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Gioca a Uno Online Gratis - Divertiti Senza Download',
         'playOnline.description': 'Gioca a Uno online gratis su qualsiasi dispositivo! Scopri la versione digitale del classico gioco di carte Uno, senza bisogno di download o registrazione. Prova la sfida contro l\'IA e divertiti subito!',
@@ -1861,6 +1932,7 @@ export const labels = {
         'home.card4_h2': 'PDF MET',
         'home.card4_p': 'HOE SPEEL JE UNO?',
         'home.by_label': 'Door:',
+<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-kaarten',
@@ -2001,6 +2073,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'punten van elke speler op te tellen',
         'home.alt_scoring_p_3': 'Wanneer iemand 500 punten bereikt, wint de speler met de laagste score.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Speel Uno Online
         'playOnline.title': 'Speel Uno Online Gratis - Geen Downloads Nodig | UnoRegler',
         'playOnline.description': 'Speel Uno online gratis op onze website! Geen registratie of download vereist. Geniet van het klassieke Uno-spel en test je vaardigheden tegen de computer. Begin nu direct met spelen!',
@@ -2034,6 +2108,7 @@ export const labels = {
         'home.card4_h2': 'PDF ΜΕ',
         'home.card4_p': 'ΠΩΣ ΠΑΙΖΕΤΑΙ ΤΟ UNO;',
         'home.by_label': 'Από:',
+<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Κάρτες Uno',
@@ -2174,6 +2249,8 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'πόντους κάθε παίκτη μετά από κάθε γύρο',
         'home.alt_scoring_p_3': 'Όταν ένας παίκτης φτάσει τους 500 πόντους, κερδίζει ο παίκτης με τους λιγότερους πόντους.',
 
+=======
+>>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Παίξτε UNO Online Δωρεάν – Χωρίς Λήψη & Εγγραφή',
         'playOnline.description': 'Παίξτε UNO Online δωρεάν χωρίς εγγραφή ή λήψη! Απολαύστε το κλασικό παιχνίδι καρτών απευθείας από το πρόγραμμα περιήγησής σας. Ξεκινήστε τώρα με ένα κλικ!',
