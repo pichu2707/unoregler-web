@@ -1,9 +1,259 @@
 ---
+import { useTranslations } from "@/i18n/utils";
 import Obs from "./Obs.astro";
 import "@/styles/globals.css"
+
+const { title: titleProp, description: descriptionProp, lang } = Astro.props;
+const currentLang = lang || Astro.currentLocale || "sv";
+const t = useTranslations(currentLang);
 ---
 
 <article>
+  <div class="text-content">
+    <h2>{t('home.content_h2')}</h2>
+    <p><strong>{t('home.content_total_cards_strong')}</strong></p>
+    <ul>
+      <li>{t('home.content_li_1')}</li>
+      <li>{t('home.content_li_2')}</li>
+      <li>{t('home.content_li_3')}</li>
+      <li>{t('home.content_li_4')}</li>
+      <li>{t('home.content_li_5')}</li>
+      <li>{t('home.content_li_6')}</li>
+      <li>{t('home.content_li_7')}</li>
+      <li>{t('home.content_li_8')}</li>
+      <li>{t('home.content_li_9')}</li>
+      <li>{t('home.content_li_10')}</li>
+      <li>{t('home.content_li_11')}</li>
+    </ul>
+  </div>
+</article>
+
+<article>
+  <h2>{t('home.game_goal_h2')}</h2>
+  <p>{t('home.game_goal_p')}</p>
+  <p><strong>{t('home.howto_strong')}</strong></p>
+  <ol>
+    <li>{t('home.howto_li_1')}</li>
+    <li>{t('home.howto_li_2')}</li>
+    <li>{t('home.howto_li_3')}</li>
+    <li>{t('home.howto_li_4')}</li>
+  </ol>
+
+  <div>
+    <img
+      class="container-img"
+      src="/images/img-roles/sv/cards/borja-spela.webp"
+      alt={t('home.img_start_playing_alt')}
+      loading="lazy"
+    />
+  </div>
+</article>
+
+<article>
+  <h2>{t('home.how_to_play_h2')}</h2>
+  <p>
+    {t('home.how_to_play_p_1')}
+    <br /><br />
+    <strong>{t('home.how_to_play_example_strong')}</strong>: {t('home.how_to_play_p_2')}
+    <br /><br />
+    {t('home.how_to_play_p_3')}
+    <br /><br />
+    {t('home.how_to_play_p_4')}
+  </p>
+</article>
+
+<article class="two-columns">
+  <div>
+    <h3>{t('home.special_cards_functions_h3')}</h3>
+    <img
+      src="/images/uno-cards-2.webp"
+      alt={t('home.img_special_cards_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <div>
+    <p>
+      <strong>{t('home.special_draw_two_title')}</strong> – {t('home.special_draw_two_text')}
+    </p>
+  </div>
+</article>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/uno-return.webp"
+      alt={t('home.img_reverse_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <div>
+    <p>
+      <strong>{t('home.special_reverse_title')}</strong> – {t('home.special_reverse_text')}
+    </p>
+  </div>
+</article>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/block-cards.webp"
+      alt={t('home.img_skip_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <p>
+    <strong>{t('home.special_skip_title')}</strong> – {t('home.special_skip_text')}
+  </p>
+</article>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/uno-colors.webp"
+      alt={t('home.img_wild_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <p>
+    <strong>{t('home.special_wild_title')}</strong> – {t('home.special_wild_text')}
+  </p>
+</article>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/uno-cards-4.webp"
+      alt={t('home.img_draw_four_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <p>
+    <strong>{t('home.special_draw_four_title')}</strong> – {t('home.special_draw_four_text')}
+  </p>
+</article>
+
+<Obs
+  img="/images/Uno-Obs.webp"
+  content={t('home.obs_draw_four_challenge')}
+/>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/move-cards.webp"
+      alt={t('home.img_shuffle_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <p>
+    <strong>{t('home.special_shuffle_title')}</strong> – {t('home.special_shuffle_text')}
+  </p>
+</article>
+
+<article class="two-columns">
+  <div>
+    <img
+      src="/images/comodin-cards.webp"
+      alt={t('home.img_custom_alt')}
+      width="250"
+      height="250"
+      loading="lazy"
+    />
+  </div>
+  <p>
+    <strong>{t('home.special_custom_title')}</strong> – {t('home.special_custom_text')}
+  </p>
+</article>
+
+<Obs
+  img="/images/Uno-Obs.webp"
+  content={t('home.obs_custom_erasable')}
+/>
+
+<article>
+  <h2>{t('home.custom_cards_usage_h2')}</h2>
+  <p>{t('home.custom_cards_usage_p')}</p>
+  <ol>
+    <li>{t('home.custom_rules_li_1')}</li>
+    <li>{t('home.custom_rules_li_2')}</li>
+    <li>{t('home.custom_rules_li_3')}</li>
+    <li>{t('home.custom_rules_li_4')}</li>
+    <li>{t('home.custom_rules_li_5')}</li>
+    <li>{t('home.custom_rules_li_6')}</li>
+    <li>{t('home.custom_rules_li_7')}</li>
+    <li>{t('home.custom_rules_li_8')}</li>
+    <li>{t('home.custom_rules_li_9')}</li>
+    <li>{t('home.custom_rules_li_10')}</li>
+  </ol>
+
+  <img
+    src="/images/img-roles/sv/cards/sa-avslutar-du-spelet.webp"
+    alt={t('home.img_end_game_alt')}
+    width="250"
+    height="250"
+    loading="lazy"
+  />
+</article>
+
+<article>
+  <h2>{t('home.how_to_end_game_h2')}</h2>
+  <p>
+    {t('home.how_to_end_game_p_1')}
+    <br /><br />
+    {t('home.how_to_end_game_p_2')}
+    <br /><br />
+    {t('home.how_to_end_game_p_3')}
+    <br /><br />
+    {t('home.how_to_end_game_p_4')}
+  </p>
+
+  <img
+    class="img-container"
+    src="/images/img-roles/sv/cards/Uno-regler.webp"
+    alt={t('home.img_uno_rules_alt')}
+  />
+</article>
+
+<article>
+  <h2>{t('home.scoring_h2')}</h2>
+  <p>{t('home.scoring_intro_p')}</p>
+  <ul>
+    <li><strong>{t('home.scoring_li_1_strong')}</strong> {t('home.scoring_li_1_text')}</li>
+    <li><strong>{t('home.scoring_li_2_strong')}</strong> {t('home.scoring_li_2_text')}</li>
+    <li><strong>{t('home.scoring_li_3_strong')}</strong> {t('home.scoring_li_3_text')}</li>
+    <li><strong>{t('home.scoring_li_4_strong')}</strong> {t('home.scoring_li_4_text')}</li>
+    <li><strong>{t('home.scoring_li_5_strong')}</strong> {t('home.scoring_li_5_text')}</li>
+    <li><strong>{t('home.scoring_li_6_strong')}</strong> {t('home.scoring_li_6_text')}</li>
+    <li><strong>{t('home.scoring_li_7_strong')}</strong> {t('home.scoring_li_7_text')}</li>
+    <li><strong>{t('home.scoring_li_8_strong')}</strong> {t('home.scoring_li_8_text')}</li>
+  </ul>
+  <p>{t('home.scoring_outro_p')}</p>
+</article>
+
+<article>
+  <h2>{t('home.how_to_win_h2')}</h2>
+  <p>{t('home.how_to_win_p')}</p>
+
+  <h2>{t('home.alt_scoring_h2')}</h2>
+  <p>
+    {t('home.alt_scoring_p_1')}{' '}
+    <strong>{t('home.alt_scoring_p_2_strong')}</strong>. {t('home.alt_scoring_p_3')}
+  </p>
+</article>
+
+<!-- <article>
     <div class="text-content">
         <h2>Innehåll</h2>
         <p><strong>112 kort enligt nedan:</strong></p>
@@ -344,7 +594,7 @@ content="Det går att sudda ut det som står på korten, så ni kan skriva nya r
         <strong>poäng efter varje runda</strong>. När en spelare uppnått 500 poäng, vinner
         den spelare som har lägst poäng.
     </p>
-</article>
+</article> -->
 
 <style>
     img {
