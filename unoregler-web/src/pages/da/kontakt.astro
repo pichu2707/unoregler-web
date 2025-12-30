@@ -1,0 +1,28 @@
+---
+import ContactForm from "@/components/ContactForm.astro";
+import Navbar from "@/components/Navbar.astro";
+import Layout from "@/layouts/Layout.astro";
+//info@informis.se
+---
+<Layout
+    title="Kontakta oss - Uno Regler"
+    description="Kontakta Uno Regler för frågor, support eller samarbeten. Vi finns här för att hjälpa dig med allt som rör våra produkter och tjänster."
+>
+<Navbar />
+<section>
+    <h1>Kontakta oss</h1>
+    <p>Har du frågor, förslag eller kommentarer om Uno, andra spel eller vårt innehåll? Vi skulle gärna vilja höra från dig. Fyll i formuläret så svarar vi så snart som möjligt.</p>
+</section>  
+<ContactForm />
+</Layout>
+
+<style>
+    section {
+        justify-items: center;
+        padding: 20px;
+    }
+
+    h1{
+        color:black;
+    }
+</style>

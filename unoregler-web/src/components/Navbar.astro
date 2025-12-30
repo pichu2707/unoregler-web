@@ -8,17 +8,20 @@ const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
 ---
 
 <nav class="navbar" id="navbar">
-    <div class="logo">
-        <a href={ getRelativeLocaleUrl(currentLang, "/") }>
-            <img src="/images/unoregler.com-logo.webp" alt="logo" />
-        </a>
-    </div>
     <div class="lang-row-desktop">
         {Object.entries(languagesList).map(([lang, name]) => (
             <a href={getRelativeLocaleUrl(lang, "/")} class={lang === currentLang ? "active-lang" : ""} title={name} style="margin:0 8px;display:inline-flex;align-items:center;">
-                <img src={`/images/languages/${lang}-` + name.toLowerCase().replace(/ /g, "-") + `.webp`} alt={name} width="32" height="32" style="border-radius:50%;vertical-align:middle;" />
+                <img src={`/images/languages/${lang}`+`.webp`} alt={name} width="32" height="32" style="border-radius:50%;vertical-align:middle;" />
             </a>
         ))}
+    </div>
+    <div class="menu-navbar">
+    <div class="logo-row">
+        <div class="logo">
+            <a href={ getRelativeLocaleUrl(currentLang, "/") }>
+                <img src="/images/unoregler.com-logo.webp" alt="logo" />
+            </a>
+        </div>
     </div>
     <!-- Botón del menú móvil -->
     <button 
@@ -41,19 +44,29 @@ const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
             <li><a href={ getRelativeLocaleUrl(currentLang, "/kontakt") }>Contact</a></li>
         </ul>
     </div>
+</div>
 </nav>
 <script>
     import '@/scripts/menu.js';
 </script>
 <style>
+    .menu-navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
     .lang-row-desktop {
         display: flex;
         justify-content: center;
         align-items: center;
         gap: 8px;
         padding: 8px 0 2px 0;
-        background: #fff;
-        border-bottom: 1px solid #eee;
+
+        img {
+            width: 32px;
+            height: 32px;
+        }
     }
     @media (max-width: 900px) {
         .lang-row-desktop {
@@ -62,13 +75,18 @@ const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
     }
     .navbar {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 10px 20px;
+        flex-direction: column;
+        width: 100%;
         background-color: #000;
         margin: 0 auto;
         position: relative;
         z-index: 100;
+    }
+    .logo-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 20px;
     }
     .logo {
         width: 100px;
@@ -77,6 +95,10 @@ const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
         width: 100%;
         height: auto;
         display: block;
+    }
+
+    .menu-sections{
+        padding: 0 20px;
     }
 
     .hamburger {

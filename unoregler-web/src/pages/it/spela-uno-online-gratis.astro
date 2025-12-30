@@ -1,0 +1,526 @@
+---
+import BannerB from "@/components/BannerB.astro";
+import BannerY from "@/components/BannerY.astro";
+import BannerG from "@/components/BannerG.astro";
+import Accordion from "@/components/Accordion.astro";
+import Navbar from "@/components/Navbar.astro";
+import Layout from "@/layouts/Layout.astro";
+import "@/styles/globals.css";
+
+const faqItems = [
+    {
+        summary: "Behöver jag skapa ett konto för att spela?",
+        content: "Nej, du kan börja spela direkt utan att skapa något konto.",
+    },
+    {
+        summary: "Vilka enheter är kompatibla?",
+        content:
+            "Du kan spela Uno Online från vilken dator eller mobil enhet som helst med en modern webbläsare och internetuppkoppling.",
+    },
+    {
+        summary: "Vilka specialkort finns i Uno Online?",
+        content:
+            "Det finns kort som Hoppa över, Vänd, Dra två (+2), Joker och Joker Dra fyra (+4), alla med speciella effekter som kan förändra spelets gång.",
+    },
+    {
+        summary: "Hur använder man specialkorten strategiskt?",
+        content:
+            "Använd dem vid rätt tillfälle för att blockera motståndare, planera din hand och följ noga vad dina motståndare gör för att maximera dina vinstchanser.",
+    },
+    {
+        summary:
+            "Vad händer om jag glömmer att trycka på “1” när jag har ett kort kvar?",
+        content:
+            "Om du glömmer att trycka på knappen “1” när du har ett kort kvar måste du dra två kort som straff.",
+    },
+    {
+        summary: "Finns det olika svårighetsnivåer?",
+        content:
+            "Ja, när du spelar mot AI kan du välja mellan 1–3 motståndare med olika svårighetsnivåer för att anpassa utmaningen efter din erfarenhet.",
+    },
+];
+---
+
+<Layout
+    title="Spela Uno Online Gratis – utan nedladdning"
+    description="Spela Uno online gratis direkt i webbläsaren – inga nedladdningar eller registrering krävs. Njut av samma regler och spänning som i det fysiska spelet!"
+>
+    <Navbar />
+    <section
+        class="game-container"
+        style="display: flex; flex-direction: column; align-items: center; margin-bottom: 2rem;"
+    >
+        <h2 class="title-game">Spela Uno Online Gratis</h2>
+        <iframe
+            src="/game/index.html"
+            title="UNO Online Local"
+            width="100%"
+            height="500px"
+            style="border:1px solid #FFF; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"
+            allowfullscreen
+            loading="lazy"></iframe>
+    </section>
+    <section>
+        <article class="article-body">
+            <h2>Vad är Uno Online och Hur Spelar Man?</h2>
+            <p>
+                Uno är ett klassiskt kortspel med <strong>enkla regler</strong> och
+                ett snabbt tempo, perfekt att spela med vänner eller familj. Målet
+                är fortfarande att <strong>bli av med alla dina kort</strong> genom
+                att matcha dem efter färg eller nummer.<br />
+
+                Den digitala versionen fungerar på samma sätt men med praktiska
+                fördelar: du kan spela på dator, mobil eller surfplatta <strong
+                    >utan nedladdning</strong
+                >, spelet hanterar reglerna och räknar poängen automatiskt, och
+                det finns alltid en match att starta. Även om det inte finns ett
+                flerspelarläge kan du spela ensam mot <strong
+                    >AI-motståndare</strong
+                > och njuta av samma strategiska känsla som i det klassiska Uno.
+            </p>
+        </article>
+        <section class="bloc-section">
+            <div class="bloc-green">
+                <h3>Omedelbar åtkomst direkt i webbläsaren</h3>
+                <p>
+                    Ingen nedladdning behövs – du öppnar spelet, väljer en match
+                    och börjar spela direkt.
+                </p>
+            </div>
+            <div class="bloc-red">
+                <h3>Automatiserade spelrundor</h3>
+                <p>
+                    Spelet delar ut korten, kontrollerar dina drag och för
+                    spelet vidare automatiskt varje runda.
+                </p>
+            </div>
+            <div class="bloc-blue">
+                <h3>För nybörjare och experter</h3>
+                <p>
+                    Reglerna visas på ett intuitivt sätt, medan den
+                    online-dynamiken håller tempot och spänningen uppe.
+                </p>
+            </div>
+        </section>
+        <article class="article-body">
+            <h2>Hur man spelar Uno online gratis</h2>
+            <p>
+                Att spela Uno online på vår webbplats är enkelt och roligt, både
+                för nybörjare och erfarna spelare. Här är en steg-för-steg-guide
+                för att komma igång.
+            </p>
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-green">8</p>
+                <h3>Starta spelet</h3>
+            </div>
+            <p>
+                För att börja spela Uno online gratis, besök vår webbplats och
+                välj alternativet för att spela direkt i din webbläsare.<br />
+                Du behöver varken skapa ett konto eller ladda ner något: klicka bara
+                och börja spela! På så sätt blir starten snabb och enkel.
+            </p>
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-yellow">3</p>
+                <h3>Välj dina inställningar</h3>
+            </div>
+            <p>
+                När spelet laddas kommer du att bli ombedd att välja hur många
+                AI-motståndare du vill spela mot (1–3). Eftersom vår plattform
+                inte stödjer flerspelarläge kan du inte spela mot riktiga
+                spelare, men du kan utmana datorn på olika svårighetsnivåer.
+            </p>
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-blue">5</p>
+                <h3>Uno Online-regler</h3>
+            </div>
+            <p>
+                Reglerna för Uno Online följer samma regler som Uno i fysisk
+                version: <br />
+                <ul>
+                    <li>Varje spelare börjar med <strong>7 kort</strong>.</li>
+                    <li>
+                        <strong>Målet är att bli av med alla kort genom</strong> att
+                        matcha det översta kortet i högen med ett kort av samma färg
+                        eller nummer.
+                    </li>
+                    <li>
+                        <strong
+                            >Om du inte har något giltigt kort måste du dra</strong
+                        > ett kort från leken. Om det nya kortet kan spelas kan du
+                        lägga det direkt.
+                    </li>
+                </ul>
+            </p>
+            <article class="article-body">
+                <div class="enumerate-container">
+                    <p class="enumerate-green">8</p>
+                    <h3>Specialkort och deras effekter</h3>
+                </div>
+                <p>
+                    För att bli en bättre spelare är det viktigt att tänka
+                    strategiskt:
+                </p>
+                <ul>
+                    <li>
+                        <strong>Variera dina kort:</strong> försök spela kort av samma
+                        färg eller nummer när det är möjligt för att hålla en balanserad
+                        hand.
+                    </li>
+                    <li>
+                        <strong>Använd specialkort vid rätt tillfälle:</strong> ett
+                        +2- eller +4-kort kan vara avgörande för att sakta ner dina
+                        motståndare och öka dina vinstchanser.
+                    </li>
+                    <li>
+                        <strong>Glöm inte att trycka på '1':</strong> när du har ett
+                        kort kvar, tryck på knappen '1' för att visa att du är nära
+                        att vinna. Om du glömmer det måste du dra två kort som straff.
+                    </li>
+                </ul>
+            </article>
+            <article class="article-body">
+                <div class="enumerate-container">
+                    <p class="enumerate-red">0</p>
+                    <h3>Nu kan du spela Uno online!</h3>
+                </div>
+                <p>
+                    Du är redo att spela Uno online gratis med oss, utan
+                    krångel. Börja spela snabbt och njut av samma regler och
+                    samma spänning som i det fysiska spelet, utan att behöva
+                    ladda ner någon programvara eller registrera dig.
+                </p>
+            </article>
+        </article>
+        <section class="special-bloc">
+            <div class="red-bloc">
+                <h2>Specialkort i Uno Online</h2>
+                <p>
+                    Uno innehåller också flera specialkort som kan förändra
+                    spelets gång:
+                </p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/public/images/Uno-Obs.webp" alt="" />
+                <h3>Hoppa över-kort</h3>
+                <p>Hoppa över nästa spelares tur.</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/public/images/Uno-Obs.webp" alt="" />
+                <h3>Dra två (+2)</h3>
+                <p>Nästa spelare måste dra två kort.</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/public/images/Uno-Obs.webp" alt="" />
+                <h3>Joker</h3>
+                <p>Tillåter dig att välja en ny färg för att fortsätta.</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/public/images/Uno-Obs.webp" alt="" />
+                <h3>Joker Dra Fyra (+4)</h3>
+                <p>
+                    Tillåter dig att välja en färg och tvingar nästa spelare att
+                    dra fyra kort. I online-versionen kan du bara spela detta
+                    kort om du inte har några andra alternativ.
+                </p>
+            </div>
+        </section>
+        <div class="spaces"> </div>
+        <BannerB
+            title="Spela Uno online med vänner"
+            text="<p>Just nu kan du inte spela Uno online direkt från vår webbplats med dina vänner, eftersom du behöver ladda ner spelet till din mobil.<br />Du kan göra det via den officiella appen på <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
+            image="public/images/Uno-Obs.webp"
+            alt="spela uno online med vänner"
+            width="350"
+        />
+        <article class="article-body">
+            <h2>Hur man spelar Uno online med vänner</h2>
+            <p>
+                För att spela Uno online med dina vänner via appen LetsPlayUno,
+                följ dessa steg:
+            </p>
+            <ol>
+                <li>Skapa ett konto i appen.</li>
+                <li>
+                    Skapa ett privat rum eller bjud in dina vänner till ett
+                    befintligt rum.
+                </li>
+            </ol>
+            <p>Njut av spelet tillsammans, oavsett var ni befinner er!</p>
+        </article>
+        <article class="article-body">
+            <h2>Flerspelaralternativ</h2>
+            <img
+                src="public/images/play-uno-online.webp"
+                alt="play uno online free"
+                class="article-image-left"
+                loading="lazy"
+            />
+            <p>
+                Via appen kan du delta i öppna flerspelarspel eller skapa
+                privata rum.<br />
+                Bjud in dina vänner genom att dela rummetkoden eller direkt via appens
+                vänlista.<br />
+                Med Uno:s online-flerspelarläge kan du enkelt spela mot vänner och
+                andra spelare runt om i världen, vilket gör det till ett perfekt sätt
+                att hålla kontakten samtidigt som du njuter av detta roliga kortspel.
+            </p>
+        </article>
+        <BannerY
+            image="public/images/uno-online-tips-og-strategier.webp"
+            alt="tips och strategier för uno online"
+            width="550"
+            title="Tips och strategier för Uno Online"
+            loading="lazy"
+            text="<p>Vill du öka dina chanser att vinna när du spelar Uno online?<br /> <strong>Här är några användbara tips och strategier som hjälper</strong> dig att bli en bättre spelare, både mot vänner och mot okända motståndare.</p>"
+        />
+        <article class="article-body">
+            <ol>
+                <li>
+                    <h3>Använd specialkort smart</h3>
+                    <p>
+                        Specialkort som Hoppa över, Vänd och Dra två är
+                        kraftfulla verktyg. Använd dem vid rätt tillfälle för
+                        att blockera dina motståndare och maximera dina
+                        vinstchanser.
+                    </p>
+                </li>
+
+                <li>
+                    <h3>Planera din hand</h3>
+                    <p>
+                        Försök att hålla en bra balans mellan färger och nummer.
+                        Att spara specialkort till senare i spelet kan ge dig
+                        fördel när det verkligen gäller.
+                    </p>
+                </li>
+                <li>
+                    <h3>Följ motståndarnas spel</h3>
+                    <p>
+                        Var uppmärksam på vilka kort dina motståndare spelar,
+                        särskilt i Uno:s online-flerspelarläge. Försök att
+                        förutse deras drag och anpassa din strategi därefter.
+                    </p>
+                </li>
+                <li>
+                    <h3>Spela offensivt men med försiktighet</h3>
+                    <p>
+                        Att spela aggressivt kan ge dig fördelar, men kom ihåg
+                        att anpassa ditt spel efter situationen. Det kan vara
+                        klokt att spara dina kraftfulla kort för att undvika att
+                        bli utslagen för tidigt.
+                    </p>
+                </li>
+            </ol>
+        </article>
+        <BannerG
+            image="public/images/frequently-asked-questions-about-uno-online.webp"
+            alt="spela uno online gratis"
+            width="550px" 
+            title="Vanliga frågor om Uno Online"
+            loading="lazy"
+            text=`<p><strong>Har du frågor om hur Uno Online fungerar?</strong><br />
+    Här besvarar jag på ett tydligt sätt de vanligaste frågorna så att du kan njuta av spelet utan krångel.
+    </p>`
+        />
+        <article class="article-body">
+            <h2>Varför spela Uno online på unoregler.com?</h2>
+            <p>
+                Att spela Uno online med oss på unoregler.com har många fördelar
+                som gör upplevelsen smidig och rolig:
+            </p>
+            <ul>
+                <li>
+                    <h3>Ingen nedladdning eller installation</h3>
+                    <p>
+                        Vår plattform kräver inga nedladdningar eller
+                        installationer. Du kan börja spela Uno online gratis
+                        direkt i webbläsaren utan krångel.
+                    </p>
+                </li>
+                <li>
+                    <h3>Gratis att spela</h3>
+                    <p>
+                        Allt vårt innehåll är helt gratis! Oavsett om du spelar
+                        en kort match eller spenderar timmar med spelet kostar
+                        det ingenting.
+                    </p>
+                </li>
+                <li>
+                    <h3>Intuitivt användargränssnitt</h3>
+                    <p>
+                        Vår plattform erbjuder ett enkelt och intuitivt
+                        gränssnitt som är lätt att förstå, även för nybörjare.
+                        Du kommer snabbt in i spelet och kan fokusera på att ha
+                        roligt.
+                    </p>
+                </li>
+                <li>
+                    <h3>Kommande funktioner: Flerspelarläge</h3>
+                    <p>
+                        Vi planerar snart att introducera flerspelarlägen för
+                        upp till fyra spelare, vilket gör det möjligt att spela
+                        med vänner och andra spelare online.
+                    </p>
+                </li>
+            </ul>
+        </article>
+        <Accordion items={faqItems} id="faq-uno-regler" />
+    </section>
+
+<style>
+
+    .spaces{
+        padding: 40px;
+    }
+
+    .game-container {
+        background-color: black;
+        padding: 40px 0;
+    }
+
+    .title-game {
+        color: white;
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    .article-body, .prefooter {
+    max-width: 1080px;
+    width: 100%;
+    padding: 40px 0;
+    box-sizing: border-box;
+    }
+
+    .bloc-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        margin: 0;
+        align-items: stretch;
+        justify-self: center;
+        padding: 40px 0;
+    }
+
+    .bloc-green,
+    .bloc-red,
+    .bloc-blue {
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .bloc-blue {
+        border: 10px solid var(--blue-color);
+        border-radius: 0 8px 8px 0;
+        padding: 1rem;
+    }
+    .bloc-red {
+        border: 10px solid var(--red-color);
+        border-radius: 0;
+        padding: 1rem;
+    }
+    .bloc-green {
+        border: 10px solid var(--green-color);
+        border-radius: 8px 0 0 8px;
+        padding: 1rem;
+    }
+
+    .enumerate-container {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .enumerate-green,
+    .enumerate-red,
+    .enumerate-blue,
+    .enumerate-yellow {
+        font-size: 2rem;
+        font-weight: bold;
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+    }
+
+    .enumerate-green {
+        background-color: var(--green-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-red {
+        background-color: var(--red-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-blue {
+        background-color: var(--blue-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-yellow {
+        background-color: var(--yellow-color);
+        color: #fff;
+    }
+
+    .special-bloc {
+        margin: 0 auto;
+        max-width: 1080px;
+        border: 10px solid var(--red-color);
+        border-bottom: 30px solid var(--red-color);
+        border-radius: 8px;
+        
+        img {
+            max-width: 100%;
+            width: 100px;
+            height: auto;
+            margin: 0 auto;
+        }
+    }
+
+    .red-bloc {
+        background-color: var(--red-color);
+        color: #fff;
+        padding: 1rem 0;
+
+        p {
+            padding: 0;
+        }
+    }
+
+    .card-bloc-red {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 1rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .article-image-left {
+        margin: 0 1.5rem 1rem 0;
+        max-width: 1080px;
+        width: 100%;
+    }
+
+    html, body{
+margin: 0; 
+padding: 0;
+overflow-x: hidden;
+width: 100%;
+}
+    </style></Layout
+>
