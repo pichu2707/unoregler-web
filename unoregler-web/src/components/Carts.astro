@@ -1,9 +1,15 @@
 ---
+import { useTranslations } from "@/i18n/utils";
 import "@/styles/globals.css";
+
+const { title: titleProp, description: descriptionProp, lang } = Astro.props;
+const currentLang = lang || Astro.currentLocale || "sv";
+const t = useTranslations(currentLang);
+
 ---
 
 <section>
-    <h1>Uno Regler</h1>
+    <h1>{t('home.h1')}</h1>
     <p>
         Varmt välkommen till unoregler.com! Vi har gjort det betydligt lättare
         att läsa och förstå Uno reglerna än de du får med i paketet. Du kan

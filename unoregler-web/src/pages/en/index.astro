@@ -125,15 +125,15 @@ const faqItems = [
     },
 ];
 
-
-const lang = "en";
-const t = useTranslations(lang);
+const { title: titleProp, description: descriptionProp, lang } = Astro.props;
+const currentLang = lang || Astro.currentLocale || "sv";
+const t = useTranslations(currentLang);
 
 //TODO: Revisar todos los estilos de imágenes en diferentes tamaños
 ---
 
 <Layout
-    lang={lang}
+    lang={currentLang}
     title={t('home.title')}
     description={t('home.description')}
 >

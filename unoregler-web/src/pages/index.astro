@@ -12,6 +12,7 @@ import Accordion from "@/components/Accordion.astro";
 import BannerR from "@/components/BannerR.astro";
 import ContactForm from "@/components/ContactForm.astro";
 import IndexContents from "@/components/IndexContents.astro";
+import { useTranslations } from "@/i18n/utils";
 
 interface Props {
     title: string;
@@ -129,14 +130,16 @@ const faqItems = [
     },
 ];
 
-const { title, description } = Astro.props;
 
+const lang = "sv";
+const t = useTranslations(lang);
 //TODO: Revisar todos los estilos de imágenes en diferentes tamaños
 ---
 
 <Layout
-    title="Alla Uno regler lättillgängliga - Hur spelar man Uno?"
-    description="Här hittar du alla Uno regler till spelet. Du kommer igång på nolltid med vår guide. Vi lär dig hur du spelar Uno. Gratis lathund du kan ha med dig!"
+    lang={lang}
+    title={t('home.title')}
+    description={t('home.description')}
 >
     <Navbar />
     <Carts />

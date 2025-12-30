@@ -12,6 +12,7 @@ export const labels = {
         //Home
         'home.title': 'Alla Uno regler lättillgängliga - Hur spelar man Uno?',
         'home.description': 'Här hittar du alla Uno regler till spelet. Du kommer igång på nolltid med vår guide. Vi lär dig hur du spelar Uno. Gratis lathund du kan ha med dig!',
+        'home.h1': 'Uno Regler',
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
         'playOnline.description': 'Spela Uno online gratis direkt i webbläsaren – inga nedladdningar eller registrering krävs. Njut av samma regler och spänning som i det fysiska spelet!',
@@ -28,6 +29,7 @@ export const labels = {
         //Home
         'home.title': 'Uno Regler (Officielle) - Hvordan spiller man Uno?',
         'home.description': 'Hvordan spiller man Uno? Vi har gjort det meget nemmere at læse og forstå Uno-reglerne end dem, du får i pakken.',
+        'home.h1': 'Uno Regler',
         //Spela Uno Online
         'playOnline.title': 'Spil Uno Online Gratis | Nyd Det Klassiske Kortspil Nu',
         'playOnline.description': 'Spil Uno online gratis på vores platform – ingen downloads eller registrering krævet! Udfordre AI-modstandere og oplev det klassiske Uno-spil direkte i din browser.',
@@ -61,6 +63,7 @@ export const labels = {
         //Home
         'home.title': 'Unon säännöt selitettynä lyhyesti - Näin pelataan Uno!',
         'home.description': 'Opettele Uno säännöt kätevästi ja nopeasti! Täydellinen opas kaikenikäisille Unon ystäville - aloittelijoista kokeneisiin pelaajiin. Tutustu, opi ja tule mestariksi Unossa',
+        'home.h1': 'Uno Säännöt',
         //Pelaa Uno Online
         'playOnline.title': 'Pelaa Uno Online Ilmaiseksi | Uno-pelikokemus Netissä',
         'playOnline.description': 'Nauti Uno Online -pelistä täysin ilmaiseksi ilman latauksia! Pelaa Uno suoraan selaimessasi ja haasta tekoäly vastustajaksi. Opettele strategiat ja hallitse pelin säännöt helposti. Aloita Uno-peli nyt ja koe digitaalisen korttipelin jännitys!',
@@ -78,6 +81,7 @@ export const labels = {
         //Home
         'home.title': 'Uno Rules (Official) & Easy how to play Uno guide + PDF',
         'home.description': 'Are you searching for the official Uno rules? You\'ve come to the right place! Welcome to unoregler.com, where we\'ve simplified the Uno rules to make them',
+        'home.h1': 'Uno Rules',
         //Play Uno Online
         'playOnline.title': 'Play Uno Online for Free | No Download or Signup Required',
         'playOnline.description': 'Play Uno online for free, right in your browser—no downloads or signups needed! Enjoy the classic card game anytime, anywhere. Challenge yourself against the computer and start playing Uno online now!',
@@ -94,6 +98,7 @@ export const labels = {
         //Home
         'home.title': 'Reglas del Uno | Cómo Jugar Uno - Guía Completa y PDF',
         'home.description': 'Aprende cómo jugar al Uno con nuestra guía completa. Descubre las reglas del Uno, descarga el PDF con las reglas oficiales y mejora tu estrategia con consejos útiles.',
+        'home.h1': 'Reglas de Uno',
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
         'playOnline.description': 'Spela Uno online gratis direkt i webbläsaren – inga nedladdningar eller registrering krävs. Njut av samma regler och spänning som i det fysiska spelet!',
@@ -110,6 +115,7 @@ export const labels = {
         //Home
         'home.title': 'Uno Regeln - Unoregler.com',
         'home.description': 'Die offiziellen Uno Regeln zu verstehen war noch nie so einfach wie mit unoregler.com! Wir haben es dir deutlich leichter gemacht, die Regeln zu erfassen als je zuvor.',
+        'home.h1': 'Uno Regeln',
         //Play Uno Online
         'playOnline.title': 'Uno Online Kostenlos Spielen | Ohne Anmeldung oder Download',
         'playOnline.description': 'Spiele Uno online kostenlos direkt im Browser – keine Anmeldung, kein Download nötig! Genieße das klassische Kartenspiel und fordere die KI heraus. Jetzt Uno online spielen und Spaß haben!',
@@ -126,6 +132,7 @@ export const labels = {
         //Home
         'home.title': 'Règles du Uno Officielles | Guide, FAQ et Téléchargement PDF Gratuit',
         'home.description': 'Apprenez à jouer au Uno avec nos règles officielles, guides rapides et réponses aux questions fréquentes. Téléchargez gratuitement le PDF des règles du Uno.',
+        'home.h1': 'Règles du Uno',
         //Play Uno Online
         'playOnline.title': 'Jouer à Uno Online Gratuitement | Pas de Téléchargement',
         'playOnline.description': 'Jouez à Uno Online gratuitement sans inscription ni téléchargement. Profitez de l\'expérience classique du jeu de cartes Uno Online directement dans votre navigateur. Commencez à jouer à Uno Online dès maintenant !',
@@ -142,6 +149,7 @@ export const labels = {
         //Home
         'home.title': 'Regras do Uno: Guia Completo com Dicas, Perguntas Frequentes e Download de PDF',
         'home.description': 'Descubra as regras oficiais do Uno, truques que ninguém sabia, e como jogar com nosso guia completo. Inclui PDF gratuito para download com as regras do Uno.',
+        'home.h1': 'Regras do Uno',
         //Spela Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -158,6 +166,7 @@ export const labels = {
         //Home
         'home.title': 'Regras do Uno: Guia Completo com Dicas, Perguntas Frequentes e Download de PDF',
         'home.description': 'Descubra as regras oficiais do Uno, truques que ninguém sabia, e como jogar com nosso guia completo. Inclui PDF gratuito para download com as regras do Uno.',
+        'home.h1': 'Regras do Uno',
         //Play Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -174,6 +183,7 @@ export const labels = {
         //Home
         'home.title': 'Regole di Uno | Guida Completa e Ufficiale + Regole Uno PDF',
         'home.description': 'Scopri le regole ufficiali di Uno e impara a giocare con la nostra guida completa. Dalle regole base ai punteggi, trova tutto ciò che ti serve per divertirti con Uno. Scarica anche il PDF gratuito delle regole di Uno!',
+        'home.h1': 'Regole di Uno',
         //Play Uno Online
         'playOnline.title': 'Gioca a Uno Online Gratis - Divertiti Senza Download',
         'playOnline.description': 'Gioca a Uno online gratis su qualsiasi dispositivo! Scopri la versione digitale del classico gioco di carte Uno, senza bisogno di download o registrazione. Prova la sfida contro l\'IA e divertiti subito!',
