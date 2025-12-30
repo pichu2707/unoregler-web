@@ -11,44 +11,45 @@ const t = useTranslations(currentLang);
 <section>
     <h1>{t('home.h1')}</h1>
     <p>
-        Varmt välkommen till unoregler.com! Vi har gjort det betydligt lättare
-        att läsa och förstå Uno reglerna än de du får med i paketet. Du kan
-        komma igång på en gång med vår snabbguide: <a href="#hur-spelar-man-uno"
-            >hur man spelar Uno</a
-        > där vi går igenom spelet steg för steg eller så kan du läsa de <a
-            href="#officiella-uno-reglerna">officiella Uno reglerna</a
-        > längre ner. Vill du istället spela Uno online kan du göra det här: <a
-            href="/spela-uno-online/">Spela Uno Online</a
-        >. Navigera snabbt genom att klicka på något av våra Unokort:
+        {t('home.intro_1')}{' '}
+        <a href="#hur-spelar-man-uno">{t('home.link_how_to_play')}</a>{' '}
+        {t('home.intro_2')}{' '}
+        <a href="#officiella-uno-reglerna">{t('home.link_official_rules')}</a>{' '}
+        {t('home.intro_3')}{' '}
+        <a href="/spela-uno-online/">{t('home.link_play_online')}</a>
+        {t('home.intro_4')}
     </p>
-    <div class="carts">
-        <div class="cart cart-red">
-            <a href="#hur-spelar-man-uno">
-                <h2>SNABBGUIDE</h2>
-                <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
-            </a>
-        </div>
-        <div class="cart cart-blue">
-            <a href="#officiella-uno-reglerna">
-                <h2>OFFICIELLA</h2>
-                <p class="cart-parrafo">UNO REGLERNA</p>
-            </a>
-        </div>
-        <div class="cart cart-green">
-            <a href="#faq-vanliga">
-                <h2>UNO</h2>
-                <p class="cart-parrafo">VANLIGA FRÅGOR</p>
-            </a>
-        </div>
-        <div class="cart cart-yellow">
-            <a href="#pdf-med">
-                <h2>PDF MED</h2>
-                <p class="cart-parrafo">HUR SPELAR MAN UNO?</p>
-            </a>
-        </div>
+  <div class="carts">
+    <div class="cart cart-red">
+      <a href="#hur-spelar-man-uno">
+        <h2>{t('home.card1_h2')}</h2>
+        <p class="cart-parrafo">{t('home.card1_p')}</p>
+      </a>
     </div>
+
+    <div class="cart cart-blue">
+      <a href="#officiella-uno-reglerna">
+        <h2>{t('home.card2_h2')}</h2>
+        <p class="cart-parrafo">{t('home.card2_p')}</p>
+      </a>
+    </div>
+
+    <div class="cart cart-green">
+      <a href="#faq-vanliga">
+        <h2>{t('home.card3_h2')}</h2>
+        <p class="cart-parrafo">{t('home.card3_p')}</p>
+      </a>
+    </div>
+
+    <div class="cart cart-yellow">
+      <a href="#pdf-med">
+        <h2>{t('home.card4_h2')}</h2>
+        <p class="cart-parrafo">{t('home.card4_p')}</p>
+      </a>
+    </div>
+  </div>
     <div>
-        <p class="av data-parrafo">Av: Uno Larsson</p>
+        <p class="av data-parrafo">{t('home.by_label')} Uno Larsson</p>
         <p class="data-parrafo">Senast uppdaterad: 25/11/2025</p>
     </div>
 </section>

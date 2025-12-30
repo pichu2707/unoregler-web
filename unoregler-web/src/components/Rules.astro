@@ -1,8 +1,190 @@
 ---
+import { useTranslations } from "@/i18n/utils";
 import "@/styles/globals.css";
+
+const { title: titleProp, description: descriptionProp, lang } = Astro.props;
+const currentLang = lang || Astro.currentLocale || "sv";
+const t = useTranslations(currentLang);
 ---
 
 <section class="rules">
+  <section class="container-distribution-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-1-Dela-ut-kort.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step1_h3')}</h3>
+      <p>{t('home.rules_step1_p')}</p>
+    </article>
+  </section>
+
+  <section class="container-draw-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-2-Lagg-ut-en-dra-hog.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step2_h3')}</h3>
+      <p>
+        {t('home.rules_step2_p_1')}{' '}
+        <strong>{t('home.rules_step2_strong_draw_pile')}</strong>.
+      </p>
+    </article>
+  </section>
+
+  <section class="container-lay-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-3-Lagg-ut-forsta-kortet.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step3_h3')}</h3>
+      <p>
+        {t('home.rules_step3_p_1')}{' '}
+        <strong>{t('home.rules_step3_strong_discard_pile')}</strong>.
+      </p>
+    </article>
+  </section>
+
+  <section class="container-play-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-4-Borja-spela-uno.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step4_h3')}</h3>
+      <p>{t('home.rules_step4_p')}</p>
+    </article>
+  </section>
+
+  <section class="container-draw-uno-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-5-Dra-ett-uno-kort.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step5_h3')}</h3>
+      <p>{t('home.rules_step5_p')}</p>
+    </article>
+  </section>
+
+  <section class="container-special-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-6-Uno-specialkort.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step6_h3')}</h3>
+      <p>
+        <strong>{t('home.rules_step6_draw_two_title')}</strong>{' '}
+        {t('home.rules_step6_draw_two_text')}
+        <br />
+        <strong>{t('home.rules_step6_reverse_title')}</strong>{' '}
+        {t('home.rules_step6_reverse_text')}
+        <br />
+        <strong>{t('home.rules_step6_skip_title')}</strong>{' '}
+        {t('home.rules_step6_skip_text')}
+        <br />
+        <strong>{t('home.rules_step6_wild_title')}</strong>{' '}
+        {t('home.rules_step6_wild_text')}
+        <br />
+        <strong>{t('home.rules_step6_draw_four_title')}</strong>{' '}
+        {t('home.rules_step6_draw_four_text')}
+        <br />
+        <strong>{t('home.rules_step6_shuffle_title')}</strong>{' '}
+        {t('home.rules_step6_shuffle_text')}{' '}
+        <br />
+        <strong>{t('home.rules_step6_custom_title')}</strong>{' '}
+        {t('home.rules_step6_custom_text')}
+      </p>
+    </article>
+  </section>
+
+  <section class="container-not-forget-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-7-glom-inte-att-saga-uno.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step7_h3')}</h3>
+      <p>{t('home.rules_step7_p')}</p>
+    </article>
+  </section>
+
+  <section class="container-wins-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-8-vem-vinner-uno.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step8_h3')}</h3>
+      <p>{t('home.rules_step8_p')}</p>
+    </article>
+  </section>
+
+  <section class="container-points-cards">
+    <div class="distribution-cards">
+      <img
+        class="container-img"
+        src="/images/img-roles/sv/steg/Steg-9-rakna-poang-uno.webp"
+        alt={t('home.rules_img_alt_cards_uno')}
+        loading="lazy"
+      />
+    </div>
+    <article>
+      <h3>{t('home.rules_step9_h3')}</h3>
+      <p>
+          {t('home.rules_step9_p_1')}{' '}
+        </p>
+
+        <ul>
+            <li>{t('home.rules_step9_li_1')}</li>
+            <li>{t('home.rules_step9_li_2')}</li>
+            <li>{t('home.rules_step9_li_3')}</li>
+            <li>{t('home.rules_step9_li_4')}</li>
+        </ul>
+        <a href="https://yatzyregler.com/casino-utan-svensk-licens/">
+          {t('home.rules_step9_link_casino')}
+        </a>
+        {t('home.rules_step9_p_2')}
+    </article>
+  </section>
+</section>
+
+<!-- <section class="rules">
     <section class="container-distribution-cards">
         <div class="distribution-cards">
             <img
@@ -217,7 +399,7 @@ import "@/styles/globals.css";
             </p>
         </article>
     </section>
-</section>
+</section> -->
 
 <style>
 
