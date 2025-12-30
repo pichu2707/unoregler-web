@@ -1,13 +1,24 @@
 ---
 import "@/styles/globals.css";
 import "@/styles/navbar.css";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import { languagesList } from "@/i18n/ui";
+
+const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
 ---
 
 <nav class="navbar" id="navbar">
     <div class="logo">
-        <a href="/">
+        <a href={ getRelativeLocaleUrl(currentLang, "/") }>
             <img src="/images/unoregler.com-logo.webp" alt="logo" />
         </a>
+    </div>
+    <div class="lang-row-desktop">
+        {Object.entries(languagesList).map(([lang, name]) => (
+            <a href={getRelativeLocaleUrl(lang, "/")} class={lang === currentLang ? "active-lang" : ""} title={name} style="margin:0 8px;display:inline-flex;align-items:center;">
+                <img src={`/images/languages/${lang}-` + name.toLowerCase().replace(/ /g, "-") + `.webp`} alt={name} width="32" height="32" style="border-radius:50%;vertical-align:middle;" />
+            </a>
+        ))}
     </div>
     <!-- Botón del menú móvil -->
     <button 
@@ -20,19 +31,35 @@ import "@/styles/navbar.css";
         <span></span>
         <span></span>
     </button>
-    <ul data-menu class="active-menu">
-        <li><a href="/">Uno Rules</a></li>
-        <li><a href="/spela-uno-online-gratis">Play uno online for free</a></li>
-        <li><a href="#">Play more games free</a></li>
-        <li><a href="/faq">FAQ</a></li>
-        <li><a href="/blog">Blog</a></li>
-        <li><a href="/kontakt">Contact</a></li>
-    </ul>
+    <div class="menu-sections">
+        <ul data-menu class="active-menu">
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/") }>Uno Rules</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/spela-uno-online-gratis") }>Play uno online for free</a></li>
+            <li><a href="#">Play more games free</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/faq") }>FAQ</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/blog") }>Blog</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/kontakt") }>Contact</a></li>
+        </ul>
+    </div>
 </nav>
 <script>
     import '@/scripts/menu.js';
 </script>
 <style>
+    .lang-row-desktop {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 0 2px 0;
+        background: #fff;
+        border-bottom: 1px solid #eee;
+    }
+    @media (max-width: 900px) {
+        .lang-row-desktop {
+            display: none;
+        }
+    }
     .navbar {
         display: flex;
         justify-content: space-between;

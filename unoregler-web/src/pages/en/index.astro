@@ -1,0 +1,323 @@
+---
+import "@/styles/globals.css";
+import "@/styles/boton.css";
+import Layout from "@/layouts/Layout.astro";
+import Rules from "@/components/Rules.astro";
+import BannerB from "@/components/BannerB.astro";
+import BannerG from "@/components/BannerG.astro";
+import BannerY from "@/components/BannerY.astro";
+import Navbar from "@/components/Navbar.astro";
+import Carts from "@/components/Carts.astro";
+import Accordion from "@/components/Accordion.astro";
+import BannerR from "@/components/BannerR.astro";
+import ContactForm from "@/components/ContactForm.astro";
+import IndexContents from "@/components/IndexContents.astro";
+import { useTranslations } from "@/i18n/utils";
+
+const faqItems = [
+    {
+        summary: "Hur spelar man Uno?",
+        content:
+            "Uno är ett oerhört populärt kortspel som kan spelas av 2 till 10 personer från 7 år. Uno reglerna är enkla och kan spelas av unga såväl som gamla. Du börjar med 7 kort och spelet går ut på att du ska göra dig av med alla dina kort du har på handen. Den som gör det först vinner omgången. Efter det räknar ni ihop poängen och börjar en ny omgång. När du har ett ord kvar måste du ropa ut “Uno!”.Vill du sätta igång och köra Uno fort börja då med vår guide: Hur spelar man Uno? eller så kan du läsa de officiella Uno reglerna här om du undrar hur man spelar Uno med alla regler från paketet.",
+    },
+    {
+        summary: "Hur många kort i Uno?",
+        content: `<p>Ett Uno paket innehåller totalt 112 kort. <ol><li>19 blå kort – 0-9</li><li>19 gröna kort – 0-9</li><li>19 röda kort – 0-9</li><li>19 gula kort – 0-9</li><li>8 dra-två-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 vänd-kort – 2 per färg i blått, grönt, rött och gult</li><li>8 hoppa-över-kort – 2 per färg i blått, grönt, rött och gult</li><li>4 färgvalskort (joker)</li><li>4 dra-fyra-kort (joker)</li><li>1 blandakort</li><li>3 individuella kort (joker)</li></ol></p>`,
+    },
+    {
+        summary: "Hur många kort ska man ha i Uno?",
+        content: `Många undrar hur många kort börjar man med i Uno. Enligt de officiella reglerna börjar varje spelare med <strong>7 stycken kort.</strong>`,
+    },
+    {
+        summary: "Får man lägga två kort i Uno?",
+        content: `Enligt de officiella reglerna <strong>får en spelare endast lägga ett kort åt gången</strong>. Många väljer dock att spela med egna husregler (egna regler) och då är en av de vanligaste reglerna att du kan lägga två likadana kort på en gång.`,
+    },
+    {
+        summary: "Får man lägga fler kort samtidigt i Uno?",
+        content: `De officiella Uno reglerna säger tydligt att <strong>du får endast lägga ett kort åt gången</strong>. Däremot är det väldigt vanligt att spela med egna regler (husregler) och där många använder sig av en regel att det är okej att lägga två eller flera kort på en gång.`,
+    },
+    {
+        summary: "Vilka kort får man gå ut på i Uno",
+        content: `Många undrar vilka kort man inte får gå ut på i Uno. En vanlig missuppfattning är att du inte får avsluta en omgång med ett specifikt kort. Detta stämmer inte och du kan gå ut på vilket kort du vill enligt reglerna som finns i förpackningen.
+
+        Räknar ni poäng och du går ut på ett Dra-två-kort eller Dra-fyra kort ska dessutom nästa spelare ta upp korten innan poängen räknas ihop.
+
+        Många väljer dock att spela på ett sådant sätt att du inte kan gå ut på vilka kort som helst (egna regler även känt som husregler). Då är det helt upp till er att bestämma vilka kort som ni inte får gå ut på i Uno.`,
+    },
+    {
+        summary: "Vad betyder Uno?",
+        content:
+            "Kortspelet “Uno” är uppkallat efter den italenska siffran “ett” (1) och ropas ut av dig när du har lagt ditt näst sista kort under spelet. Namnet Uno betyder på svenska “trivas, vara till freds”.",
+    },
+    {
+        summary: "När ska man säga Uno?",
+        content: `Du måste säga Uno när du lägger ditt näst sista kort du har på handen. Om du inte säger Uno kan du bestraffas och måste ta upp 2 kort. Men för att du ska straffas måste någon påpeka att du inte sagt Uno. Detta måste göras innan nästa spelare lägger sitt kort på KASTA-högen eller drar ett kort från DRA-högen. Om ingen gör detta och du inte har sagt “Uno!” blir du <strong>inte</strong> straffad.`,
+    },
+    {
+        summary: "Vad händer om man glömmer säga Uno?",
+        content: `<p>
+            Om du inte säger Uno när du har lagt ditt näst sista kort och har
+            ett kort på handen kan du bli bestraffad. För att bli straffad måste
+            följande ske: ul>
+            <li>
+                En annan spelare måste påpeka att du inte sagt Uno trots att du
+                har ett kort kvar på handen.
+            </li>
+            <li>Detta måste ske innan nästa spelare börjat spela.</li>
+            Om en annan spelare lägger ett kort i kasta-högen eller drar ett kort från
+            dra-högen och ingen påpekat att du inte sagt Uno kommer du undan.</p>`,
+    },
+    {
+        summary: "Vad betyder korten i Uno?",
+        content: `<p>
+            En vanlig Uno kortlek innehåller 112 kort och kan delas in i olika
+            kategorier:
+            <strong>Sifferkort</strong>
+            Kommer i siffrorna 0-9 i fyra olika färger.
+            <strong>Specialkort</strong>
+            <ul>
+                <li>Dra-två-kort – Nästa spelare måste dra 2 kort.</li>
+                <li>Vänd-kort – Spelet fortsätter i motsatt riktning.</li>
+                <li>
+                    Hoppa-över-kort – Nästa spelare på tur förlorar sin tur.
+                </li>
+                <li>Färgvalskort – Spelaren som lägger kortet väljer färg.</li>
+                <li>
+                    Dra-fyra-kort – Spelaren som lägger kortet väljer färg och
+                    nästa splare drar 4 kort.
+                </li>
+                <li>
+                    Blandakort – Spelaren som lägger kortet samlar in alla
+                    spelares kort, blandar dessa och delar ut igen.
+                </li>
+                <li>
+                    Individuella kort – Anpassningsbara kort du kan skriva egna
+                    regler på.
+                </li>
+            </ul>
+        </p>`,
+    },
+    {
+        summary: "Måste jag lägga ett kort jag tagit upp från dra-högen?",
+        content:
+            "Om du drar upp ett kort från dra-högen och du kan lägga kortet på KASTA-högen får du göra det på en gång. Du behöver dock inte lägga kortet om du inte vill, även om du kan.",
+    },
+    {
+        summary: "Finns det speciella Uno regler för 2 personer?",
+        content:
+            "Om ni som spelar Uno är två personer d.v.s. en-mot-en så finns det inga speciella regler. Spelet spelas precis som vanligt. Det som blir lite speciellt är att om du lägger ett vänd-kort så är det din tur igen. Detsamma gäller om du lägger ett hoppa-över-kort.",
+    },
+    {
+        summary: "Får man enligt Uno reglerna gå ut med två kort?",
+        content:
+            "Om det är din tur och du inte kan lägga ett kort så ska du dra ett kort från DRA-högen. Om kortet du drar upp går att lägga på KASTA-högen får du göra det med en gång. OBS: Du behöver inte lägga kortet du drar upp, även om du kan om du inte vill. Om du inte kan lägga kortet behåller du det i din hand och spelet går vidare till nästa spelare.",
+    },
+    {
+        summary:
+            "Vad gör man enligt Uno reglerna om man inte kan lägga ett kort?",
+        content:
+            "Om det är din tur och du inte kan lägga ett kort så ska du dra ett kort från DRA-högen. Om kortet du drar upp går att lägga på KASTA-högen får du göra det med en gång. OBS: Du behöver inte lägga kortet du drar upp, även om du kan om du inte vill. Om du inte kan lägga kortet behåller du det i din hand och spelet går vidare till nästa spelare.Uno är ett oerhört populärt kortspel som kan spelas av 2 till 10 personer från 7 år. Uno reglerna är enkla och kan spelas av unga såväl som gamla. Du börjar med 7 kort och spelet går ut på att du ska göra dig av med alla dina kort du har på handen. Den som gör det först vinner omgången. Efter det räknar ni ihop poängen och börjar en ny omgång. När du har ett ord kvar måste du ropa ut “Uno!”.Villdu sätta igång och köra Uno fort börja då med vår guide: Hur spelar man Uno? eller så kan du läsa de officiella Uno reglerna här om du undrar hur man spelar Uno med alla regler från paketet.",
+    },
+    {
+        summary: "Får man gå ut på specialkort i Uno?",
+        content:
+            "Ja, du får gå ut på alla specialkort i Uno. Nästa spelare måste även fullfölja det som det spelade specialkortet visar, till exempel plocka upp kort. Det här blir extra viktigt om spelet fortsätter eller om ni räknar poäng.",
+    },
+];
+
+
+const lang = "en";
+const t = useTranslations(lang);
+
+//TODO: Revisar todos los estilos de imágenes en diferentes tamaños
+---
+
+<Layout
+    lang={lang}
+    title={t('home.title')}
+    description={t('home.description')}
+>
+    <Navbar />
+    <Carts />
+    <BannerR
+        id="hur-spelar-man-uno"
+        text=`<p>Med vår how-to guide kommer du komma igång och spela Uno på nolltid. Guiden är väldigt lik vår stora guide till casino utan svensk licens och passar dig som aldrig spelat Uno och dig som vill friska upp minnet. Vi går igenom hur du spelar Uno och kommer igång snabbt. Vill du djupdyka i reglerna hittar du även de officiella Uno reglerna här på sidan.
+    <br /><strong>Tid:</strong><ul><li>3 minuter</li></ul><strong>Papper och penna till poängräkning</strong><strong>Uno kortlek</strong><ul><li>Antal spelare: 2-10</li>
+    </ul></p>`
+        image="/images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
+        title="En snabbguide: Hur spelar man Uno?"
+        alt="En snabbguide"
+        width="100%"
+    />
+    <Rules />
+    <BannerB
+        id="officiella-uno-reglerna"
+        image="/images/unoregler.com-logo.webp"
+        loading="lazy"
+        height="auto"
+        title="Officiella Uno Regle"
+        text=`<p>
+            Här nedan hittar du de officiella Uno reglerna som du hittar i
+            paketet när du köper Uno. Perfekt för dig som inte har reglerna till
+            hands och undrar över något. Letar du efter svar på en specifik
+            fråga kanske du hittar den i vår <a
+                href="#faq-uno-regler">FAQ</a
+            >.<br /><br /> Om du har en äldre verision av Uno kanske du saknar det
+            relativt nya blandakortet och de individuella korten. Om du gör det så
+            kan du bara strunta i de delar som beskriver dessa kort.<br /><br />
+            Du vet att du även hittar en överskådlig och snygg <a href=""
+                >Uno regler PDF</a
+            > längst ner på sidan? Den kan du spara ner till mobilen eller skriva
+            ut så har du alltid Uno reglerna nära till hands. Detta är extra bra om
+            du är på resande fot!
+        </p>`
+    />
+    <IndexContents />
+    <BannerG
+    id="faq-vanliga"
+        image="/images/faq-bannerg.webp"
+        alt="Officiella Unoregler"
+        loading="lazy"
+        title="Uno FAQ – Vanliga frågor"
+        text=`<p>
+            Undrar du över något specifikt är chansen stor att du hittar svaret
+            på din fråga i vår Uno FAQ. Här hittar du nämligen svaren på de
+            allra vanligaste frågorna som har med spelet att göra.<br /><br /> Vill
+            du däremot komma igång fort rekommenderar vi vår <a
+                href="#hur-spelar-man-uno">Uno guide</a
+            > eller att du läser Uno reglerna. Vill du däremot spara ner eller skriva
+            ut reglerna kan du gå ner till vår <a
+                href="#faq-uno-regler">Uno regler PDF</a
+            > här.<br /><br /> Saknas det någon fråga är du välkommen att höra av
+            dig till oss så kanske vi kan hjälpa dig att hitta ett svar på din fråga.
+            Vi kanske dessutom kan lägga till den bland frågorna som du hittar här
+            nere och på så sätt hjälpa andra som undrar samma sak!
+        </p>`
+    />
+
+    <Accordion items={faqItems} id="faq-uno-regler" />
+    <BannerY
+        id="pdf-med"
+        title="Uno Regler PDF"
+        image="/images/faq-bannerg.webp"
+        alt="Uno Regler PDF"
+        loading="lazy"
+        text=`<p>
+            Få de kompletta Uno-reglerna i en <strong>praktisk PDF, helt gratis!</strong> Du får även en fullständig <strong>infographic</strong> som sammanfattar spelet på ett tydligt och lättförståeligt sätt.<br
+            /><br /> Både PDF:en och infografiken är perfekta att <strong>skriva ut eller spara på din enhet</strong>.
+        </p>`
+    />
+    <section class="section-uno-regler-cta">
+        <div class="uno-regler-cta">
+            <img
+                class="img-regle-pdf"
+                src="/images/img-roles/sv/cards/Uno-regler-pdf.webp"
+                alt="uno-regler pdf"
+                loading="lazy"
+            />
+            <a
+                href="/images/img-roles/sv/Uno-regler-PDF.pdf"
+                download
+                class="btn-play-uno-pdf">LADDA NER UNO REGLER PDF</a
+            >
+        </div>
+        <div class="uno-regler-cta">
+            <img
+                class="img-regle-infografik"
+                src="images/img-roles/sv/cards/unoregler-infografik-bild.png"
+                alt="uno-regler infografik"
+                loading="lazy"
+                width="510"
+                height="510"
+            />
+            <a href="" class="btn-play-uno-pdf"
+                >LADDA NER UNO REGLER INFOGRAFIK</a
+            >
+        </div>
+    </section>
+    <section class="prefooter-play-uno">
+        <h2>Spela Uno Online</h2>
+        <p>
+            Här på vår sida kan du spela Uno online gratis utan att ladda ner
+            eller registrera dig. Vi erbjuder en snabb och enkel spelupplevelse
+            direkt i din webbläsare. Du kan utmana dig själv mot datorn spela
+            det klassiska spelet gratis och utan nedladdning.
+        </p>
+        <a href="/play-uno-online" class="btn-play-uno-pdf">SPELA UNO ONLINE</a>
+    </section>
+    <section class="features-articles"></section>
+    <div class="container-contact-form">
+        <ContactForm />
+    </div>
+</Layout>
+
+<style>
+
+    .prefooter-play-uno {
+        background-color: black;
+        color: white;
+        justify-items: center;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 2rem;
+    }
+
+    .container-contact-form {
+        background: #000;
+    }
+
+    .section-uno-regler-cta {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+        padding: 2.5rem;
+        max-width: 1080px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    @media (max-width: 900px) {
+        .section-uno-regler-cta {
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.5rem 10px;
+        }
+        .uno-regler-cta img {
+            max-width: 100%;
+            height: auto;
+        }
+        .uno-regler-cta {
+            width: 100%;
+        }
+    }
+
+    .uno-regler-cta {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .carta-roja {
+        max-width: 350px;
+        max-height: 150px;
+        background-image: url("/images/carta-roja.webp");
+    }
+
+    .cart-red p.cart-parrafo {
+        color: var(--red-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: "Lato", sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
+    }
+
+    body {
+        background-color: #FFF;
+    }
+
+</style>

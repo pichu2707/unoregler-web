@@ -1,17 +1,17 @@
 ---
 import "@/styles/globals.css";
 import Footer from "@/components/Footer.astro";
+import { useTranslations } from "@/i18n/utils";
 
-interface Props {
-	title?: string;
-	description?: string;
-}
 
-const { title, description } = Astro.props;
+
+const { title: titleProp, description: descriptionProp, lang } = Astro.props;
+const currentLang = lang || Astro.url?.pathname?.split("/")[1] || "sv";
+const t = useTranslations(currentLang);
 ---
 
 <!doctype html>
-<html lang="sv-SE">
+<html lang={currentLang}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,9 +20,8 @@ const { title, description } = Astro.props;
 			type="image/x-icon"
 			href="/images/unoregler.com-logo.webp"
 		/>
-		<meta name="description" content={description} />
-		<meta name="keywords" content="Document" />
-		<meta name="author" content="Document" />
+		<meta name="title" content={titleProp || t('home.title')}/>
+		<meta name="description" content={descriptionProp || t('home.description')}/>
 		<meta name="robots" content="index, follow" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -32,7 +31,7 @@ const { title, description } = Astro.props;
 		/>
 		<link rel="stylesheetss" href="@/styles/globals.css" />
 		<link rel="sitemap" href="/sitemap-index.xml" />
-		<title>{title}</title>
+		<title>{titleProp || t('home.title')}</title>
 	</head>
 	<body>
 		<main>
