@@ -74,7 +74,6 @@ export const labels = {
         'home.rules_step9_li_3': 'Kort av samma färg och dra 4 kort: 50 poäng',
         'home.rules_step9_li_4': 'Blanda kort och enskilda kort: 40 poäng',
 
-<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Innehåll',
         'home.content_total_cards_strong': '112 kort enligt nedan:',
@@ -172,8 +171,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poäng efter varje runda',
         'home.alt_scoring_p_3': 'När en spelare uppnått 500 poäng, vinner den spelare som har lägst poäng.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
         'playOnline.description': 'Spela Uno online gratis direkt i webbläsaren – inga nedladdningar eller registrering krävs. Njut av samma regler och spänning som i det fysiska spelet!',
@@ -254,7 +251,6 @@ export const labels = {
         'home.rules_step9_li_3': 'Färgvalskort & Dra-fyra-kort: 50 poäng',
         'home.rules_step9_li_4': 'Blandakort & Individuella kort: 40 poäng',
 
-<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Innehåll',
         'home.content_total_cards_strong': '112 kort enligt nedan:',
@@ -352,8 +348,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poäng efter varje runda',
         'home.alt_scoring_p_3': 'När en spelare uppnått 500 poäng, vinner den spelare som har lägst poäng.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Spil Uno Online Gratis | Nyd Det Klassiske Kortspil Nu',
         'playOnline.description': 'Spil Uno online gratis på vores platform – ingen downloads eller registrering krævet! Udfordre AI-modstandere og oplev det klassiske Uno-spil direkte i din browser.',
@@ -387,7 +381,6 @@ export const labels = {
         'home.card4_h2': 'PDF MED',
         'home.card4_p': 'HVORDAN SPILLER MAN UNO?',
         'home.by_label': 'Av:',
-<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-kort',
@@ -528,10 +521,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'poeng etter hver runde',
         'home.alt_scoring_p_3': 'Når en spiller når 500 poeng, vinner spilleren med lavest poengsum.',
 
-=======
-        //Home Rules
-        //TODO: Translate all home rules labels
->>>>>>> f360f46 (Actualización de traducciones)
         //Spill Uno
         'playOnline.title': 'Spill Uno Online Gratis | Nyt Det Klassiske Kortspillet Nå',
         'playOnline.description': 'SSpill Uno online gratis direkte i din nettleser – ingen nedlastinger eller registrering nødvendig! Utfordre AI-motstandere og opplev spenningen fra det klassiske kortspillet Uno.',
@@ -568,7 +557,6 @@ export const labels = {
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas de Uno',
-<<<<<<< HEAD
         'home.rules_step1_h3': 'Repartir las cartas',
         'home.rules_step1_p': 'Cada jugador roba una carta. El jugador con la carta más alta es el repartidor. Las cartas especiales cuentan como cero. El repartidor baraja y reparte 7 cartas a cada jugador.',
         'home.rules_step2_h3': 'Crear el montón de ROBO',
@@ -581,26 +569,7 @@ export const labels = {
         'home.rules_step4_p': 'El primer jugador (a la izquierda del repartidor) comienza. Debe coincidir en color, número o símbolo con la carta superior del descarte.',
         'home.rules_step5_h3': 'Robar carta',
         'home.rules_step5_p': 'Si no puedes jugar una carta, roba una del montón de ROBO. Si puedes jugarla, hazlo inmediatamente.',
-=======
 
-        'home.rules_step1_h3': 'Repartir las cartas',
-        'home.rules_step1_p': 'Cada jugador roba una carta. El jugador con la carta más alta es el repartidor. Las cartas especiales cuentan como cero. El repartidor baraja y reparte 7 cartas a cada jugador.',
-
-        'home.rules_step2_h3': 'Crear el montón de ROBO',
-        'home.rules_step2_p_1': 'Coloca el resto de las cartas boca abajo en el centro de la mesa. De aquí se roban las cartas durante la partida y se llama',
-        'home.rules_step2_strong_draw_pile': 'montón de ROBO',
-
-        'home.rules_step3_h3': 'Colocar la primera carta',
-        'home.rules_step3_p_1': 'El repartidor saca la primera carta y la coloca boca arriba junto al montón de ROBO. Se inicia así un nuevo montón llamado',
-        'home.rules_step3_strong_discard_pile': 'montón de DESCARTE',
-
-        'home.rules_step4_h3': 'Empezar a jugar Uno',
-        'home.rules_step4_p': 'El primer jugador (a la izquierda del repartidor) comienza. Debe coincidir en color, número o símbolo con la carta superior del descarte.',
-
-        'home.rules_step5_h3': 'Robar carta',
-        'home.rules_step5_p': 'Si no puedes jugar una carta, roba una del montón de ROBO. Si puedes jugarla, hazlo inmediatamente.',
-
->>>>>>> f360f46 (Actualización de traducciones)
         'home.rules_step6_h3': 'Cartas especiales',
         'home.rules_step6_draw_two_title': 'Roba dos:',
         'home.rules_step6_draw_two_text': 'El siguiente jugador roba dos cartas y pierde su turno.',
@@ -616,20 +585,11 @@ export const labels = {
         'home.rules_step6_shuffle_text': 'Se recogen todas las cartas y se redistribuyen.',
         'home.rules_step6_custom_title': 'Cartas personalizadas:',
         'home.rules_step6_custom_text': 'Cartas con reglas propias.',
-<<<<<<< HEAD
         'home.rules_step7_h3': '¡No olvides decir Uno!',
         'home.rules_step7_p': 'Cuando te quede una carta debes decir “Uno”. Si no lo haces, robas dos cartas.',
         'home.rules_step8_h3': 'Quién gana',
         'home.rules_step8_p': 'Gana el jugador que se queda sin cartas.',
-=======
 
-        'home.rules_step7_h3': '¡No olvides decir Uno!',
-        'home.rules_step7_p': 'Cuando te quede una carta debes decir “Uno”. Si no lo haces, robas dos cartas.',
-
-        'home.rules_step8_h3': 'Quién gana',
-        'home.rules_step8_p': 'Gana el jugador que se queda sin cartas.',
-
->>>>>>> f360f46 (Actualización de traducciones)
         'home.rules_step9_h3': 'Contar puntos',
         'home.rules_step9_p_1': 'Los puntos se cuentan al final de cada ronda.',
         'home.rules_step9_link_casino': 'casino sin licencia española',
@@ -639,7 +599,6 @@ export const labels = {
         'home.rules_step9_li_3': 'Comodín y +4: 50 puntos',
         'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos',
 
-<<<<<<< HEAD
         // Home IndexContents
         'home.content_h2': 'Sisältö',
         'home.content_total_cards_strong': '112 korttia seuraavasti:',
@@ -737,8 +696,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pisteet jokaisen kierroksen jälkeen',
         'home.alt_scoring_p_3': 'Kun joku saavuttaa 500 pistettä, voittaa se pelaaja, jolla on vähiten pisteitä.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Pelaa Uno Online
         'playOnline.title': 'Pelaa Uno Online Ilmaiseksi | Uno-pelikokemus Netissä',
         'playOnline.description': 'Nauti Uno Online -pelistä täysin ilmaiseksi ilman latauksia! Pelaa Uno suoraan selaimessasi ja haasta tekoäly vastustajaksi. Opettele strategiat ja hallitse pelin säännöt helposti. Aloita Uno-peli nyt ja koe digitaalisen korttipelin jännitys!',
@@ -773,10 +730,7 @@ export const labels = {
         'home.card4_h2': 'PDF WITH',
         'home.card4_p': 'HOW DO YOU PLAY UNO?',
         'home.by_label': 'By:',
-<<<<<<< HEAD
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Uno cards',
         'home.rules_step1_h3': 'Deal the cards',
@@ -817,108 +771,7 @@ export const labels = {
         'home.rules_step9_li_1': 'Number cards: face value (0–9)',
         'home.rules_step9_li_2': 'Draw 2, Reverse, Skip: 20 points',
         'home.rules_step9_li_3': 'Wild and Draw 4: 50 points',
-<<<<<<< HEAD
         'home.rules_step9_li_4': 'Shuffle and custom cards: 40 points',
-
-        // Home IndexContents
-        'home.content_h2': 'Contents',
-        'home.content_total_cards_strong': '112 cards as follows:',
-        'home.content_li_1': '19 blue cards – 0-9',
-        'home.content_li_2': '19 green cards – 0-9',
-        'home.content_li_3': '19 red cards – 0-9',
-        'home.content_li_4': '19 yellow cards – 0-9',
-        'home.content_li_5': '8 Draw Two cards – 2 per color in blue, green, red, and yellow',
-        'home.content_li_6': '8 Reverse cards – 2 per color in blue, green, red, and yellow',
-        'home.content_li_7': '8 Skip cards – 2 per color in blue, green, red, and yellow',
-        'home.content_li_8': '4 Wild cards (joker)',
-        'home.content_li_9': '4 Wild Draw Four cards (joker)',
-        'home.content_li_10': '1 Shuffle card',
-        'home.content_li_11': '3 Custom cards (joker)',
-        'home.game_goal_h2': 'Goal of the game',
-        'home.game_goal_p': 'Be the first player to get rid of all your cards in each round, and score points for the cards your opponents still hold. Points are added up after each round, and the first player to reach 500 points wins.',
-        'home.howto_strong': 'How to play',
-        'home.howto_li_1': 'Each player draws a card. The player who draws the highest value deals the cards (symbol cards count as zero).',
-        'home.howto_li_2': 'The dealer shuffles and deals 7 cards to each player.',
-        'home.howto_li_3': 'Place the remaining cards face down to form a DRAW pile.',
-        'home.howto_li_4': 'Flip the top card of the DRAW pile to start the DISCARD pile. NOTE: If an action card (with symbols) is flipped as the first card in the DISCARD pile, see ACTION CARD FUNCTIONS for special instructions.',
-        'home.img_start_playing_alt': 'start-playing',
-        'home.how_to_play_h2': 'How to play',
-        'home.how_to_play_p_1': 'The person to the dealer’s left starts. On your turn, you must match the top card in the DISCARD pile with a card in your hand. You can match its value, color, or symbol (symbols represent special cards; see SPECIAL CARD FUNCTIONS).',
-        'home.how_to_play_example_strong': 'EXAMPLE',
-        'home.how_to_play_p_2': 'If a red 7 is on top of the DISCARD pile, you must play a red card OR any 7. Alternatively, you can play a Wild card (see ACTION CARD FUNCTIONS).',
-        'home.how_to_play_p_3': 'If you don’t have a matching card, you must draw one card from the DRAW pile. If the drawn card is playable, you may choose to play it immediately. Otherwise, your turn passes to the next player.',
-        'home.how_to_play_p_4': 'You may choose NOT to play a playable card from your hand. In that case, you must draw a card from the DRAW pile. If it is playable, you may play it immediately. However, you may not play a card from your hand after drawing.',
-        'home.special_cards_functions_h3': 'Special card functions',
-        'home.img_special_cards_alt': 'special-cards',
-        'home.special_draw_two_title': 'Draw Two',
-        'home.special_draw_two_text': 'When you play this card, the next player must draw 2 cards and skip their turn. This card can only be played on the same color or on another Draw Two. If it is the first card flipped from the DRAW pile, the same rules apply.',
-        'home.img_reverse_alt': 'reverse-card',
-        'home.special_reverse_title': 'Reverse',
-        'home.special_reverse_text': 'When you play this card, the direction of play changes. If play was going left, it switches to right, and vice versa. This card can only be played on the same color or on another Reverse. If it is the first card flipped from the DRAW pile, the dealer starts, and play continues counterclockwise instead of clockwise.',
-        'home.img_skip_alt': 'skip-card',
-        'home.special_skip_title': 'Skip',
-        'home.special_skip_text': 'When you play this card, the next player loses their turn and play moves to the following player. This card can only be played on the same color or on another Skip. If it is the first card flipped from the DRAW pile, the player to the dealer’s left is skipped, and the next player starts.',
-        'home.img_wild_alt': 'wild-card',
-        'home.special_wild_title': 'Wild (joker)',
-        'home.special_wild_text': 'When you play this card, you choose the color the game continues with. You can choose any color, including the one previously in play. You may play a Wild card on your turn even if you have other playable cards. If a Wild is the first card flipped from the DRAW pile, the player to the dealer’s left chooses the color.',
-        'home.img_draw_four_alt': 'wild-draw-four',
-        'home.special_draw_four_title': 'Wild Draw Four (joker)',
-        'home.special_draw_four_text': 'When you play this card, you choose the color the game continues with AND the next player must draw 4 cards and skip their turn. There is a catch: you may only play this card if you do NOT have any other card in your hand that matches the COLOR on top of the DISCARD pile. You may play it if you have a matching value or an action card. If this is the first card flipped, put it back and flip a new card.',
-        'home.obs_draw_four_challenge': 'If you think someone played a Wild Draw Four on you incorrectly (i.e., the player had a matching color card), you may challenge them. The challenged player must show you their hand. If you were right, the challenged player draws 4 cards instead of you. If you were wrong, you must draw 4 cards PLUS 2 extra (6 total).',
-        'home.img_shuffle_alt': 'shuffle-card',
-        'home.special_shuffle_title': 'Shuffle card',
-        'home.special_shuffle_text': 'The player who plays this card collects ALL cards from ALL other players, shuffles them, and deals them back out—starting with the player to their left. All cards must be dealt, so some players will end up with more or fewer cards than before. Play continues in the same direction as before. This is also a Wild card, so the player who played it chooses the color. If it is the first card in the DISCARD pile, the player to the dealer’s left chooses the color.',
-        'home.img_custom_alt': 'custom-cards',
-        'home.special_custom_title': 'Custom cards (joker)',
-        'home.special_custom_text': 'Use a pencil (HB) and write a new rule on a card. Only your imagination sets the limits (and your fellow players’ approval). Before the game starts, decide how many of these cards to include (1 to 3). This is a Wild card, so you may play it on your turn even if you have other playable cards. You also choose the color to continue with. If this is the first card in the DISCARD pile, the player to the dealer’s left chooses the color.',
-        'home.obs_custom_erasable': 'You can erase what’s written on the cards, so you can create new rules every time you play!',
-        'home.custom_cards_usage_h2': 'Using custom cards',
-        'home.custom_cards_usage_p': 'The new rules on custom cards can be as crazy as you like. Use them to make the game faster, more strategic, or to make someone do something fun. Here are a few ideas:',
-        'home.custom_rules_li_1': 'The next player must draw cards until they get a card of a specific color.',
-        'home.custom_rules_li_2': 'Everyone must play all their Wild cards.',
-        'home.custom_rules_li_3': 'If the next player cannot play a card, they must draw THREE cards from the DRAW pile.',
-        'home.custom_rules_li_4': 'The player who played the card may play one more time.',
-        'home.custom_rules_li_5': 'The next player must draw or play cards until they have 7 cards in hand.',
-        'home.custom_rules_li_6': 'Everyone must draw or play cards until they have exactly 3 cards.',
-        'home.custom_rules_li_7': 'Everyone must play with open hands until it is again the turn of the player who played the card.',
-        'home.custom_rules_li_8': 'Tell a joke. If nobody laughs, draw 4 cards. If someone laughs, you may play all but 1 card (don’t forget to say “UNO!”).',
-        'home.custom_rules_li_9': 'The next player may not bend their elbows until someone shouts “UNO!”.',
-        'home.custom_rules_li_10': 'The next player must crow like a rooster or chicken out and draw 4 cards.',
-        'home.img_end_game_alt': 'how-to-end-the-game',
-        'home.how_to_end_game_h2': 'How to end the game',
-        'home.how_to_end_game_p_1': 'When you play your second-to-last card, you must shout UNO (which means “one”) to show you have only one card left. If you don’t say UNO and another player catches you before the next player’s turn, you must draw two cards.',
-        'home.how_to_end_game_p_2': 'When a player has no cards left, the round ends. Count the points (see SCORING) and start again.',
-        'home.how_to_end_game_p_3': 'If the last card played in a round is a Draw Two or Wild Draw Four, the next player must draw two or four cards, respectively. These cards count toward scoring.',
-        'home.how_to_end_game_p_4': 'If no player has gotten rid of all their cards when the DRAW pile is empty, shuffle the DISCARD pile and continue playing.',
-        'home.img_uno_rules_alt': 'uno-rules',
-        'home.scoring_h2': 'Scoring',
-        'home.scoring_intro_p': 'The player who gets rid of their cards first scores points for the cards opponents have left as follows:',
-        'home.scoring_li_1_strong': 'All number cards (0–9):',
-        'home.scoring_li_1_text': 'face value',
-        'home.scoring_li_2_strong': 'Draw Two:',
-        'home.scoring_li_2_text': '20 points',
-        'home.scoring_li_3_strong': 'Reverse:',
-        'home.scoring_li_3_text': '20 points',
-        'home.scoring_li_4_strong': 'Skip:',
-        'home.scoring_li_4_text': '20 points',
-        'home.scoring_li_5_strong': 'Wild:',
-        'home.scoring_li_5_text': '(joker) 50 points',
-        'home.scoring_li_6_strong': 'Wild Draw Four:',
-        'home.scoring_li_6_text': '(joker) 50 points',
-        'home.scoring_li_7_strong': 'Shuffle card:',
-        'home.scoring_li_7_text': '40 points',
-        'home.scoring_li_8_strong': 'Custom cards:',
-        'home.scoring_li_8_text': '40 points',
-        'home.scoring_outro_p': 'If no player has reached 500 points, shuffle and play again.',
-        'home.how_to_win_h2': 'How to win the game',
-        'home.how_to_win_p': 'The WINNER is the player who reaches 500 points first.',
-        'home.alt_scoring_h2': 'Alternative way to score and win',
-        'home.alt_scoring_p_1': 'You can also score by adding up each player’s',
-        'home.alt_scoring_p_2_strong': 'points after each round',
-        'home.alt_scoring_p_3': 'When a player reaches 500 points, the player with the lowest score wins.',
-=======
-        'home.rules_step9_li_4': 'Shuffle and custom cards: 40 points'
->>>>>>> f360f46 (Actualización de traducciones)
 
         //Play Uno Online
         'playOnline.title': 'Play Uno Online for Free | No Download or Signup Required',
@@ -994,108 +847,7 @@ export const labels = {
         'home.rules_step9_li_1': 'Cartas numéricas: valor (0–9)',
         'home.rules_step9_li_2': '+2, reversa y salto: 20 puntos',
         'home.rules_step9_li_3': 'Comodín y +4: 50 puntos',
-<<<<<<< HEAD
         'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos',
-
-        // Home IndexContents
-        'home.content_h2': 'Contenido',
-        'home.content_total_cards_strong': '112 cartas según lo siguiente:',
-        'home.content_li_1': '19 cartas azules – 0-9',
-        'home.content_li_2': '19 cartas verdes – 0-9',
-        'home.content_li_3': '19 cartas rojas – 0-9',
-        'home.content_li_4': '19 cartas amarillas – 0-9',
-        'home.content_li_5': '8 cartas +2 – 2 por color en azul, verde, rojo y amarillo',
-        'home.content_li_6': '8 cartas Reversa – 2 por color en azul, verde, rojo y amarillo',
-        'home.content_li_7': '8 cartas Salto – 2 por color en azul, verde, rojo y amarillo',
-        'home.content_li_8': '4 comodines (joker)',
-        'home.content_li_9': '4 comodines +4 (joker)',
-        'home.content_li_10': '1 carta Barajar',
-        'home.content_li_11': '3 cartas personalizadas (joker)',
-        'home.game_goal_h2': 'Objetivo del juego',
-        'home.game_goal_p': 'Ser el primer jugador en quedarse sin cartas en cada ronda y sumar puntos por las cartas que los oponentes conservan en la mano. Los puntos se acumulan al final de cada ronda y gana quien llegue primero a 500 puntos.',
-        'home.howto_strong': 'Cómo se juega',
-        'home.howto_li_1': 'Todos los jugadores roban una carta. El jugador que robe el valor más alto reparte (las cartas con símbolos cuentan como cero).',
-        'home.howto_li_2': 'El repartidor baraja y reparte 7 cartas a cada jugador.',
-        'home.howto_li_3': 'Coloca el resto de cartas boca abajo formando un montón de ROBO.',
-        'home.howto_li_4': 'Se voltea la carta superior del montón de ROBO para iniciar el montón de DESCARTE. NOTA: Si se voltea una carta de acción (con símbolos) como primera carta del descarte, consulta FUNCIONES DE LAS CARTAS DE ACCIÓN para instrucciones especiales.',
-        'home.img_start_playing_alt': 'empezar-a-jugar',
-        'home.how_to_play_h2': 'Así se juega',
-        'home.how_to_play_p_1': 'Comienza la persona a la izquierda del repartidor. En tu turno debes igualar la carta superior del descarte con una carta de tu mano. Puedes igualar valor, color o símbolo (los símbolos representan cartas especiales; consulta FUNCIONES DE LAS CARTAS ESPECIALES).',
-        'home.how_to_play_example_strong': 'EJEMPLO',
-        'home.how_to_play_p_2': 'Si hay un 7 rojo en la parte superior del descarte, debes jugar una carta roja O cualquier 7. Como alternativa, puedes jugar un comodín (consulta FUNCIONES DE LAS CARTAS DE ACCIÓN).',
-        'home.how_to_play_p_3': 'Si no tienes una carta que coincida, debes robar una del montón de ROBO. Si la carta robada se puede jugar, puedes jugarla inmediatamente. Si no, el turno pasa al siguiente jugador.',
-        'home.how_to_play_p_4': 'Puedes elegir NO jugar una carta jugable que tengas en la mano. En ese caso, debes robar una carta. Si esa carta es jugable, puedes jugarla al instante. Sin embargo, no puedes jugar una carta de tu mano después de robar.',
-        'home.special_cards_functions_h3': 'Funciones de las cartas especiales',
-        'home.img_special_cards_alt': 'cartas-especiales',
-        'home.special_draw_two_title': 'Carta +2',
-        'home.special_draw_two_text': 'Cuando juegas esta carta, el siguiente jugador debe robar 2 cartas y pierde su turno. Solo se puede jugar sobre el mismo color o sobre otra carta +2. Si es la primera carta volteada del montón de ROBO, se aplican las mismas reglas.',
-        'home.img_reverse_alt': 'carta-reversa',
-        'home.special_reverse_title': 'Carta Reversa',
-        'home.special_reverse_text': 'Cuando juegas esta carta, cambia el sentido del juego. Si el juego iba hacia la izquierda, pasa a la derecha y viceversa. Solo se puede jugar sobre el mismo color o sobre otra Reversa. Si es la primera carta volteada del montón de ROBO, comienza el repartidor y el juego continúa en sentido antihorario en lugar de horario.',
-        'home.img_skip_alt': 'carta-salto',
-        'home.special_skip_title': 'Carta Salto',
-        'home.special_skip_text': 'Cuando juegas esta carta, el siguiente jugador pierde su turno y se pasa al siguiente. Solo se puede jugar sobre el mismo color o sobre otra Salto. Si es la primera carta volteada del montón de ROBO, se salta al jugador a la izquierda del repartidor y comienza el siguiente.',
-        'home.img_wild_alt': 'comodin',
-        'home.special_wild_title': 'Comodín (joker)',
-        'home.special_wild_text': 'Cuando juegas esta carta, eliges el color con el que continúa el juego. Puedes elegir cualquier color, incluido el anterior. Puedes jugar un comodín aunque tengas otras cartas jugables. Si el comodín es la primera carta volteada del montón de ROBO, el jugador a la izquierda del repartidor elige el color.',
-        'home.img_draw_four_alt': 'comodin-mas-4',
-        'home.special_draw_four_title': 'Comodín +4 (joker)',
-        'home.special_draw_four_text': 'Cuando juegas esta carta, eliges el color con el que continúa el juego Y el siguiente jugador debe robar 4 cartas y pierde su turno. Pero hay una condición: solo puedes jugarla si NO tienes en la mano ninguna carta que coincida con el COLOR de la carta superior del descarte. Puedes jugarla si coincides en valor o si tienes una carta de acción. Si esta es la primera carta volteada, se devuelve al mazo y se voltea una nueva.',
-        'home.obs_draw_four_challenge': 'Si crees que alguien te jugó un comodín +4 de forma incorrecta (es decir, tenía una carta del color correspondiente), puedes desafiarlo. El jugador desafiado debe mostrarte su mano. Si tenías razón, el desafiado roba 4 cartas en tu lugar. Si te equivocaste, debes robar 4 cartas MÁS 2 adicionales (6 en total).',
-        'home.img_shuffle_alt': 'carta-barajar',
-        'home.special_shuffle_title': 'Carta Barajar',
-        'home.special_shuffle_text': 'El jugador que juega esta carta recoge TODAS las cartas de TODOS los demás jugadores, las baraja y las reparte de nuevo empezando por el jugador a su izquierda. Se deben repartir todas, por lo que algunos jugadores tendrán más o menos cartas que antes. El juego continúa en la misma dirección. Esta carta también es un comodín, así que quien la juega elige el color. Si es la primera carta del descarte, el jugador a la izquierda del repartidor elige el color.',
-        'home.img_custom_alt': 'cartas-personalizadas',
-        'home.special_custom_title': 'Cartas personalizadas (joker)',
-        'home.special_custom_text': 'Usa un lápiz (HB) y escribe una nueva regla en una carta. El único límite es la imaginación (y el acuerdo de tus compañeros). Antes de empezar, decidid cuántas cartas incluir (de 1 a 3). Esta carta es comodín, así que puedes jugarla aunque tengas otras cartas jugables. También eliges el color con el que continúa el juego. Si es la primera carta del descarte, el jugador a la izquierda del repartidor elige el color.',
-        'home.obs_custom_erasable': 'Se puede borrar lo escrito en las cartas, así que podéis crear reglas nuevas cada vez que juguéis.',
-        'home.custom_cards_usage_h2': 'Uso de cartas personalizadas',
-        'home.custom_cards_usage_p': 'Las nuevas reglas de las cartas personalizadas pueden ser tan locas como queráis. Úsalas para acelerar el juego, hacerlo más estratégico o para obligar a alguien a hacer algo divertido. Aquí tienes algunas ideas:',
-        'home.custom_rules_li_1': 'El siguiente jugador debe robar cartas hasta que le salga una carta de un color concreto.',
-        'home.custom_rules_li_2': 'Todos deben jugar todos sus comodines.',
-        'home.custom_rules_li_3': 'Si el siguiente jugador no puede jugar una carta, debe robar TRES cartas del montón de ROBO.',
-        'home.custom_rules_li_4': 'El jugador que juega la carta puede jugar una vez más.',
-        'home.custom_rules_li_5': 'El siguiente jugador debe robar o jugar cartas hasta tener 7 cartas en la mano.',
-        'home.custom_rules_li_6': 'Todos deben robar o jugar cartas hasta tener exactamente 3 cartas.',
-        'home.custom_rules_li_7': 'Todos deben jugar con las cartas visibles hasta que vuelva a ser el turno del jugador que jugó la carta.',
-        'home.custom_rules_li_8': 'Cuenta un chiste. Si nadie se ríe, roba 4 cartas. Si alguien se ríe, puedes jugar todas salvo 1 carta (no olvides decir “UNO”).',
-        'home.custom_rules_li_9': 'El siguiente jugador no puede doblar los codos hasta que alguien grite “UNO”.',
-        'home.custom_rules_li_10': 'El siguiente jugador debe cacarear como un gallo o rendirse y robar 4 cartas.',
-        'home.img_end_game_alt': 'como-terminar-el-juego',
-        'home.how_to_end_game_h2': 'Cómo terminar la partida',
-        'home.how_to_end_game_p_1': 'Cuando juegues tu penúltima carta debes gritar UNO (que significa “uno”) para indicar que solo te queda una carta. Si no dices UNO y otro jugador se da cuenta antes del turno del siguiente jugador, debes robar dos cartas.',
-        'home.how_to_end_game_p_2': 'Cuando un jugador se queda sin cartas, la ronda termina. Se cuentan los puntos (ver PUNTUACIÓN) y se vuelve a empezar.',
-        'home.how_to_end_game_p_3': 'Si la última carta jugada en una ronda es un +2 o un +4, el siguiente jugador debe robar dos o cuatro cartas, respectivamente. Estas cartas cuentan para la puntuación.',
-        'home.how_to_end_game_p_4': 'Si nadie se ha quedado sin cartas cuando el montón de ROBO se agota, se baraja el descarte y la partida continúa.',
-        'home.img_uno_rules_alt': 'reglas-de-uno',
-        'home.scoring_h2': 'Puntuación',
-        'home.scoring_intro_p': 'El jugador que primero se queda sin cartas suma puntos por las cartas que los oponentes conservan según lo siguiente:',
-        'home.scoring_li_1_strong': 'Todas las cartas numéricas (0–9):',
-        'home.scoring_li_1_text': 'valor de la carta',
-        'home.scoring_li_2_strong': 'Carta +2:',
-        'home.scoring_li_2_text': '20 puntos',
-        'home.scoring_li_3_strong': 'Carta Reversa:',
-        'home.scoring_li_3_text': '20 puntos',
-        'home.scoring_li_4_strong': 'Carta Salto:',
-        'home.scoring_li_4_text': '20 puntos',
-        'home.scoring_li_5_strong': 'Comodín:',
-        'home.scoring_li_5_text': '(joker) 50 puntos',
-        'home.scoring_li_6_strong': 'Comodín +4:',
-        'home.scoring_li_6_text': '(joker) 50 puntos',
-        'home.scoring_li_7_strong': 'Carta Barajar:',
-        'home.scoring_li_7_text': '40 puntos',
-        'home.scoring_li_8_strong': 'Cartas personalizadas:',
-        'home.scoring_li_8_text': '40 puntos',
-        'home.scoring_outro_p': 'Si ningún jugador ha alcanzado 500 puntos, barajad y jugad otra vez.',
-        'home.how_to_win_h2': 'Cómo se gana la partida',
-        'home.how_to_win_p': 'GANA el jugador que alcanza primero los 500 puntos.',
-        'home.alt_scoring_h2': 'Forma alternativa de puntuar y ganar',
-        'home.alt_scoring_p_1': 'También se puede puntuar sumando los',
-        'home.alt_scoring_p_2_strong': 'puntos de cada jugador tras cada ronda',
-        'home.alt_scoring_p_3': 'Cuando un jugador llega a 500 puntos, gana el jugador con menos puntos.',
-=======
-        'home.rules_step9_li_4': 'Barajar y cartas personalizadas: 40 puntos'
->>>>>>> f360f46 (Actualización de traducciones)
 
         //Spela Uno Online
         'playOnline.title': 'Spela Uno Online Gratis – utan nedladdning',
@@ -1130,7 +882,6 @@ export const labels = {
         'home.card4_h2': 'PDF MIT',
         'home.card4_p': 'WIE SPIELT MAN UNO?',
         'home.by_label': 'Von:',
-<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-Karten',
@@ -1174,8 +925,6 @@ export const labels = {
         'home.rules_step9_li_3': 'Farbwahl und +4: 50 Punkte',
         'home.rules_step9_li_4': 'Misch- und Spezialkarten: 40 Punkte',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Uno Online Kostenlos Spielen | Ohne Anmeldung oder Download',
         'playOnline.description': 'Spiele Uno online kostenlos direkt im Browser – keine Anmeldung, kein Download nötig! Genieße das klassische Kartenspiel und fordere die KI heraus. Jetzt Uno online spielen und Spaß haben!',
@@ -1209,7 +958,6 @@ export const labels = {
         'home.card4_h2': 'PDF AVEC',
         'home.card4_p': 'COMMENT JOUER AU UNO ?',
         'home.by_label': 'Par :',
-<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartes Uno',
@@ -1350,8 +1098,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'points de chaque joueur après chaque manche',
         'home.alt_scoring_p_3': 'Quand un joueur atteint 500 points, le joueur qui a le moins de points gagne.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Jouer à Uno Online Gratuitement | Pas de Téléchargement',
         'playOnline.description': 'Jouez à Uno Online gratuitement sans inscription ni téléchargement. Profitez de l\'expérience classique du jeu de cartes Uno Online directement dans votre navigateur. Commencez à jouer à Uno Online dès maintenant !',
@@ -1385,7 +1131,6 @@ export const labels = {
         'home.card4_h2': 'PDF COM',
         'home.card4_p': 'COMO SE JOGA UNO?',
         'home.by_label': 'Por:',
-<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas Uno',
@@ -1526,8 +1271,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pontos de cada jogador após cada ronda',
         'home.alt_scoring_p_3': 'Quando um jogador atinge 500 pontos, vence o jogador com menos pontos.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -1561,7 +1304,6 @@ export const labels = {
         'home.card4_h2': 'PDF COM',
         'home.card4_p': 'COMO JOGAR UNO?',
         'home.by_label': 'Por:',
-<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Cartas de Uno',
@@ -1702,8 +1444,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'pontos de cada jogador após cada ronda',
         'home.alt_scoring_p_3': 'Quando um jogador atinge 500 pontos, vence o jogador com menos pontos.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Jogue Uno Online Grátis – Sem Download, Fácil e Rápido!',
         'playOnline.description': 'Jogue Uno Online gratuitamente e sem download. Desafie o computador, aproveite o clássico jogo de cartas e divirta-se onde quiser. Experimente agora Uno Online grátis e jogue diretamente no seu navegador!',
@@ -1737,7 +1477,6 @@ export const labels = {
         'home.card4_h2': 'PDF CON',
         'home.card4_p': 'COME SI GIOCA A UNO?',
         'home.by_label': 'Di:',
-<<<<<<< HEAD
 
         // Home Rules
         'home.rules_img_alt_cards_uno': 'Carte Uno',
@@ -1897,8 +1636,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'punti di ogni giocatore dopo ogni mano',
         'home.alt_scoring_p_3': 'Quando un giocatore raggiunge 500 punti, vince il giocatore con meno punti.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Play Uno Online
         'playOnline.title': 'Gioca a Uno Online Gratis - Divertiti Senza Download',
         'playOnline.description': 'Gioca a Uno online gratis su qualsiasi dispositivo! Scopri la versione digitale del classico gioco di carte Uno, senza bisogno di download o registrazione. Prova la sfida contro l\'IA e divertiti subito!',
@@ -1932,7 +1669,6 @@ export const labels = {
         'home.card4_h2': 'PDF MET',
         'home.card4_p': 'HOE SPEEL JE UNO?',
         'home.by_label': 'Door:',
-<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Uno-kaarten',
@@ -2073,8 +1809,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'punten van elke speler op te tellen',
         'home.alt_scoring_p_3': 'Wanneer iemand 500 punten bereikt, wint de speler met de laagste score.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Speel Uno Online
         'playOnline.title': 'Speel Uno Online Gratis - Geen Downloads Nodig | UnoRegler',
         'playOnline.description': 'Speel Uno online gratis op onze website! Geen registratie of download vereist. Geniet van het klassieke Uno-spel en test je vaardigheden tegen de computer. Begin nu direct met spelen!',
@@ -2108,7 +1842,6 @@ export const labels = {
         'home.card4_h2': 'PDF ΜΕ',
         'home.card4_p': 'ΠΩΣ ΠΑΙΖΕΤΑΙ ΤΟ UNO;',
         'home.by_label': 'Από:',
-<<<<<<< HEAD
 
         //Home Rules
         'home.rules_img_alt_cards_uno': 'Κάρτες Uno',
@@ -2249,8 +1982,6 @@ export const labels = {
         'home.alt_scoring_p_2_strong': 'πόντους κάθε παίκτη μετά από κάθε γύρο',
         'home.alt_scoring_p_3': 'Όταν ένας παίκτης φτάσει τους 500 πόντους, κερδίζει ο παίκτης με τους λιγότερους πόντους.',
 
-=======
->>>>>>> f360f46 (Actualización de traducciones)
         //Spela Uno Online
         'playOnline.title': 'Παίξτε UNO Online Δωρεάν – Χωρίς Λήψη & Εγγραφή',
         'playOnline.description': 'Παίξτε UNO Online δωρεάν χωρίς εγγραφή ή λήψη! Απολαύστε το κλασικό παιχνίδι καρτών απευθείας από το πρόγραμμα περιήγησής σας. Ξεκινήστε τώρα με ένα κλικ!',
