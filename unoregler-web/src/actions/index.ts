@@ -1,40 +1,30 @@
-import { z } from 'astro:schema';
-import nodemailer from 'nodemailer';
+import { z } from "astro:schema";
 import { defineAction } from "astro:actions";
+import { mailer } from "@mailer";
 
-
-const transporter = nodemailer.createTransport({
-  host: import.meta.env.SMTP_HOST,
-  port: Number(import.meta.env.PORT),
-  secure: false, //true para puerto 465, false para otros puertos
-  service: 'gmail',
-  auth: {
-    user: import.meta.env.FROM_EMAIL,
-    pass: import.meta.env.MAILER_SECRET_KEY,
-  },
+const contactSchema = z.object({
+  name: z.string().min(2).max(100),
+  email: z.string().email(),
+  message: z.string().min(10).max(1000),
 });
+
+type ContactInput = z.infer<typeof contactSchema>;
 
 export const server = {
   contact: defineAction({
-    accept: 'form',
-    input: z.object({
-      name: z.string().min(2).max(100),
-      email: z.string().email(),
-      message: z.string().min(10).max(1000),
-    }),
-    handler: async ( input ) => {
+    accept: "form",
+    input: contactSchema,
+    handler: async (input: ContactInput) => {
       try {
-        await transporter.sendMail({
-          from: `"Web de contacto" <${import.meta.env.FROM_EMAIL}>`,
-          to: import.meta.env.FROM_EMAIL,
-          subject: `Nuevo mensaje de ${input.name} (${input.email})`,
-          text: ` De: ${input.email}\n\n Mensaje: ${input.message}`,
-        });
+        await mailer.sendContact(input); // ahora TS sabe que no es opcional
         return { success: true };
       } catch (error) {
-        console.error('Error al enviar el correo:', error);
-        return { success: false, error: 'Error al enviar el mensaje. Por favor, inténtalo de nuevo más tarde.' };
+        console.error("Error al enviar el correo:", error);
+        return {
+          success: false,
+          error: "Error al enviar el mensaje. Por favor, inténtalo de nuevo más tarde.",
+        };
       }
     },
-}),
+  }),
 };

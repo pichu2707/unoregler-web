@@ -13,7 +13,8 @@
     "paths": {
       "@/*": [
         "src/*"
-      ]
+      ],
+      "@mailer": ["src/server/mailer/mailer.cloudflare.ts"]
     }
   }
 }

@@ -10,15 +10,16 @@ export const mailer: Mailer = {
       },
       body: JSON.stringify({
         from: import.meta.env.FROM_EMAIL,
-        to: [import.meta.env.FROM_EMAIL],
+        to: [import.meta.env.TO_EMAIL],
         subject: `Nuevo mensaje de ${payload.name} (${payload.email})`,
         reply_to: [payload.email],
-        text: payload.message,
+        text: `De: ${payload.email}\n\nMensaje:\n${payload.message}`,
       }),
     });
 
     if (!resp.ok) {
-      throw new Error(`Resend error: ${await resp.text()}`);
+      const err = await resp.text().catch(() => "");
+      throw new Error(`Resend error (${resp.status}): ${err}`);
     }
   },
 };
