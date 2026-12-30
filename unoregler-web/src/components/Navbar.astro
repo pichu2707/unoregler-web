@@ -3,8 +3,10 @@ import "@/styles/globals.css";
 import "@/styles/navbar.css";
 import { getRelativeLocaleUrl } from "astro:i18n";
 import { languagesList } from "@/i18n/ui";
+import { useTranslations } from "@/i18n/utils";
 
 const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
+const t = useTranslations(currentLang);
 ---
 
 <nav class="navbar" id="navbar">
@@ -36,12 +38,12 @@ const currentLang = Astro.currentLocale?.split("-")[0] || "sv";
     </button>
     <div class="menu-sections">
         <ul data-menu class="active-menu">
-            <li><a href={ getRelativeLocaleUrl(currentLang, "/") }>Uno Rules</a></li>
-            <li><a href={ getRelativeLocaleUrl(currentLang, "/spela-uno-online-gratis") }>Play uno online for free</a></li>
-            <li><a href="#">Play more games free</a></li>
-            <li><a href={ getRelativeLocaleUrl(currentLang, "/faq") }>FAQ</a></li>
-            <li><a href={ getRelativeLocaleUrl(currentLang, "/blog") }>Blog</a></li>
-            <li><a href={ getRelativeLocaleUrl(currentLang, "/kontakt") }>Contact</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/") }>{t('nav.home')}</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/spela-uno-online-gratis") }>{t('nav.playOnline')}</a></li>
+            <li><a href="#">{t('nav.moreGames')}</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/faq") }>{t('nav.faq')}</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/blog") }>{t('nav.blog')}</a></li>
+            <li><a href={ getRelativeLocaleUrl(currentLang, "/kontakt") }>{t('nav.contact')}</a></li>
         </ul>
     </div>
 </div>
@@ -151,6 +153,39 @@ ul[data-menu] a {
   color: white;
   text-decoration: none;
 }
+
+    /* Desktop: let the menu items shrink and wrap so they never overflow */
+    @media (min-width: 781px) {
+        .menu-sections,
+        ul[data-menu] li {
+            min-width: 0;
+        }
+
+        ul[data-menu] li {
+            height: auto;
+            min-height: 75px;
+            text-align: center;
+            overflow-wrap: anywhere;
+            hyphens: auto;
+        }
+    }
+
+    @media (min-width: 781px) and (max-width: 1100px) {
+        .logo-row,
+        .menu-sections {
+            padding-inline: 10px;
+        }
+
+        ul[data-menu] {
+            gap: 6px;
+            padding-left: 0;
+            font-size: 0.85rem;
+        }
+
+        ul[data-menu] a {
+            padding: 6px 4px;
+        }
+    }
 
     @media (max-width: 780px) {
         .hamburger {

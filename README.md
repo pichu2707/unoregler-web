@@ -82,6 +82,5 @@ El idioma por defecto es el sueco (`sv`), sin prefijo en la URL. Los demás usan
 ## Notas y limitaciones
 
 - El blog (`/blog`) está escrito como páginas `.astro`.
-- `src/i18n/ui.ts` no tiene bloque de textos propio para `no`.
 - El sitemap se genera al compilar con `@astrojs/sitemap`.
 - No hay tests automatizados.
