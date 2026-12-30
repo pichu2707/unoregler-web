@@ -121,3 +121,7 @@ Si falta un texto en un idioma, se muestra en sueco.
 - Las traducciones no han sido revisadas por hablantes nativos.
 - El texto de algunas imágenes está solo en sueco.
 - No hay tests automatizados.
+
+## ¿Hablamos?
+
+¿Necesitas una web rápida y en varios idiomas? Escríbeme a [hola@javilazaro.es](mailto:hola@javilazaro.es?subject=Web%20para%20mi%20empresa) y cuéntame tu proyecto.
