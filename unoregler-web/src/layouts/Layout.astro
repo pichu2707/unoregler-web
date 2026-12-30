@@ -8,10 +8,12 @@ import { useTranslations } from "@/i18n/utils";
 const { title: titleProp, description: descriptionProp, lang } = Astro.props;
 const currentLang = lang || Astro.url?.pathname?.split("/")[1] || "sv";
 const t = useTranslations(currentLang);
+// Some internal locale codes are not valid HTML language tags
+const htmlLangs: Record<string, string> = { br: "pt-BR", gr: "el" };
 ---
 
 <!doctype html>
-<html lang={currentLang}>
+<html lang={htmlLangs[currentLang] ?? currentLang}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />

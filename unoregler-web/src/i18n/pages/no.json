@@ -1,0 +1,310 @@
+{
+  "home": {
+    "meta": {
+      "title": "Uno regler - Hvordan spiller man Uno?",
+      "description": "Lær de offisielle Uno reglene og hvordan spille Uno med vår enkle guide. Finn ut hvordan du vinner og teller poeng i Uno. Last ned Uno reglene gratis nå!"
+    },
+    "guide": {
+      "title": "En hurtigguide: Hvordan spiller man Uno?",
+      "alt": "En hurtigguide",
+      "text": "<p>Med vår how-to-guide kommer du i gang og spiller Uno på null komma niks. Guiden ligner mye på vår store guide til casino uten svensk lisens og passer for deg som aldri har spilt Uno, og for deg som vil friske opp hukommelsen. Vi går gjennom hvordan du spiller Uno og kommer raskt i gang. Vil du fordype deg i reglene, finner du også de offisielle Uno-reglene her på siden.\n    <br /><strong>Tid:</strong><ul><li>3 minutter</li></ul><strong>Papir og penn til poengtelling</strong><strong>Uno-kortstokk</strong><ul><li>Antall spillere: 2-10</li>\n    </ul></p>"
+    },
+    "official": {
+      "title": "Offisielle Uno-regler",
+      "text": "<p>\n            Nedenfor finner du de offisielle Uno-reglene som ligger i\n            esken når du kjøper Uno. Perfekt for deg som ikke har reglene for\n            hånden og lurer på noe. Leter du etter svar på et bestemt\n            spørsmål, finner du det kanskje i vår <a\n                href=\"#faq-uno-regler\">FAQ</a\n            >.<br /><br /> Har du en eldre utgave av Uno, mangler du kanskje det\n            forholdsvis nye blandekortet og de egendefinerte kortene. I så fall kan\n            du bare hoppe over delene som beskriver disse kortene.<br /><br />\n            Visste du at du også finner en oversiktlig og fin <a href=\"\"\n                >PDF med Uno-reglene</a\n            > nederst på siden? Den kan du lagre på mobilen eller skrive\n            ut, så har du alltid Uno-reglene lett tilgjengelig. Det er ekstra praktisk når\n            du er på reisefot!\n        </p>"
+    },
+    "faqBanner": {
+      "alt": "Offisielle Uno-regler",
+      "title": "Uno FAQ – Vanlige spørsmål",
+      "text": "<p>\n            Lurer du på noe spesielt, er sjansen stor for at du finner svaret\n            på spørsmålet ditt i vår Uno FAQ. Her finner du nemlig svarene på de\n            aller vanligste spørsmålene om spillet.<br /><br /> Vil\n            du derimot komme raskt i gang, anbefaler vi vår <a\n                href=\"#hur-spelar-man-uno\">Uno-guide</a\n            > eller at du leser Uno-reglene. Vil du heller lagre eller skrive\n            ut reglene, kan du gå ned til vår <a\n                href=\"#faq-uno-regler\">PDF med Uno-reglene</a\n            > her.<br /><br /> Mangler det et spørsmål, må du gjerne ta kontakt\n            med oss, så kan vi kanskje hjelpe deg med å finne svar på spørsmålet ditt.\n            Kanskje kan vi også legge det til blant spørsmålene du finner her\n            nede, og på den måten hjelpe andre som lurer på det samme!\n        </p>"
+    },
+    "faq": [
+      {
+        "summary": "Hvordan spiller man Uno?",
+        "content": "Uno er et utrolig populært kortspill som kan spilles av 2 til 10 personer fra 7 år. Uno-reglene er enkle, og spillet kan spilles av både unge og gamle. Du starter med 7 kort, og spillet går ut på at du skal bli kvitt alle kortene du har på hånden. Den som klarer det først, vinner runden. Deretter teller dere sammen poengene og starter en ny runde. Når du har ett kort igjen, må du rope “Uno!”. Vil du raskt i gang med å spille Uno, start med guiden vår: Hvordan spiller man Uno? eller les de offisielle Uno-reglene her hvis du lurer på hvordan man spiller Uno med alle reglene fra esken."
+      },
+      {
+        "summary": "Hvor mange kort er det i Uno?",
+        "content": "<p>En Uno-pakke inneholder totalt 112 kort. <ol><li>19 blå kort – 0-9</li><li>19 grønne kort – 0-9</li><li>19 røde kort – 0-9</li><li>19 gule kort – 0-9</li><li>8 trekk-to-kort – 2 per farge i blått, grønt, rødt og gult</li><li>8 snu-kort – 2 per farge i blått, grønt, rødt og gult</li><li>8 hopp-over-kort – 2 per farge i blått, grønt, rødt og gult</li><li>4 fargevalg-kort (joker)</li><li>4 trekk-fire-kort (joker)</li><li>1 blandekort</li><li>3 egendefinerte kort (joker)</li></ol></p>"
+      },
+      {
+        "summary": "Hvor mange kort skal man ha i Uno?",
+        "content": "Mange lurer på hvor mange kort man starter med i Uno. Ifølge de offisielle reglene starter hver spiller med <strong>7 kort.</strong>"
+      },
+      {
+        "summary": "Kan man legge to kort i Uno?",
+        "content": "Ifølge de offisielle reglene <strong>kan en spiller bare legge ett kort om gangen</strong>. Mange velger likevel å spille med egne husregler, og en av de vanligste er at du kan legge to like kort på en gang."
+      },
+      {
+        "summary": "Kan man legge flere kort samtidig i Uno?",
+        "content": "De offisielle Uno-reglene sier tydelig at <strong>du bare kan legge ett kort om gangen</strong>. Det er imidlertid svært vanlig å spille med egne regler (husregler), og mange bruker en regel om at det er greit å legge to eller flere kort på en gang."
+      },
+      {
+        "summary": "Hvilke kort kan man gå ut på i Uno?",
+        "content": "Mange lurer på hvilke kort man ikke kan gå ut på i Uno. En vanlig misforståelse er at du ikke kan avslutte en runde med et bestemt kort. Det stemmer ikke, og ifølge reglene som følger med i esken kan du gå ut på hvilket kort du vil.\n\n        Teller dere poeng, og du går ut på et trekk-to-kort eller et trekk-fire-kort, skal neste spiller dessuten trekke kortene før poengene legges sammen.\n\n        Mange velger likevel å spille slik at man ikke kan gå ut på hvilke som helst kort (egne regler, også kjent som husregler). Da er det helt opp til dere å bestemme hvilke kort dere ikke får gå ut på i Uno."
+      },
+      {
+        "summary": "Hva betyr Uno?",
+        "content": "Kortspillet “Uno” er oppkalt etter det italienske tallet “én” (1), og du roper det når du har lagt det nest siste kortet ditt i løpet av spillet. På svensk betyr navnet Uno “å trives, å være tilfreds”."
+      },
+      {
+        "summary": "Når skal man si Uno?",
+        "content": "Du må si Uno når du legger det nest siste kortet du har på hånden. Sier du ikke Uno, kan du bli straffet og må trekke 2 kort. Men for at du skal bli straffet, må noen påpeke at du ikke har sagt Uno. Det må skje før neste spiller legger kortet sitt i KAST-bunken eller trekker et kort fra TREKK-bunken. Hvis ingen gjør det og du ikke har sagt “Uno!”, blir du <strong>ikke</strong> straffet."
+      },
+      {
+        "summary": "Hva skjer hvis man glemmer å si Uno?",
+        "content": "<p>\n            Hvis du ikke sier Uno når du har lagt det nest siste kortet og har\n            ett kort på hånden, kan du bli straffet. For at du skal bli straffet, må\n            følgende skje: <ul>\n            <li>\n                En annen spiller må påpeke at du ikke har sagt Uno selv om du\n                har ett kort igjen på hånden.\n            </li>\n            <li>Det må skje før neste spiller har begynt å spille.</li>\n            </ul>\n            Hvis en annen spiller legger et kort i KAST-bunken eller trekker et kort fra\n            TREKK-bunken uten at noen har påpekt at du ikke sa Uno, slipper du unna.</p>"
+      },
+      {
+        "summary": "Hva betyr kortene i Uno?",
+        "content": "<p>\n            En vanlig Uno-kortstokk inneholder 112 kort og kan deles inn i ulike\n            kategorier:\n            <strong>Tallkort</strong>\n            Finnes med tallene 0-9 i fire forskjellige farger.\n            <strong>Spesialkort</strong>\n            <ul>\n                <li>Trekk-to-kort – Neste spiller må trekke 2 kort.</li>\n                <li>Snu-kort – Spillet fortsetter i motsatt retning.</li>\n                <li>\n                    Hopp-over-kort – Neste spiller i rekken mister turen sin.\n                </li>\n                <li>Fargevalg-kort – Spilleren som legger kortet, velger farge.</li>\n                <li>\n                    Trekk-fire-kort – Spilleren som legger kortet, velger farge, og\n                    neste spiller trekker 4 kort.\n                </li>\n                <li>\n                    Blandekort – Spilleren som legger kortet, samler inn alle\n                    spillernes kort, blander dem og deler ut på nytt.\n                </li>\n                <li>\n                    Egendefinerte kort – Kort du kan tilpasse og skrive egne\n                    regler på.\n                </li>\n            </ul>\n        </p>"
+      },
+      {
+        "summary": "Må jeg legge et kort jeg har trukket fra TREKK-bunken?",
+        "content": "Hvis du trekker et kort fra TREKK-bunken og kan legge det i KAST-bunken, får du gjøre det med en gang. Du trenger likevel ikke å legge kortet hvis du ikke vil, selv om du kan."
+      },
+      {
+        "summary": "Finnes det egne Uno-regler for 2 personer?",
+        "content": "Er dere to som spiller Uno, altså en mot en, finnes det ingen spesielle regler. Spillet spilles akkurat som vanlig. Det som blir litt spesielt, er at hvis du legger et snu-kort, er det din tur igjen. Det samme gjelder hvis du legger et hopp-over-kort."
+      },
+      {
+        "summary": "Kan man ifølge Uno-reglene gå ut med to kort?",
+        "content": "Hvis det er din tur og du ikke kan legge et kort, skal du trekke et kort fra TREKK-bunken. Hvis kortet du trekker kan legges i KAST-bunken, får du gjøre det med en gang. OBS: Du trenger ikke å legge kortet du trekker hvis du ikke vil, selv om du kan. Hvis du ikke kan legge kortet, beholder du det på hånden, og spillet går videre til neste spiller."
+      },
+      {
+        "summary": "Hva gjør man ifølge Uno-reglene hvis man ikke kan legge et kort?",
+        "content": "Hvis det er din tur og du ikke kan legge et kort, skal du trekke et kort fra TREKK-bunken. Hvis kortet du trekker kan legges i KAST-bunken, får du gjøre det med en gang. OBS: Du trenger ikke å legge kortet du trekker hvis du ikke vil, selv om du kan. Hvis du ikke kan legge kortet, beholder du det på hånden, og spillet går videre til neste spiller. Uno er et utrolig populært kortspill som kan spilles av 2 til 10 personer fra 7 år. Uno-reglene er enkle, og spillet kan spilles av både unge og gamle. Du starter med 7 kort, og spillet går ut på at du skal bli kvitt alle kortene du har på hånden. Den som klarer det først, vinner runden. Deretter teller dere sammen poengene og starter en ny runde. Når du har ett kort igjen, må du rope “Uno!”. Vil du raskt i gang med å spille Uno, start med guiden vår: Hvordan spiller man Uno? eller les de offisielle Uno-reglene her hvis du lurer på hvordan man spiller Uno med alle reglene fra esken."
+      },
+      {
+        "summary": "Kan man gå ut på spesialkort i Uno?",
+        "content": "Ja, du kan gå ut på alle spesialkort i Uno. Neste spiller må også gjøre det spesialkortet som ble spilt viser, for eksempel trekke kort. Dette blir ekstra viktig hvis spillet fortsetter eller dere teller poeng."
+      }
+    ],
+    "pdfBanner": {
+      "title": "Uno-regler PDF",
+      "alt": "Uno-regler PDF",
+      "text": "<p>\n            Få de komplette Uno-reglene i en <strong>praktisk PDF, helt gratis!</strong> Du får også en fullstendig <strong>infografikk</strong> som oppsummerer spillet på en tydelig og lettfattelig måte.<br\n            /><br /> Både PDF-en og infografikken er perfekte å <strong>skrive ut eller lagre på enheten din</strong>.\n        </p>"
+    },
+    "download": {
+      "pdfAlt": "uno-regler pdf",
+      "pdfButton": "LAST NED UNO-REGLENE SOM PDF",
+      "infographicAlt": "uno-regler infografikk",
+      "infographicButton": "LAST NED INFOGRAFIKK MED UNO-REGLENE"
+    },
+    "online": {
+      "title": "Spill Uno online",
+      "body": "Her på siden vår kan du spille Uno online gratis uten å laste ned eller registrere deg. Vi tilbyr en rask og enkel spillopplevelse direkte i nettleseren din. Du kan utfordre deg selv mot datamaskinen og spille det klassiske spillet gratis og uten nedlasting.",
+      "button": "SPILL UNO ONLINE"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Vanlige spørsmål (FAQ) - Uno Regler",
+      "description": "Utforsk våre vanlige spørsmål (FAQ) om Uno-regler. Finn svar på spørsmål om spilleregler, strategier og mer, og få en enda bedre Uno-opplevelse."
+    },
+    "heading": "Vanlige spørsmål (FAQ)",
+    "items": [
+      {
+        "summary": "Hvordan spiller man Uno?",
+        "content": "Uno er et utrolig populært kortspill som kan spilles av 2 til 10 personer fra 7 år. Uno-reglene er enkle, og spillet kan spilles av både unge og gamle. Du starter med 7 kort, og spillet går ut på at du skal bli kvitt alle kortene du har på hånden. Den som klarer det først, vinner runden. Deretter teller dere sammen poengene og starter en ny runde. Når du har ett kort igjen, må du rope “Uno!”. Vil du raskt i gang med å spille Uno, start med guiden vår: Hvordan spiller man Uno? eller les de offisielle Uno-reglene her hvis du lurer på hvordan man spiller Uno med alle reglene fra esken."
+      },
+      {
+        "summary": "Hvor mange kort er det i Uno?",
+        "content": "<p>En Uno-pakke inneholder totalt 112 kort. <ol><li>19 blå kort – 0-9</li><li>19 grønne kort – 0-9</li><li>19 røde kort – 0-9</li><li>19 gule kort – 0-9</li><li>8 trekk-to-kort – 2 per farge i blått, grønt, rødt og gult</li><li>8 snu-kort – 2 per farge i blått, grønt, rødt og gult</li><li>8 hopp-over-kort – 2 per farge i blått, grønt, rødt og gult</li><li>4 fargevalg-kort (joker)</li><li>4 trekk-fire-kort (joker)</li><li>1 blandekort</li><li>3 egendefinerte kort (joker)</li></ol></p>"
+      },
+      {
+        "summary": "Hvor mange kort skal man ha i Uno?",
+        "content": "Mange lurer på hvor mange kort man starter med i Uno. Ifølge de offisielle reglene starter hver spiller med <strong>7 kort.</strong>"
+      },
+      {
+        "summary": "Kan man legge to kort i Uno?",
+        "content": "Ifølge de offisielle reglene <strong>kan en spiller bare legge ett kort om gangen</strong>. Mange velger likevel å spille med egne husregler, og en av de vanligste er at du kan legge to like kort på en gang."
+      },
+      {
+        "summary": "Kan man legge flere kort samtidig i Uno?",
+        "content": "De offisielle Uno-reglene sier tydelig at <strong>du bare kan legge ett kort om gangen</strong>. Det er imidlertid svært vanlig å spille med egne regler (husregler), og mange bruker en regel om at det er greit å legge to eller flere kort på en gang."
+      }
+    ],
+    "help": {
+      "title": "Kontakt oss",
+      "body": "Har du lest de vanlige spørsmålene våre og fortsatt trenger hjelp, er vi her for å hjelpe deg. Kontakt oss, så svarer vi så snart som mulig."
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Kontakt oss - Uno Regler",
+      "description": "Kontakt Uno Regler for spørsmål, brukerstøtte eller samarbeid. Vi er her for å hjelpe deg med alt som gjelder produktene og tjenestene våre."
+    },
+    "heading": "Kontakt oss",
+    "intro": "Har du spørsmål, forslag eller kommentarer om Uno, andre spill eller innholdet vårt? Vi vil gjerne høre fra deg. Fyll ut skjemaet, så svarer vi så snart som mulig."
+  },
+  "play": {
+    "meta": {
+      "title": "Spill Uno online gratis – uten nedlasting",
+      "description": "Spill Uno online gratis direkte i nettleseren – ingen nedlastinger eller registrering kreves. Nyt de samme reglene og den samme spenningen som i det fysiske spillet!"
+    },
+    "friends": {
+      "banner": {
+        "title": "Spill Uno online med venner",
+        "alt": "spill uno online med venner",
+        "text": "<p>Akkurat nå kan du ikke spille Uno online med vennene dine direkte fra nettstedet vårt, fordi du må laste ned spillet til mobilen.<br />Det kan du gjøre via den offisielle appen på <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
+      },
+      "title": "Slik spiller du Uno online med venner",
+      "intro": "Følg disse stegene for å spille Uno online med vennene dine via appen LetsPlayUno:",
+      "createAccount": "Opprett en konto i appen.",
+      "createRoom": "Opprett et privat rom, eller inviter vennene dine til et rom som allerede finnes.",
+      "outro": "Kos dere med spillet sammen, uansett hvor dere er!"
+    },
+    "tips": {
+      "banner": {
+        "alt": "tips og strategier for uno online",
+        "title": "Tips og strategier for Uno online",
+        "text": "<p>Vil du øke sjansene dine for å vinne når du spiller Uno online?<br /> <strong>Her er noen nyttige tips og strategier som hjelper</strong> deg å bli en bedre spiller, både mot venner og mot ukjente motstandere.</p>"
+      },
+      "special": {
+        "title": "Bruk spesialkortene smart",
+        "body": "Spesialkort som Hopp over, Snu og Trekk to er kraftige verktøy. Bruk dem til rett tid for å blokkere motstanderne og øke vinnersjansene mest mulig."
+      },
+      "plan": {
+        "title": "Planlegg hånden din",
+        "body": "Prøv å holde en god balanse mellom farger og tall. Å spare spesialkort til senere i spillet kan gi deg en fordel når det virkelig gjelder."
+      },
+      "watch": {
+        "title": "Følg med på motstandernes spill",
+        "body": "Legg merke til hvilke kort motstanderne spiller, særlig i Unos flerspillermodus på nett. Prøv å forutse trekkene deres og tilpass strategien etter det."
+      },
+      "attack": {
+        "title": "Spill offensivt, men med forsiktighet",
+        "body": "Å spille aggressivt kan gi deg fordeler, men husk å tilpasse spillet til situasjonen. Det kan være lurt å spare de kraftige kortene for å unngå å bli slått ut for tidlig."
+      }
+    },
+    "faqBanner": {
+      "alt": "spill uno online gratis",
+      "title": "Vanlige spørsmål om Uno online",
+      "text": "<p><strong>Har du spørsmål om hvordan Uno Online fungerer?</strong><br /> Her svarer jeg tydelig på de vanligste spørsmålene, så du kan nyte spillet uten styr. </p>"
+    },
+    "heading": "Spill Uno online gratis",
+    "intro": {
+      "title": "Hva er Uno Online, og hvordan spiller man?",
+      "body": "Uno er et klassisk kortspill med <strong>enkle regler</strong> og høyt tempo, perfekt å spille med venner eller familie. Målet er fortsatt å <strong>bli kvitt alle kortene dine</strong> ved å matche dem etter farge eller tall.<br /> Den digitale versjonen fungerer på samme måte, men med praktiske fordeler: du kan spille på datamaskin, mobil eller nettbrett <strong >uten nedlasting</strong >, spillet håndterer reglene og teller poengene automatisk, og det finnes alltid et parti å starte. Selv om det ikke finnes noen flerspillermodus, kan du spille alene mot <strong >AI-motstandere</strong > og nyte den samme strategiske følelsen som i klassisk Uno."
+    },
+    "features": {
+      "access": {
+        "title": "Umiddelbar tilgang direkte i nettleseren",
+        "body": "Ingen nedlasting nødvendig – du åpner spillet, velger et parti og begynner å spille med en gang."
+      },
+      "rounds": {
+        "title": "Automatiske spillrunder",
+        "body": "Spillet deler ut kortene, kontrollerer trekkene dine og fører spillet videre automatisk hver runde."
+      },
+      "levels": {
+        "title": "For nybegynnere og eksperter",
+        "body": "Reglene vises på en intuitiv måte, mens dynamikken på nett holder tempoet og spenningen oppe."
+      }
+    },
+    "howTo": {
+      "title": "Slik spiller du Uno online gratis",
+      "intro": "Det er enkelt og gøy å spille Uno online på nettstedet vårt, både for nybegynnere og erfarne spillere. Her er en steg for steg-guide for å komme i gang."
+    },
+    "steps": {
+      "start": {
+        "title": "Start spillet",
+        "body": "For å begynne å spille Uno online gratis går du til nettstedet vårt og velger alternativet for å spille direkte i nettleseren.<br /> Du trenger verken å opprette en konto eller laste ned noe: bare klikk og begynn å spille! Slik kommer du raskt og enkelt i gang."
+      },
+      "settings": {
+        "title": "Velg innstillingene dine",
+        "body": "Når spillet lastes inn, blir du bedt om å velge hvor mange AI-motstandere du vil spille mot (1–3). Siden plattformen vår ikke støtter flerspiller, kan du ikke spille mot ekte spillere, men du kan utfordre datamaskinen på ulike vanskelighetsnivåer."
+      },
+      "rules": {
+        "title": "Regler for Uno Online",
+        "cards": "Hver spiller starter med <strong>7 kort</strong>.",
+        "goal": "<strong>Målet er å bli kvitt alle kortene ved</strong> å matche det øverste kortet i bunken med et kort i samme farge eller med samme tall.",
+        "draw": "<strong >Har du ikke noe gyldig kort, må du trekke</strong > et kort fra bunken. Hvis det nye kortet kan spilles, kan du legge det med en gang.",
+        "intro": "Reglene for Uno Online er de samme som for den fysiske utgaven av Uno: <br />"
+      },
+      "special": {
+        "title": "Spesialkort og virkningene deres",
+        "intro": "For å bli en bedre spiller er det viktig å tenke strategisk:",
+        "vary": "<strong>Varier kortene dine:</strong> prøv å spille kort med samme farge eller tall når det er mulig, så du holder en balansert hånd.",
+        "timing": "<strong>Bruk spesialkort til rett tid:</strong> et +2- eller +4-kort kan være avgjørende for å bremse motstanderne og øke vinnersjansene.",
+        "callOne": "<strong>Ikke glem å trykke på '1':</strong> når du har ett kort igjen, trykker du på knappen '1' for å vise at du er nær ved å vinne. Glemmer du det, må du trekke to kort som straff."
+      },
+      "done": {
+        "title": "Nå kan du spille Uno online!",
+        "body": "Du er klar til å spille Uno online gratis hos oss, helt uten styr. Kom raskt i gang og nyt de samme reglene og den samme spenningen som i det fysiske spillet, uten å måtte laste ned programvare eller registrere deg."
+      }
+    },
+    "specialCards": {
+      "title": "Spesialkort i Uno Online",
+      "intro": "Uno har også flere spesialkort som kan endre spillets gang:",
+      "skip": {
+        "title": "Hopp-over-kort",
+        "body": "Hopper over neste spillers tur."
+      },
+      "drawTwo": {
+        "title": "Trekk to (+2)",
+        "body": "Neste spiller må trekke to kort."
+      },
+      "wild": {
+        "title": "Joker",
+        "body": "Lar deg velge en ny farge å fortsette med."
+      },
+      "wildDrawFour": {
+        "title": "Joker Trekk fire (+4)",
+        "body": "Lar deg velge en farge og tvinger neste spiller til å trekke fire kort. I onlineversjonen kan du bare spille dette kortet hvis du ikke har andre alternativer."
+      }
+    },
+    "multiplayer": {
+      "title": "Flerspilleralternativer",
+      "body": "Via appen kan du bli med i åpne flerspillerspill eller opprette private rom.<br /> Inviter vennene dine ved å dele romkoden eller direkte via vennelisten i appen.<br /> Med Unos flerspillermodus på nett kan du enkelt spille mot venner og andre spillere rundt om i verden, noe som gjør det til en perfekt måte å holde kontakten på mens du koser deg med dette morsomme kortspillet.",
+      "imageAlt": "spill uno online gratis"
+    },
+    "why": {
+      "title": "Hvorfor spille Uno online på unoregler.com?",
+      "intro": "Å spille Uno online hos oss på unoregler.com har mange fordeler som gjør opplevelsen smidig og morsom:",
+      "noDownload": {
+        "title": "Ingen nedlasting eller installasjon",
+        "body": "Plattformen vår krever verken nedlasting eller installasjon. Du kan begynne å spille Uno online gratis direkte i nettleseren uten styr."
+      },
+      "free": {
+        "title": "Gratis å spille",
+        "body": "Alt innholdet vårt er helt gratis! Enten du spiller et kort parti eller bruker timevis på spillet, koster det ingenting."
+      },
+      "interface": {
+        "title": "Intuitivt brukergrensesnitt",
+        "body": "Plattformen vår har et enkelt og intuitivt grensesnitt som er lett å forstå, også for nybegynnere. Du kommer raskt inn i spillet og kan konsentrere deg om å ha det gøy."
+      },
+      "upcoming": {
+        "title": "Kommende funksjoner: Flerspiller",
+        "body": "Vi planlegger snart å innføre flerspillermoduser for opptil fire spillere, slik at man kan spille med venner og andre spillere på nett."
+      }
+    },
+    "frameTitle": "UNO Online Local",
+    "faq": [
+      {
+        "summary": "Må jeg opprette en konto for å spille?",
+        "content": "Nei, du kan begynne å spille med en gang uten å opprette noen konto."
+      },
+      {
+        "summary": "Hvilke enheter er kompatible?",
+        "content": "Du kan spille Uno Online fra hvilken som helst datamaskin eller mobil enhet med en moderne nettleser og internettforbindelse."
+      },
+      {
+        "summary": "Hvilke spesialkort finnes i Uno Online?",
+        "content": "Det finnes kort som Hopp over, Snu, Trekk to (+2), Joker og Joker Trekk fire (+4), alle med spesielle virkninger som kan endre spillets gang."
+      },
+      {
+        "summary": "Hvordan bruker man spesialkortene strategisk?",
+        "content": "Bruk dem til rett tid for å blokkere motstanderne, planlegg hånden din og følg nøye med på hva motstanderne gjør, så øker du vinnersjansene mest mulig."
+      },
+      {
+        "summary": "Hva skjer hvis jeg glemmer å trykke på “1” når jeg har ett kort igjen?",
+        "content": "Glemmer du å trykke på knappen “1” når du har ett kort igjen, må du trekke to kort som straff."
+      },
+      {
+        "summary": "Finnes det ulike vanskelighetsnivåer?",
+        "content": "Ja, når du spiller mot AI kan du velge mellom 1–3 motstandere med ulike vanskelighetsnivåer, slik at utfordringen passer til erfaringen din."
+      }
+    ]
+  }
+}

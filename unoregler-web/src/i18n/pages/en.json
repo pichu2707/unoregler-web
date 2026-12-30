@@ -1,0 +1,310 @@
+{
+  "home": {
+    "meta": {
+      "title": "Uno Rules (Official) & Easy how to play Uno guide + PDF",
+      "description": "Are you searching for the official Uno rules? You've come to the right place! Welcome to unoregler.com, where we've simplified the Uno rules to make them"
+    },
+    "guide": {
+      "title": "A quick guide: How do you play Uno?",
+      "alt": "A quick guide",
+      "text": "<p>With our how-to guide you will be up and playing Uno in no time. The guide is very similar to our big guide to casinos without a Swedish license and suits those of you who have never played Uno as well as those who want to refresh your memory. We go through how to play Uno and get started quickly. If you want to dive deeper into the rules, you will also find the official Uno rules here on the page.\n    <br /><strong>Time:</strong><ul><li>3 minutes</li></ul><strong>Paper and pen for scoring</strong><strong>Uno deck</strong><ul><li>Number of players: 2-10</li>\n    </ul></p>"
+    },
+    "official": {
+      "title": "Official Uno Rules",
+      "text": "<p>\n            Below you will find the official Uno rules that come in the\n            box when you buy Uno. Perfect if you do not have the rules at\n            hand and are wondering about something. If you are looking for the answer to a specific\n            question, you may find it in our <a\n                href=\"#faq-uno-regler\">FAQ</a\n            >.<br /><br /> If you have an older version of Uno, you may be missing the\n            relatively new Shuffle Hands card and the customizable cards. If so,\n            you can simply ignore the parts that describe these cards.<br /><br />\n            Did you know that you will also find a clear and stylish <a href=\"\"\n                >Uno rules PDF</a\n            > at the bottom of the page? You can save it to your phone or print it\n            so you always have the Uno rules close at hand. This is extra handy if\n            you are travelling!\n        </p>"
+    },
+    "faqBanner": {
+      "alt": "Official Uno rules",
+      "title": "Uno FAQ – Frequently asked questions",
+      "text": "<p>\n            Are you wondering about something specific? Chances are you will find the answer\n            to your question in our Uno FAQ. Here you will find the answers to the\n            most common questions about the game.<br /><br /> If, on the other hand,\n            you want to get started quickly, we recommend our <a\n                href=\"#hur-spelar-man-uno\">Uno guide</a\n            > or reading the Uno rules. If you want to save or print\n            the rules, you can go down to our <a\n                href=\"#faq-uno-regler\">Uno rules PDF</a\n            > here.<br /><br /> If any question is missing, you are welcome to get in\n            touch with us and we may be able to help you find an answer to your question.\n            We may also add it to the questions you find here\n            below and in that way help others who are wondering the same thing!\n        </p>"
+    },
+    "faq": [
+      {
+        "summary": "How do you play Uno?",
+        "content": "Uno is an incredibly popular card game that can be played by 2 to 10 people aged 7 and up. The Uno rules are simple and the game can be played by young and old alike. You start with 7 cards and the aim is to get rid of all the cards in your hand. The first to do so wins the round. Then you add up the points and start a new round. When you have one card left, you must shout “Uno!”. If you want to get going and play Uno quickly, start with our guide: How do you play Uno? Or you can read the official Uno rules here if you are wondering how to play Uno with all the rules from the box."
+      },
+      {
+        "summary": "How many cards are there in Uno?",
+        "content": "<p>An Uno pack contains 112 cards in total. <ol><li>19 blue cards – 0-9</li><li>19 green cards – 0-9</li><li>19 red cards – 0-9</li><li>19 yellow cards – 0-9</li><li>8 Draw Two cards – 2 per color in blue, green, red and yellow</li><li>8 Reverse cards – 2 per color in blue, green, red and yellow</li><li>8 Skip cards – 2 per color in blue, green, red and yellow</li><li>4 Wild cards (joker)</li><li>4 Wild Draw Four cards (joker)</li><li>1 Shuffle Hands card</li><li>3 customizable cards (joker)</li></ol></p>"
+      },
+      {
+        "summary": "How many cards should you have in Uno?",
+        "content": "Many people wonder how many cards you start with in Uno. According to the official rules, each player starts with <strong>7 cards.</strong>"
+      },
+      {
+        "summary": "Can you play two cards in Uno?",
+        "content": "According to the official rules, <strong>a player may only play one card at a time</strong>. However, many choose to play with their own house rules, and one of the most common rules is that you can play two identical cards at once."
+      },
+      {
+        "summary": "Can you play several cards at the same time in Uno?",
+        "content": "The official Uno rules clearly say that <strong>you may only play one card at a time</strong>. It is, however, very common to play with your own rules (house rules), and many people use a rule that it is okay to play two or more cards at once."
+      },
+      {
+        "summary": "Which cards can you go out on in Uno",
+        "content": "Many people wonder which cards you are not allowed to go out on in Uno. A common misconception is that you may not finish a round with a specific card. This is not true, and according to the rules in the box you can go out on any card you like.\n\n        If you are counting points and you go out on a Draw Two or Wild Draw Four card, the next player must also pick up the cards before the points are added up.\n\n        However, many choose to play in such a way that you cannot go out on just any card (your own rules, also known as house rules). In that case it is entirely up to you to decide which cards you may not go out on in Uno."
+      },
+      {
+        "summary": "What does Uno mean?",
+        "content": "The card game “Uno” is named after the Italian number “one” (1), and you shout it when you have played your second to last card during the game. In Swedish, the name Uno means “to feel at home, to be content”."
+      },
+      {
+        "summary": "When should you say Uno?",
+        "content": "You must say Uno when you play the second to last card in your hand. If you do not say Uno, you can be penalized and have to pick up 2 cards. But to be penalized, someone must point out that you did not say Uno. This must be done before the next player places their card on the DISCARD pile or draws a card from the DRAW pile. If nobody does this and you have not said “Uno!”, you will <strong>not</strong> be penalized."
+      },
+      {
+        "summary": "What happens if you forget to say Uno?",
+        "content": "<p>\n            If you do not say Uno when you have played your second to last card\n            and have one card in your hand, you can be penalized. To be\n            penalized, the following must happen:\n            <ul>\n            <li>\n                Another player must point out that you did not say Uno even\n                though you have one card left in your hand.\n            </li>\n            <li>This must happen before the next player has started playing.</li>\n            </ul>\n            If another player places a card on the DISCARD pile or draws a card from the\n            DRAW pile and nobody has pointed out that you did not say Uno, you get away with it.</p>"
+      },
+      {
+        "summary": "What do the cards in Uno mean?",
+        "content": "<p>\n            A standard Uno deck contains 112 cards and can be divided into\n            different categories:\n            <strong>Number cards</strong>\n            Come in the numbers 0-9 in four different colors.\n            <strong>Special cards</strong>\n            <ul>\n                <li>Draw Two – The next player must draw 2 cards.</li>\n                <li>Reverse – Play continues in the opposite direction.</li>\n                <li>\n                    Skip – The next player in turn loses their turn.\n                </li>\n                <li>Wild – The player who plays the card chooses the color.</li>\n                <li>\n                    Wild Draw Four – The player who plays the card chooses the color and\n                    the next player draws 4 cards.\n                </li>\n                <li>\n                    Shuffle Hands – The player who plays the card collects all\n                    the players’ cards, shuffles them and deals again.\n                </li>\n                <li>\n                    Customizable cards – Cards you can write your own\n                    rules on.\n                </li>\n            </ul>\n        </p>"
+      },
+      {
+        "summary": "Do I have to play a card I have picked up from the DRAW pile?",
+        "content": "If you draw a card from the DRAW pile and you can play it on the DISCARD pile, you may do so right away. However, you do not have to play the card if you do not want to, even if you can."
+      },
+      {
+        "summary": "Are there special Uno rules for 2 players?",
+        "content": "If there are two of you playing Uno, that is, one-on-one, there are no special rules. The game is played just as usual. What is a little special is that if you play a Reverse card, it is your turn again. The same applies if you play a Skip card."
+      },
+      {
+        "summary": "According to the Uno rules, can you go out with two cards?",
+        "content": "If it is your turn and you cannot play a card, you must draw a card from the DRAW pile. If the card you draw can be played on the DISCARD pile, you may do so right away. NOTE: You do not have to play the card you draw, even if you can, if you do not want to. If you cannot play the card, you keep it in your hand and the game moves on to the next player."
+      },
+      {
+        "summary": "What do you do according to the Uno rules if you cannot play a card?",
+        "content": "If it is your turn and you cannot play a card, you must draw a card from the DRAW pile. If the card you draw can be played on the DISCARD pile, you may do so right away. NOTE: You do not have to play the card you draw, even if you can, if you do not want to. If you cannot play the card, you keep it in your hand and the game moves on to the next player. Uno is an incredibly popular card game that can be played by 2 to 10 people aged 7 and up. The Uno rules are simple and the game can be played by young and old alike. You start with 7 cards and the aim is to get rid of all the cards in your hand. The first to do so wins the round. Then you add up the points and start a new round. When you have one card left, you must shout “Uno!”. If you want to get going and play Uno quickly, start with our guide: How do you play Uno? Or you can read the official Uno rules here if you are wondering how to play Uno with all the rules from the box."
+      },
+      {
+        "summary": "Can you go out on special cards in Uno?",
+        "content": "Yes, you can go out on all special cards in Uno. The next player must also carry out what the played special card shows, for example picking up cards. This becomes extra important if the game continues or if you are counting points."
+      }
+    ],
+    "pdfBanner": {
+      "title": "Uno Rules PDF",
+      "alt": "Uno Rules PDF",
+      "text": "<p>\n            Get the complete Uno rules in a <strong>handy PDF, completely free!</strong> You also get a full <strong>infographic</strong> that sums up the game in a clear and easy to understand way.<br\n            /><br /> Both the PDF and the infographic are perfect to <strong>print or save to your device</strong>.\n        </p>"
+    },
+    "download": {
+      "pdfAlt": "uno-rules pdf",
+      "pdfButton": "DOWNLOAD UNO RULES PDF",
+      "infographicAlt": "uno-rules infographic",
+      "infographicButton": "DOWNLOAD UNO RULES INFOGRAPHIC"
+    },
+    "online": {
+      "title": "Play Uno Online",
+      "body": "Here on our site you can play Uno online for free without downloading or registering. We offer a quick and easy gaming experience directly in your browser. You can challenge yourself against the computer and play the classic game for free and without any download.",
+      "button": "PLAY UNO ONLINE"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Frequently asked questions (FAQ) - Uno Rules",
+      "description": "Explore our frequently asked questions (FAQ) about the Uno rules. Find answers to questions about game rules, strategies and more to improve your Uno experience."
+    },
+    "heading": "Frequently asked questions (FAQ)",
+    "items": [
+      {
+        "summary": "How do you play Uno?",
+        "content": "Uno is an incredibly popular card game that can be played by 2 to 10 people aged 7 and up. The Uno rules are simple and the game can be played by young and old alike. You start with 7 cards and the aim is to get rid of all the cards in your hand. The first to do so wins the round. Then you add up the points and start a new round. When you have one card left, you must shout “Uno!”. If you want to get going and play Uno quickly, start with our guide: How do you play Uno? Or you can read the official Uno rules here if you are wondering how to play Uno with all the rules from the box."
+      },
+      {
+        "summary": "How many cards are there in Uno?",
+        "content": "<p>An Uno pack contains 112 cards in total. <ol><li>19 blue cards – 0-9</li><li>19 green cards – 0-9</li><li>19 red cards – 0-9</li><li>19 yellow cards – 0-9</li><li>8 Draw Two cards – 2 per color in blue, green, red and yellow</li><li>8 Reverse cards – 2 per color in blue, green, red and yellow</li><li>8 Skip cards – 2 per color in blue, green, red and yellow</li><li>4 Wild cards (joker)</li><li>4 Wild Draw Four cards (joker)</li><li>1 Shuffle Hands card</li><li>3 customizable cards (joker)</li></ol></p>"
+      },
+      {
+        "summary": "How many cards should you have in Uno?",
+        "content": "Many people wonder how many cards you start with in Uno. According to the official rules, each player starts with <strong>7 cards.</strong>"
+      },
+      {
+        "summary": "Can you play two cards in Uno?",
+        "content": "According to the official rules, <strong>a player may only play one card at a time</strong>. However, many choose to play with their own house rules, and one of the most common rules is that you can play two identical cards at once."
+      },
+      {
+        "summary": "Can you play several cards at the same time in Uno?",
+        "content": "The official Uno rules clearly say that <strong>you may only play one card at a time</strong>. It is, however, very common to play with your own rules (house rules), and many people use a rule that it is okay to play two or more cards at once."
+      }
+    ],
+    "help": {
+      "title": "Contact us",
+      "body": "If you have read our frequently asked questions and still need help, we are here to help you. Contact us and we will answer as soon as possible."
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact us - Uno Rules",
+      "description": "Contact Uno Rules with questions, for support or about collaborations. We are here to help you with everything concerning our products and services."
+    },
+    "heading": "Contact us",
+    "intro": "Do you have questions, suggestions or comments about Uno, other games or our content? We would love to hear from you. Fill in the form and we will answer as soon as possible."
+  },
+  "play": {
+    "meta": {
+      "title": "Play Uno Online Free – no download",
+      "description": "Play Uno online for free directly in your browser – no downloads or registration needed. Enjoy the same rules and excitement as in the physical game!"
+    },
+    "heading": "Play Uno Online for Free",
+    "intro": {
+      "title": "What is Uno Online and how do you play?",
+      "body": "Uno is a classic card game with <strong>simple rules</strong> and a fast pace, perfect to play with friends or family. The goal is still to <strong>get rid of all your cards</strong> by matching them by color or number.<br /> The digital version works the same way but with practical advantages: you can play on a computer, phone or tablet <strong >without downloading</strong >, the game handles the rules and counts the points automatically, and there is always a match ready to start. Although there is no multiplayer mode, you can play on your own against <strong >AI opponents</strong > and enjoy the same strategic feeling as in classic Uno."
+    },
+    "features": {
+      "access": {
+        "title": "Instant access right in your browser",
+        "body": "No download needed – you open the game, choose a match and start playing right away."
+      },
+      "rounds": {
+        "title": "Automated rounds",
+        "body": "The game deals the cards, checks your moves and moves play forward automatically every round."
+      },
+      "levels": {
+        "title": "For beginners and experts",
+        "body": "The rules are shown in an intuitive way, while the online dynamics keep up the pace and the excitement."
+      }
+    },
+    "howTo": {
+      "title": "How to play Uno online for free",
+      "intro": "Playing Uno online on our website is easy and fun, both for beginners and experienced players. Here is a step-by-step guide to get started."
+    },
+    "steps": {
+      "start": {
+        "title": "Start the game",
+        "body": "To start playing Uno online for free, visit our website and choose the option to play directly in your browser.<br /> You do not need to create an account or download anything: just click and start playing! That makes getting started quick and easy."
+      },
+      "settings": {
+        "title": "Choose your settings",
+        "body": "When the game loads, you will be asked to choose how many AI opponents you want to play against (1–3). Since our platform does not support multiplayer mode, you cannot play against real players, but you can challenge the computer at different difficulty levels."
+      },
+      "rules": {
+        "title": "Uno Online rules",
+        "cards": "Each player starts with <strong>7 cards</strong>.",
+        "goal": "<strong>The goal is to get rid of all your cards by</strong> matching the top card of the pile with a card of the same color or number.",
+        "draw": "<strong >If you have no valid card you must draw</strong > a card from the deck. If the new card can be played, you may play it right away.",
+        "intro": "The rules of Uno Online follow the same rules as the physical version of Uno: <br />"
+      },
+      "special": {
+        "title": "Special cards and their effects",
+        "intro": "To become a better player it is important to think strategically:",
+        "vary": "<strong>Vary your cards:</strong> try to play cards of the same color or number when possible to keep a balanced hand.",
+        "timing": "<strong>Use special cards at the right moment:</strong> a +2 or +4 card can be decisive for slowing down your opponents and increasing your chances of winning.",
+        "callOne": "<strong>Do not forget to press '1':</strong> when you have one card left, press the '1' button to show that you are close to winning. If you forget, you must draw two cards as a penalty."
+      },
+      "done": {
+        "title": "Now you can play Uno online!",
+        "body": "You are ready to play Uno online for free with us, without any hassle. Start playing quickly and enjoy the same rules and the same excitement as in the physical game, without having to download any software or register."
+      }
+    },
+    "specialCards": {
+      "title": "Special cards in Uno Online",
+      "intro": "Uno also includes several special cards that can change the course of the game:",
+      "skip": {
+        "title": "Skip cards",
+        "body": "Skip the next player’s turn."
+      },
+      "drawTwo": {
+        "title": "Draw Two (+2)",
+        "body": "The next player must draw two cards."
+      },
+      "wild": {
+        "title": "Wild",
+        "body": "Lets you choose a new color to continue."
+      },
+      "wildDrawFour": {
+        "title": "Wild Draw Four (+4)",
+        "body": "Lets you choose a color and forces the next player to draw four cards. In the online version you can only play this card if you have no other options."
+      }
+    },
+    "friends": {
+      "title": "How to play Uno online with friends",
+      "intro": "To play Uno online with your friends through the LetsPlayUno app, follow these steps:",
+      "createAccount": "Create an account in the app.",
+      "createRoom": "Create a private room or invite your friends to an existing room.",
+      "outro": "Enjoy the game together, wherever you are!",
+      "banner": {
+        "title": "Play Uno online with friends",
+        "alt": "play uno online with friends",
+        "text": "<p>Right now you cannot play Uno online with your friends directly from our website, since you need to download the game to your phone.<br />You can do it through the official app at <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
+      }
+    },
+    "multiplayer": {
+      "title": "Multiplayer options",
+      "body": "Through the app you can join open multiplayer games or create private rooms.<br /> Invite your friends by sharing the room code or directly through the app’s friends list.<br /> With Uno’s online multiplayer mode you can easily play against friends and other players around the world, which makes it a perfect way to stay in touch while enjoying this fun card game.",
+      "imageAlt": "play uno online free"
+    },
+    "tips": {
+      "special": {
+        "title": "Use special cards wisely",
+        "body": "Special cards such as Skip, Reverse and Draw Two are powerful tools. Use them at the right moment to block your opponents and maximize your chances of winning."
+      },
+      "plan": {
+        "title": "Plan your hand",
+        "body": "Try to keep a good balance between colors and numbers. Saving special cards for later in the game can give you an advantage when it really counts."
+      },
+      "watch": {
+        "title": "Follow your opponents’ play",
+        "body": "Pay attention to which cards your opponents play, especially in Uno’s online multiplayer mode. Try to anticipate their moves and adapt your strategy accordingly."
+      },
+      "attack": {
+        "title": "Play offensively but carefully",
+        "body": "Playing aggressively can give you advantages, but remember to adapt your game to the situation. It can be wise to save your powerful cards so that you are not knocked out too early."
+      },
+      "banner": {
+        "title": "Tips and strategies for Uno Online",
+        "alt": "tips and strategies for uno online",
+        "text": "<p>Do you want to increase your chances of winning when you play Uno online?<br /> <strong>Here are some useful tips and strategies that help</strong> you become a better player, both against friends and against unknown opponents.</p>"
+      }
+    },
+    "why": {
+      "title": "Why play Uno online at unoregler.com?",
+      "intro": "Playing Uno online with us at unoregler.com has many advantages that make the experience smooth and fun:",
+      "noDownload": {
+        "title": "No download or installation",
+        "body": "Our platform requires no downloads or installations. You can start playing Uno online for free directly in your browser without any hassle."
+      },
+      "free": {
+        "title": "Free to play",
+        "body": "All our content is completely free! Whether you play a short match or spend hours with the game, it costs nothing."
+      },
+      "interface": {
+        "title": "Intuitive user interface",
+        "body": "Our platform offers a simple and intuitive interface that is easy to understand, even for beginners. You get into the game quickly and can focus on having fun."
+      },
+      "upcoming": {
+        "title": "Upcoming features: multiplayer mode",
+        "body": "We plan to introduce multiplayer modes for up to four players soon, which will make it possible to play with friends and other players online."
+      }
+    },
+    "frameTitle": "UNO Online Local",
+    "faqBanner": {
+      "title": "Frequently asked questions about Uno Online",
+      "alt": "play uno online free",
+      "text": "<p><strong>Do you have questions about how Uno Online works?</strong><br /> Here I answer the most common questions clearly so that you can enjoy the game without any hassle. </p>"
+    },
+    "faq": [
+      {
+        "summary": "Do I need to create an account to play?",
+        "content": "No, you can start playing right away without creating any account."
+      },
+      {
+        "summary": "Which devices are compatible?",
+        "content": "You can play Uno Online from any computer or mobile device with a modern web browser and an internet connection."
+      },
+      {
+        "summary": "Which special cards are there in Uno Online?",
+        "content": "There are cards such as Skip, Reverse, Draw Two (+2), Wild and Wild Draw Four (+4), all with special effects that can change the course of the game."
+      },
+      {
+        "summary": "How do you use the special cards strategically?",
+        "content": "Use them at the right moment to block your opponents, plan your hand and watch closely what your opponents do to maximize your chances of winning."
+      },
+      {
+        "summary": "What happens if I forget to press “1” when I have one card left?",
+        "content": "If you forget to press the “1” button when you have one card left, you must draw two cards as a penalty."
+      },
+      {
+        "summary": "Are there different difficulty levels?",
+        "content": "Yes, when you play against the AI you can choose between 1–3 opponents with different difficulty levels to adapt the challenge to your experience."
+      }
+    ]
+  }
+}

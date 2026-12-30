@@ -1,0 +1,33 @@
+---
+import ContactForm from "@/components/ContactForm.astro";
+import Navbar from "@/components/Navbar.astro";
+import Layout from "@/layouts/Layout.astro";
+import { getPageContent } from "@/i18n/pages";
+//info@informis.se
+
+const lang = Astro.currentLocale ?? "sv";
+const content = getPageContent(lang).contact;
+---
+<Layout
+    lang={lang}
+    title={content.meta.title}
+    description={content.meta.description}
+>
+<Navbar />
+<section>
+    <h1>{content.heading}</h1>
+    <p>{content.intro}</p>
+</section>  
+<ContactForm />
+</Layout>
+
+<style>
+    section {
+        justify-items: center;
+        padding: 20px;
+    }
+
+    h1{
+        color:black;
+    }
+</style>
