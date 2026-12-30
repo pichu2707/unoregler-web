@@ -4,6 +4,21 @@ Código de [unoregler.com](https://unoregler.com/), un sitio multilingüe sobre 
 
 La aplicación está en la carpeta [`unoregler-web/`](unoregler-web/).
 
+![Página de inicio en sueco](docs/screenshots/home.webp)
+
+## Capturas
+
+| Inicio en inglés | Juego en línea |
+|------------------|----------------|
+| ![Página de inicio en inglés](docs/screenshots/home-en.webp) | ![Página del juego](docs/screenshots/play.webp) |
+
+<details>
+<summary>Versión móvil</summary>
+
+<img src="docs/screenshots/mobile.webp" alt="Página de inicio en móvil" width="320">
+
+</details>
+
 ## Requisitos
 
 - Node.js `18.20.8`, `^20.3.0` o `>=22` (requisito de Astro 5)
@@ -18,6 +33,8 @@ git clone https://github.com/pichu2707/unoregler-web.git
 cd unoregler-web/unoregler-web
 pnpm install
 ```
+
+Si pnpm termina con `ERR_PNPM_IGNORED_BUILDS`, ejecuta `pnpm approve-builds` para autorizar los scripts de `esbuild`, `sharp` y `workerd`.
 
 ## Uso
 
