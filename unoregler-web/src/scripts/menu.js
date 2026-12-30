@@ -39,7 +39,12 @@ function initializeMenu() {
         // Cerrar menú al hacer clic en enlaces
         const menuLinks = menu.querySelectorAll('a');
         menuLinks.forEach(link => {
-            link.addEventListener('click', function() {
+            link.addEventListener('click', function(e) {
+                // Placeholder links only show their tooltip
+                if (link.hasAttribute('data-coming-soon')) {
+                    e.preventDefault();
+                    return;
+                }
                 closeMenu();
             });
         });
