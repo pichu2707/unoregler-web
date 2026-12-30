@@ -5,6 +5,33 @@ import "@/styles/globals.css";
 const { title: titleProp, description: descriptionProp, lang } = Astro.props;
 const currentLang = lang || Astro.currentLocale || "sv";
 const t = useTranslations(currentLang);
+
+const svStepImages = [
+  "/images/img-roles/sv/steg/Steg-1-Dela-ut-kort.webp",
+  "/images/img-roles/sv/steg/Steg-2-Lagg-ut-en-dra-hog.webp",
+  "/images/img-roles/sv/steg/Steg-3-Lagg-ut-forsta-kortet.webp",
+  "/images/img-roles/sv/steg/Steg-4-Borja-spela-uno.webp",
+  "/images/img-roles/sv/steg/Steg-5-Dra-ett-uno-kort.webp",
+  "/images/img-roles/sv/steg/Steg-6-Uno-specialkort.webp",
+  "/images/img-roles/sv/steg/Steg-7-glom-inte-att-saga-uno.webp",
+  "/images/img-roles/sv/steg/Steg-8-vem-vinner-uno.webp",
+  "/images/img-roles/sv/steg/Steg-9-rakna-poang-uno.webp",
+];
+
+const enStepImages = [
+  "/images/img-roles/en/steps/STEP-1-Distribute-7-cards.webp",
+  "/images/img-roles/en/steps/STEP-2-set-up-a-Draw-pil.webp",
+  "/images/img-roles/en/steps/STEP-3-Lay-the-First-CARD.webp",
+  "/images/img-roles/en/steps/STEP-4-START-PLAYING-UNO0.webp",
+  "/images/img-roles/en/steps/STEP-5-DRAW-A-UNO-CARD-from-the-draw-pile.webp",
+  "/images/img-roles/en/steps/STEP-6-uno-SPECIAL-CARDS.webp",
+  "/images/img-roles/en/steps/STEP-7-DONT-FORGET-TO-YELL-UNO.webp",
+  "/images/img-roles/en/steps/STEP-8-WHO-WINS.webp",
+  "/images/img-roles/en/steps/STEP-9-COUNT-POINTS.webp",
+];
+
+// Languages without their own list use the Swedish images
+const stepImages = currentLang === "en" ? enStepImages : svStepImages;
 ---
 
 <section class="rules">
@@ -12,7 +39,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-1-Dela-ut-kort.webp"
+        src={stepImages[0]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -27,7 +54,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-2-Lagg-ut-en-dra-hog.webp"
+        src={stepImages[1]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -45,7 +72,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-3-Lagg-ut-forsta-kortet.webp"
+        src={stepImages[2]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -63,7 +90,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-4-Borja-spela-uno.webp"
+        src={stepImages[3]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -78,7 +105,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-5-Dra-ett-uno-kort.webp"
+        src={stepImages[4]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -93,7 +120,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-6-Uno-specialkort.webp"
+        src={stepImages[5]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -129,7 +156,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-7-glom-inte-att-saga-uno.webp"
+        src={stepImages[6]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -144,7 +171,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-8-vem-vinner-uno.webp"
+        src={stepImages[7]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />
@@ -159,7 +186,7 @@ const t = useTranslations(currentLang);
     <div class="distribution-cards">
       <img
         class="container-img"
-        src="/images/img-roles/sv/steg/Steg-9-rakna-poang-uno.webp"
+        src={stepImages[8]}
         alt={t('home.rules_img_alt_cards_uno')}
         loading="lazy"
       />

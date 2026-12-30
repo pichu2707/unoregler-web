@@ -1,5 +1,6 @@
 ---
 import "@/styles/globals.css";
+import { useTranslations } from "@/i18n/utils";
 
 interface Props {
     content: string;
@@ -7,11 +8,12 @@ interface Props {
 }
 
 const { content, img } = Astro.props;
+const t = useTranslations(Astro.currentLocale || "sv");
 ---
 
 <section class="article-explain-carts">
     <img src={img} alt="Uno-Obs" loading="lazy" width="90" height="90" />
-    <p><strong>OBS:</strong> {content}</p>
+    <p><strong>{t('home.obs_label')}</strong> {content}</p>
 </section>
 
 <style>

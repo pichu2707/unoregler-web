@@ -1,24 +1,27 @@
 ---
+import { useTranslations } from "@/i18n/utils";
 
+const t = useTranslations(Astro.currentLocale || "sv");
 ---
 <section class="section-form">
     <form 
         id="contact-form" 
         class="contact-grid"
         method="POST"
+        data-success={t('contact.success')}
     >
         <div class="input-date">
-            <label for="name">Namn:</label><br />
+            <label for="name">{t('contact.name')}</label><br />
             <input class="input-name input-text" id="name" name="name" placeholder="name" />
-            <label for="email">E-post:</label><br />
+            <label for="email">{t('contact.email')}</label><br />
             <input class="input-email input-text" type="email" id="email" name="email" placeholder="email" required /><br /><br />
         </div>
         <div class="full-width">
-            <label for="message">Meddelande:</label><br />
+            <label for="message">{t('contact.message')}</label><br />
             <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
         </div>
         <div class="full-width">
-            <button class="btn-submit" type="submit">Skicka</button>
+            <button class="btn-submit" type="submit">{t('contact.submit')}</button>
         </div>
         <div id="status" class="hidden"></div>
     </form>
@@ -114,7 +117,7 @@ form.addEventListener('submit', async (e) => {
     if (error) {
         statusDiv.textContent = `Error: ${error.message}`;
     } else {
-        statusDiv.textContent = 'Meddelandet skickades framgångsrikt!';
+        statusDiv.textContent = form.dataset.success ?? '';
         form.reset();
     }
 });
