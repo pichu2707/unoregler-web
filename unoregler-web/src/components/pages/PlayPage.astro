@@ -1,0 +1,370 @@
+---
+import BannerB from "@/components/BannerB.astro";
+import BannerY from "@/components/BannerY.astro";
+import BannerG from "@/components/BannerG.astro";
+import Accordion from "@/components/Accordion.astro";
+import Navbar from "@/components/Navbar.astro";
+import Layout from "@/layouts/Layout.astro";
+import "@/styles/globals.css";
+import { getPageContent } from "@/i18n/pages";
+
+const lang = Astro.currentLocale ?? "sv";
+const content = getPageContent(lang).play;
+---
+
+<Layout
+    lang={lang}
+    title={content.meta.title}
+    description={content.meta.description}
+>
+    <Navbar />
+    <section
+        class="game-container"
+        style="display: flex; flex-direction: column; align-items: center; margin-bottom: 2rem;"
+    >
+        <h2 class="title-game">{content.heading}</h2>
+        <iframe
+            src="/game/index.html"
+            title={content.frameTitle}
+            width="100%"
+            height="500px"
+            style="border:1px solid #FFF; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"
+            allowfullscreen
+            loading="lazy"></iframe>
+    </section>
+    <section>
+        <article class="article-body">
+            <h2>{content.intro.title}</h2>
+            <p set:html={content.intro.body} />
+        </article>
+        <section class="bloc-section">
+            <div class="bloc-green">
+                <h3>{content.features.access.title}</h3>
+                <p>{content.features.access.body}</p>
+            </div>
+            <div class="bloc-red">
+                <h3>{content.features.rounds.title}</h3>
+                <p>{content.features.rounds.body}</p>
+            </div>
+            <div class="bloc-blue">
+                <h3>{content.features.levels.title}</h3>
+                <p>{content.features.levels.body}</p>
+            </div>
+        </section>
+        <article class="article-body">
+            <h2>{content.howTo.title}</h2>
+            <p>{content.howTo.intro}</p>
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-green">8</p>
+                <h3>{content.steps.start.title}</h3>
+            </div>
+            <p set:html={content.steps.start.body} />
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-yellow">3</p>
+                <h3>{content.steps.settings.title}</h3>
+            </div>
+            <p>{content.steps.settings.body}</p>
+        </article>
+        <article class="article-body">
+            <div class="enumerate-container">
+                <p class="enumerate-blue">5</p>
+                <h3>{content.steps.rules.title}</h3>
+            </div>
+            <p>
+                <Fragment set:html={content.steps.rules.intro} />
+                <ul>
+                    <li set:html={content.steps.rules.cards} />
+                    <li set:html={content.steps.rules.goal} />
+                    <li set:html={content.steps.rules.draw} />
+                </ul>
+            </p>
+            <article class="article-body">
+                <div class="enumerate-container">
+                    <p class="enumerate-green">8</p>
+                    <h3>{content.steps.special.title}</h3>
+                </div>
+                <p>{content.steps.special.intro}</p>
+                <ul>
+                    <li set:html={content.steps.special.vary} />
+                    <li set:html={content.steps.special.timing} />
+                    <li set:html={content.steps.special.callOne} />
+                </ul>
+            </article>
+            <article class="article-body">
+                <div class="enumerate-container">
+                    <p class="enumerate-red">0</p>
+                    <h3>{content.steps.done.title}</h3>
+                </div>
+                <p>{content.steps.done.body}</p>
+            </article>
+        </article>
+        <section class="special-bloc">
+            <div class="red-bloc">
+                <h2>{content.specialCards.title}</h2>
+                <p>{content.specialCards.intro}</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/images/Uno-Obs.webp" alt="" />
+                <h3>{content.specialCards.skip.title}</h3>
+                <p>{content.specialCards.skip.body}</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/images/Uno-Obs.webp" alt="" />
+                <h3>{content.specialCards.drawTwo.title}</h3>
+                <p>{content.specialCards.drawTwo.body}</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/images/Uno-Obs.webp" alt="" />
+                <h3>{content.specialCards.wild.title}</h3>
+                <p>{content.specialCards.wild.body}</p>
+            </div>
+            <div class="card-bloc-red">
+                <img src="/images/Uno-Obs.webp" alt="" />
+                <h3>{content.specialCards.wildDrawFour.title}</h3>
+                <p>{content.specialCards.wildDrawFour.body}</p>
+            </div>
+        </section>
+        <div class="spaces"> </div>
+        <BannerB
+            title={content.friends.banner.title}
+            text={content.friends.banner.text}
+            image="/images/Uno-Obs.webp"
+            alt={content.friends.banner.alt}
+            width="350"
+        />
+        <article class="article-body">
+            <h2>{content.friends.title}</h2>
+            <p>{content.friends.intro}</p>
+            <ol>
+                <li>{content.friends.createAccount}</li>
+                <li>{content.friends.createRoom}</li>
+            </ol>
+            <p>{content.friends.outro}</p>
+        </article>
+        <article class="article-body">
+            <h2>{content.multiplayer.title}</h2>
+            <img
+                src="/images/play-uno-online.webp"
+                alt={content.multiplayer.imageAlt}
+                class="article-image-left"
+                loading="lazy"
+            />
+            <p set:html={content.multiplayer.body} />
+        </article>
+        <BannerY
+            image="/images/uno-online-tips-og-strategier.webp"
+            alt={content.tips.banner.alt}
+            width="550"
+            title={content.tips.banner.title}
+            loading="lazy"
+            text={content.tips.banner.text}
+        />
+        <article class="article-body">
+            <ol>
+                <li>
+                    <h3>{content.tips.special.title}</h3>
+                    <p>{content.tips.special.body}</p>
+                </li>
+
+                <li>
+                    <h3>{content.tips.plan.title}</h3>
+                    <p>{content.tips.plan.body}</p>
+                </li>
+                <li>
+                    <h3>{content.tips.watch.title}</h3>
+                    <p>{content.tips.watch.body}</p>
+                </li>
+                <li>
+                    <h3>{content.tips.attack.title}</h3>
+                    <p>{content.tips.attack.body}</p>
+                </li>
+            </ol>
+        </article>
+        <BannerG
+            image="/images/frequently-asked-questions-about-uno-online.webp"
+            alt={content.faqBanner.alt}
+            width="550px" 
+            title={content.faqBanner.title}
+            loading="lazy"
+            text={content.faqBanner.text}
+        />
+        <article class="article-body">
+            <h2>{content.why.title}</h2>
+            <p>{content.why.intro}</p>
+            <ul>
+                <li>
+                    <h3>{content.why.noDownload.title}</h3>
+                    <p>{content.why.noDownload.body}</p>
+                </li>
+                <li>
+                    <h3>{content.why.free.title}</h3>
+                    <p>{content.why.free.body}</p>
+                </li>
+                <li>
+                    <h3>{content.why.interface.title}</h3>
+                    <p>{content.why.interface.body}</p>
+                </li>
+                <li>
+                    <h3>{content.why.upcoming.title}</h3>
+                    <p>{content.why.upcoming.body}</p>
+                </li>
+            </ul>
+        </article>
+        <Accordion items={content.faq} id="faq-uno-regler" />
+    </section>
+
+<style>
+
+    .spaces{
+        padding: 40px;
+    }
+
+    .game-container {
+        background-color: black;
+        padding: 40px 0;
+    }
+
+    .title-game {
+        color: white;
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    .article-body, .prefooter {
+    max-width: 1080px;
+    width: 100%;
+    padding: 40px 0;
+    box-sizing: border-box;
+    }
+
+    .bloc-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        margin: 0;
+        align-items: stretch;
+        justify-self: center;
+        padding: 40px 0;
+    }
+
+    .bloc-green,
+    .bloc-red,
+    .bloc-blue {
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .bloc-blue {
+        border: 10px solid var(--blue-color);
+        border-radius: 0 8px 8px 0;
+        padding: 1rem;
+    }
+    .bloc-red {
+        border: 10px solid var(--red-color);
+        border-radius: 0;
+        padding: 1rem;
+    }
+    .bloc-green {
+        border: 10px solid var(--green-color);
+        border-radius: 8px 0 0 8px;
+        padding: 1rem;
+    }
+
+    .enumerate-container {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .enumerate-green,
+    .enumerate-red,
+    .enumerate-blue,
+    .enumerate-yellow {
+        font-size: 2rem;
+        font-weight: bold;
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+    }
+
+    .enumerate-green {
+        background-color: var(--green-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-red {
+        background-color: var(--red-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-blue {
+        background-color: var(--blue-color);
+        color: #fff;
+        font-style: normal;
+
+    }
+
+    .enumerate-yellow {
+        background-color: var(--yellow-color);
+        color: #fff;
+    }
+
+    .special-bloc {
+        margin: 0 auto;
+        max-width: 1080px;
+        border: 10px solid var(--red-color);
+        border-bottom: 30px solid var(--red-color);
+        border-radius: 8px;
+        
+        img {
+            max-width: 100%;
+            width: 100px;
+            height: auto;
+            margin: 0 auto;
+        }
+    }
+
+    .red-bloc {
+        background-color: var(--red-color);
+        color: #fff;
+        padding: 1rem 0;
+
+        p {
+            padding: 0;
+        }
+    }
+
+    .card-bloc-red {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 1rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .article-image-left {
+        margin: 0 1.5rem 1rem 0;
+        max-width: 1080px;
+        width: 100%;
+    }
+
+    html, body{
+margin: 0; 
+padding: 0;
+overflow-x: hidden;
+width: 100%;
+}
+    </style></Layout
+>

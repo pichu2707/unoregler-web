@@ -1,0 +1,310 @@
+{
+  "home": {
+    "meta": {
+      "title": "Règles du Uno Officielles | Guide, FAQ et Téléchargement PDF Gratuit",
+      "description": "Apprenez à jouer au Uno avec nos règles officielles, guides rapides et réponses aux questions fréquentes. Téléchargez gratuitement le PDF des règles du Uno."
+    },
+    "guide": {
+      "title": "Un guide rapide : comment jouer au Uno ?",
+      "alt": "Un guide rapide",
+      "text": "<p>Avec notre guide pratique, vous pourrez vous lancer et jouer au Uno en un rien de temps. Ce guide ressemble beaucoup à notre grand guide des casinos sans licence suédoise et convient aussi bien à ceux qui n’ont jamais joué au Uno qu’à ceux qui veulent se rafraîchir la mémoire. Nous voyons ensemble comment jouer au Uno et démarrer rapidement. Si vous voulez approfondir les règles, vous trouverez aussi les règles officielles du Uno sur cette page.\n    <br /><strong>Durée :</strong><ul><li>3 minutes</li></ul><strong>Du papier et un stylo pour compter les points</strong><strong>Un jeu de cartes Uno</strong><ul><li>Nombre de joueurs : 2-10</li>\n    </ul></p>"
+    },
+    "official": {
+      "title": "Règles officielles du Uno",
+      "text": "<p>\n            Vous trouverez ci-dessous les règles officielles du Uno, celles qui sont\n            dans la boîte quand vous achetez Uno. Idéal si vous n’avez pas les règles sous\n            la main et que vous vous posez une question. Si vous cherchez la réponse à une\n            question précise, vous la trouverez peut-être dans notre <a\n                href=\"#faq-uno-regler\">FAQ</a\n            >.<br /><br /> Si vous avez une ancienne version du Uno, il vous manque peut-être la\n            carte Mélange, relativement récente, et les cartes personnalisées. Dans ce cas,\n            vous pouvez simplement ignorer les parties qui décrivent ces cartes.<br /><br />\n            Saviez-vous que vous trouverez aussi un <a href=\"\"\n                >PDF des règles du Uno</a\n            > clair et soigné tout en bas de la page ? Vous pouvez l’enregistrer sur votre téléphone ou\n            l’imprimer pour avoir toujours les règles du Uno à portée de main. C’est particulièrement pratique si\n            vous êtes en voyage !\n        </p>"
+    },
+    "faqBanner": {
+      "alt": "Règles officielles du Uno",
+      "title": "FAQ Uno – Questions fréquentes",
+      "text": "<p>\n            Vous vous posez une question précise ? Il y a de fortes chances que vous trouviez la réponse\n            dans notre FAQ Uno. Vous y trouverez en effet les réponses aux\n            questions les plus courantes sur le jeu.<br /><br /> Si vous voulez\n            en revanche démarrer vite, nous vous recommandons notre <a\n                href=\"#hur-spelar-man-uno\">guide Uno</a\n            > ou la lecture des règles du Uno. Et si vous voulez enregistrer ou imprimer\n            les règles, vous pouvez descendre jusqu’à notre <a\n                href=\"#faq-uno-regler\">PDF des règles du Uno</a\n            > ici.<br /><br /> S’il manque une question, n’hésitez pas à nous\n            contacter : nous pourrons peut-être vous aider à trouver une réponse.\n            Nous pourrons peut-être aussi l’ajouter aux questions que vous trouvez ici\n            en dessous, et aider ainsi d’autres personnes qui se posent la même question !\n        </p>"
+    },
+    "faq": [
+      {
+        "summary": "Comment joue-t-on au Uno ?",
+        "content": "Uno est un jeu de cartes extrêmement populaire qui se joue de 2 à 10 personnes à partir de 7 ans. Les règles du Uno sont simples et conviennent aux jeunes comme aux moins jeunes. Vous commencez avec 7 cartes et le but est de vous débarrasser de toutes les cartes de votre main. Le premier qui y parvient remporte la manche. Ensuite, on compte les points et on commence une nouvelle manche. Quand il vous reste une carte, vous devez crier « Uno ! ». Si vous voulez vous lancer et jouer à Uno rapidement, commencez par notre guide : comment jouer au Uno ? Vous pouvez aussi lire ici les règles officielles du Uno si vous vous demandez comment jouer au Uno avec toutes les règles de la boîte."
+      },
+      {
+        "summary": "Combien de cartes y a-t-il dans le Uno ?",
+        "content": "<p>Un paquet de Uno contient 112 cartes au total. <ol><li>19 cartes bleues – 0-9</li><li>19 cartes vertes – 0-9</li><li>19 cartes rouges – 0-9</li><li>19 cartes jaunes – 0-9</li><li>8 cartes +2 – 2 par couleur en bleu, vert, rouge et jaune</li><li>8 cartes Inversion – 2 par couleur en bleu, vert, rouge et jaune</li><li>8 cartes Passer – 2 par couleur en bleu, vert, rouge et jaune</li><li>4 cartes de choix de couleur (joker)</li><li>4 cartes +4 (joker)</li><li>1 carte Mélange</li><li>3 cartes personnalisées (joker)</li></ol></p>"
+      },
+      {
+        "summary": "Combien de cartes faut-il avoir au Uno ?",
+        "content": "Beaucoup se demandent avec combien de cartes on commence au Uno. Selon les règles officielles, chaque joueur commence avec <strong>7 cartes.</strong>"
+      },
+      {
+        "summary": "A-t-on le droit de poser deux cartes au Uno ?",
+        "content": "Selon les règles officielles, <strong>un joueur ne peut poser qu’une seule carte à la fois</strong>. Beaucoup choisissent cependant de jouer avec leurs propres règles maison, et l’une des plus courantes permet de poser deux cartes identiques en une fois."
+      },
+      {
+        "summary": "A-t-on le droit de poser plusieurs cartes en même temps au Uno ?",
+        "content": "Les règles officielles du Uno disent clairement que <strong>vous ne pouvez poser qu’une seule carte à la fois</strong>. Il est toutefois très courant de jouer avec ses propres règles (règles maison), et beaucoup appliquent une règle qui permet de poser deux cartes ou plus en une fois."
+      },
+      {
+        "summary": "Avec quelles cartes peut-on finir au Uno",
+        "content": "Beaucoup se demandent avec quelles cartes on n’a pas le droit de finir au Uno. Une idée reçue veut qu’on ne puisse pas terminer une manche avec une carte en particulier. C’est faux : selon les règles fournies dans la boîte, vous pouvez finir avec la carte de votre choix.\n\n        Si vous comptez les points et que vous finissez avec une carte +2 ou un Joker +4, le joueur suivant doit en plus piocher les cartes avant que les points soient additionnés.\n\n        Beaucoup choisissent cependant de jouer de telle façon qu’on ne peut pas finir avec n’importe quelle carte (des règles personnelles, aussi appelées règles maison). Dans ce cas, c’est entièrement à vous de décider avec quelles cartes on n’a pas le droit de finir au Uno."
+      },
+      {
+        "summary": "Que veut dire Uno ?",
+        "content": "Le jeu de cartes « Uno » tient son nom du chiffre italien « un » (1), et vous le criez quand vous avez posé votre avant-dernière carte pendant la partie. En suédois, le nom Uno signifie « se sentir bien, être satisfait »."
+      },
+      {
+        "summary": "Quand faut-il dire Uno ?",
+        "content": "Vous devez dire Uno quand vous posez l’avant-dernière carte de votre main. Si vous ne dites pas Uno, vous pouvez être pénalisé et devoir piocher 2 cartes. Mais pour que vous soyez pénalisé, quelqu’un doit faire remarquer que vous n’avez pas dit Uno. Cela doit être fait avant que le joueur suivant pose sa carte sur la DÉFAUSSE ou tire une carte de la PIOCHE. Si personne ne le fait et que vous n’avez pas dit « Uno ! », vous n’êtes <strong>pas</strong> pénalisé."
+      },
+      {
+        "summary": "Que se passe-t-il si on oublie de dire Uno ?",
+        "content": "<p>\n            Si vous ne dites pas Uno après avoir posé votre avant-dernière carte et\n            qu’il vous reste une carte en main, vous pouvez être pénalisé. Pour que vous soyez\n            pénalisé, il faut que : <ul>\n            <li>\n                Un autre joueur fasse remarquer que vous n’avez pas dit Uno alors qu’il\n                vous reste une carte en main.\n            </li>\n            <li>Cela se produise avant que le joueur suivant ait commencé à jouer.</li>\n            </ul>\n            Si un autre joueur pose une carte sur la défausse ou tire une carte de la\n            pioche et que personne n’a fait remarquer que vous n’aviez pas dit Uno, vous y échappez.</p>"
+      },
+      {
+        "summary": "Que signifient les cartes du Uno ?",
+        "content": "<p>\n            Un jeu de Uno classique contient 112 cartes et peut être divisé en différentes\n            catégories :\n            <strong>Cartes numériques</strong>\n            Numérotées de 0-9, en quatre couleurs différentes.\n            <strong>Cartes spéciales</strong>\n            <ul>\n                <li>Carte +2 – Le joueur suivant doit piocher 2 cartes.</li>\n                <li>Inversion – Le jeu continue dans le sens opposé.</li>\n                <li>\n                    Passer – Le joueur suivant passe son tour.\n                </li>\n                <li>Joker – Le joueur qui pose la carte choisit la couleur.</li>\n                <li>\n                    Joker +4 – Le joueur qui pose la carte choisit la couleur et\n                    le joueur suivant pioche 4 cartes.\n                </li>\n                <li>\n                    Mélange – Le joueur qui pose la carte ramasse les cartes de tous\n                    les joueurs, les mélange et les redistribue.\n                </li>\n                <li>\n                    Cartes personnalisées – Des cartes sur lesquelles vous pouvez écrire\n                    vos propres règles.\n                </li>\n            </ul>\n        </p>"
+      },
+      {
+        "summary": "Dois-je jouer la carte que je viens de tirer de la pioche ?",
+        "content": "Si vous tirez une carte de la pioche et que vous pouvez la poser sur la DÉFAUSSE, vous pouvez le faire tout de suite. Vous n’êtes toutefois pas obligé de la poser si vous ne le souhaitez pas, même si vous le pouvez."
+      },
+      {
+        "summary": "Y a-t-il des règles spéciales du Uno pour 2 joueurs ?",
+        "content": "Si vous jouez au Uno à deux, c’est-à-dire en un contre un, il n’y a pas de règles spéciales. La partie se joue exactement comme d’habitude. La petite particularité, c’est que si vous posez une carte Inversion, c’est de nouveau à vous de jouer. Il en va de même si vous posez une carte Passer."
+      },
+      {
+        "summary": "D’après les règles du Uno, peut-on finir avec deux cartes ?",
+        "content": "Si c’est votre tour et que vous ne pouvez pas poser de carte, vous devez tirer une carte de la PIOCHE. Si la carte piochée peut être posée sur la DÉFAUSSE, vous pouvez le faire tout de suite. REMARQUE : vous n’êtes pas obligé de poser la carte piochée, même si vous le pouvez, si vous ne le souhaitez pas. Si vous ne pouvez pas poser la carte, vous la gardez en main et c’est au joueur suivant de jouer."
+      },
+      {
+        "summary": "Que faire, d’après les règles du Uno, si on ne peut pas poser de carte ?",
+        "content": "Si c’est votre tour et que vous ne pouvez pas poser de carte, vous devez tirer une carte de la PIOCHE. Si la carte piochée peut être posée sur la DÉFAUSSE, vous pouvez le faire tout de suite. REMARQUE : vous n’êtes pas obligé de poser la carte piochée, même si vous le pouvez, si vous ne le souhaitez pas. Si vous ne pouvez pas poser la carte, vous la gardez en main et c’est au joueur suivant de jouer. Uno est un jeu de cartes extrêmement populaire qui se joue de 2 à 10 personnes à partir de 7 ans. Les règles du Uno sont simples et conviennent aux jeunes comme aux moins jeunes. Vous commencez avec 7 cartes et le but est de vous débarrasser de toutes les cartes de votre main. Le premier qui y parvient remporte la manche. Ensuite, on compte les points et on commence une nouvelle manche. Quand il vous reste une carte, vous devez crier « Uno ! ». Si vous voulez vous lancer et jouer à Uno rapidement, commencez par notre guide : comment jouer au Uno ? Vous pouvez aussi lire ici les règles officielles du Uno si vous vous demandez comment jouer au Uno avec toutes les règles de la boîte."
+      },
+      {
+        "summary": "Peut-on finir avec une carte spéciale au Uno ?",
+        "content": "Oui, vous pouvez finir avec n’importe quelle carte spéciale au Uno. Le joueur suivant doit aussi appliquer ce qu’indique la carte spéciale jouée, par exemple piocher des cartes. C’est d’autant plus important si la partie continue ou si vous comptez les points."
+      }
+    ],
+    "pdfBanner": {
+      "title": "Règles du Uno en PDF",
+      "alt": "Règles du Uno en PDF",
+      "text": "<p>\n            Obtenez les règles complètes du Uno dans un <strong>PDF pratique, entièrement gratuit !</strong> Vous recevez aussi une <strong>infographie</strong> complète qui résume le jeu de façon claire et facile à comprendre.<br\n            /><br /> Le PDF comme l’infographie sont parfaits à <strong>imprimer ou à enregistrer sur votre appareil</strong>.\n        </p>"
+    },
+    "download": {
+      "pdfAlt": "regles-uno pdf",
+      "pdfButton": "TÉLÉCHARGER LES RÈGLES DU UNO EN PDF",
+      "infographicAlt": "regles-uno infographie",
+      "infographicButton": "TÉLÉCHARGER L’INFOGRAPHIE DES RÈGLES DU UNO"
+    },
+    "online": {
+      "title": "Jouer à Uno en ligne",
+      "body": "Ici, sur notre site, vous pouvez jouer à Uno en ligne gratuitement, sans téléchargement ni inscription. Nous vous proposons une expérience de jeu simple et rapide, directement dans votre navigateur. Vous pouvez défier l’ordinateur et jouer au jeu classique gratuitement, sans rien télécharger.",
+      "button": "JOUER À UNO EN LIGNE"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Questions fréquentes (FAQ) - Règles du Uno",
+      "description": "Découvrez nos questions fréquentes (FAQ) sur les règles du Uno. Trouvez des réponses sur les règles du jeu, les stratégies et bien plus pour améliorer votre expérience du Uno."
+    },
+    "heading": "Questions fréquentes (FAQ)",
+    "items": [
+      {
+        "summary": "Comment joue-t-on au Uno ?",
+        "content": "Uno est un jeu de cartes extrêmement populaire qui se joue de 2 à 10 personnes à partir de 7 ans. Les règles du Uno sont simples et conviennent aux jeunes comme aux moins jeunes. Vous commencez avec 7 cartes et le but est de vous débarrasser de toutes les cartes de votre main. Le premier qui y parvient remporte la manche. Ensuite, on compte les points et on commence une nouvelle manche. Quand il vous reste une carte, vous devez crier « Uno ! ». Si vous voulez vous lancer et jouer à Uno rapidement, commencez par notre guide : comment jouer au Uno ? Vous pouvez aussi lire ici les règles officielles du Uno si vous vous demandez comment jouer au Uno avec toutes les règles de la boîte."
+      },
+      {
+        "summary": "Combien de cartes y a-t-il dans le Uno ?",
+        "content": "<p>Un paquet de Uno contient 112 cartes au total. <ol><li>19 cartes bleues – 0-9</li><li>19 cartes vertes – 0-9</li><li>19 cartes rouges – 0-9</li><li>19 cartes jaunes – 0-9</li><li>8 cartes +2 – 2 par couleur en bleu, vert, rouge et jaune</li><li>8 cartes Inversion – 2 par couleur en bleu, vert, rouge et jaune</li><li>8 cartes Passer – 2 par couleur en bleu, vert, rouge et jaune</li><li>4 cartes de choix de couleur (joker)</li><li>4 cartes +4 (joker)</li><li>1 carte Mélange</li><li>3 cartes personnalisées (joker)</li></ol></p>"
+      },
+      {
+        "summary": "Combien de cartes faut-il avoir au Uno ?",
+        "content": "Beaucoup se demandent avec combien de cartes on commence au Uno. Selon les règles officielles, chaque joueur commence avec <strong>7 cartes.</strong>"
+      },
+      {
+        "summary": "A-t-on le droit de poser deux cartes au Uno ?",
+        "content": "Selon les règles officielles, <strong>un joueur ne peut poser qu’une seule carte à la fois</strong>. Beaucoup choisissent cependant de jouer avec leurs propres règles maison, et l’une des plus courantes permet de poser deux cartes identiques en une fois."
+      },
+      {
+        "summary": "A-t-on le droit de poser plusieurs cartes en même temps au Uno ?",
+        "content": "Les règles officielles du Uno disent clairement que <strong>vous ne pouvez poser qu’une seule carte à la fois</strong>. Il est toutefois très courant de jouer avec ses propres règles (règles maison), et beaucoup appliquent une règle qui permet de poser deux cartes ou plus en une fois."
+      }
+    ],
+    "help": {
+      "title": "Contactez-nous",
+      "body": "Si vous avez lu nos questions fréquentes et que vous avez encore besoin d’aide, nous sommes là pour vous. Contactez-nous et nous vous répondrons dès que possible."
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contactez-nous - Règles du Uno",
+      "description": "Contactez Règles du Uno pour toute question, demande d’assistance ou collaboration. Nous sommes là pour vous aider pour tout ce qui concerne nos produits et services."
+    },
+    "heading": "Contactez-nous",
+    "intro": "Vous avez des questions, des suggestions ou des remarques sur Uno, d’autres jeux ou notre contenu ? Nous serions ravis d’avoir de vos nouvelles. Remplissez le formulaire et nous vous répondrons dès que possible."
+  },
+  "play": {
+    "meta": {
+      "title": "Jouer à Uno en ligne gratuitement – sans téléchargement",
+      "description": "Jouez à Uno en ligne gratuitement, directement dans votre navigateur – sans téléchargement ni inscription. Profitez des mêmes règles et du même suspense qu’avec le jeu physique !"
+    },
+    "friends": {
+      "banner": {
+        "title": "Jouer à Uno en ligne entre amis",
+        "alt": "jouer à uno en ligne avec des amis",
+        "text": "<p>Pour le moment, vous ne pouvez pas jouer à Uno en ligne avec vos amis directement depuis notre site, car il faut télécharger le jeu sur votre téléphone.<br />Vous pouvez le faire via l’application officielle sur <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
+      },
+      "title": "Comment jouer à Uno en ligne entre amis",
+      "intro": "Pour jouer à Uno en ligne avec vos amis via l’application LetsPlayUno, suivez ces étapes :",
+      "createAccount": "Créez un compte dans l’application.",
+      "createRoom": "Créez un salon privé ou invitez vos amis dans un salon existant.",
+      "outro": "Profitez de la partie ensemble, où que vous soyez !"
+    },
+    "tips": {
+      "banner": {
+        "alt": "astuces et stratégies pour uno en ligne",
+        "title": "Astuces et stratégies pour Uno en ligne",
+        "text": "<p>Vous voulez augmenter vos chances de gagner quand vous jouez à Uno en ligne ?<br /> <strong>Voici quelques astuces et stratégies utiles qui vous aideront</strong> à devenir un meilleur joueur, aussi bien contre des amis que contre des adversaires inconnus.</p>"
+      },
+      "special": {
+        "title": "Utilisez les cartes spéciales à bon escient",
+        "body": "Les cartes spéciales comme Passer, Inversion et +2 sont des outils puissants. Jouez-les au bon moment pour bloquer vos adversaires et maximiser vos chances de gagner."
+      },
+      "plan": {
+        "title": "Organisez votre main",
+        "body": "Essayez de garder un bon équilibre entre les couleurs et les numéros. Conserver des cartes spéciales pour la suite de la partie peut vous donner l’avantage quand cela compte vraiment."
+      },
+      "watch": {
+        "title": "Suivez le jeu de vos adversaires",
+        "body": "Soyez attentif aux cartes que jouent vos adversaires, en particulier dans le mode multijoueur en ligne de Uno. Essayez d’anticiper leurs coups et adaptez votre stratégie en conséquence."
+      },
+      "attack": {
+        "title": "Jouez offensif, mais avec prudence",
+        "body": "Jouer de façon agressive peut vous donner des avantages, mais n’oubliez pas d’adapter votre jeu à la situation. Il peut être judicieux de garder vos cartes puissantes pour éviter d’être éliminé trop tôt."
+      }
+    },
+    "faqBanner": {
+      "alt": "jouer à uno en ligne gratuitement",
+      "title": "Questions fréquentes sur Uno en ligne",
+      "text": "<p><strong>Vous avez des questions sur le fonctionnement de Uno en ligne ?</strong><br /> Je réponds ici clairement aux questions les plus courantes pour que vous puissiez profiter du jeu sans tracas. </p>"
+    },
+    "heading": "Jouer à Uno en ligne gratuitement",
+    "intro": {
+      "title": "Qu’est-ce que Uno en ligne et comment y jouer ?",
+      "body": "Uno est un jeu de cartes classique aux <strong>règles simples</strong> et au rythme rapide, parfait pour jouer entre amis ou en famille. Le but reste de <strong>vous débarrasser de toutes vos cartes</strong> en les associant par couleur ou par numéro.<br /> La version numérique fonctionne de la même manière, avec des avantages pratiques : vous pouvez jouer sur ordinateur, téléphone ou tablette <strong >sans téléchargement</strong >, le jeu gère les règles et compte les points automatiquement, et il y a toujours une partie prête à démarrer. Même s’il n’y a pas de mode multijoueur, vous pouvez jouer en solo contre des <strong >adversaires IA</strong > et retrouver les mêmes sensations stratégiques que dans le Uno classique."
+    },
+    "features": {
+      "access": {
+        "title": "Accès immédiat directement dans le navigateur",
+        "body": "Aucun téléchargement nécessaire : vous ouvrez le jeu, choisissez une partie et commencez à jouer aussitôt."
+      },
+      "rounds": {
+        "title": "Manches automatisées",
+        "body": "Le jeu distribue les cartes, vérifie vos coups et fait avancer la partie automatiquement à chaque manche."
+      },
+      "levels": {
+        "title": "Pour les débutants comme pour les experts",
+        "body": "Les règles sont présentées de façon intuitive, tandis que la dynamique en ligne maintient le rythme et le suspense."
+      }
+    },
+    "howTo": {
+      "title": "Comment jouer à Uno en ligne gratuitement",
+      "intro": "Jouer à Uno en ligne sur notre site est simple et amusant, pour les débutants comme pour les joueurs confirmés. Voici un guide étape par étape pour vous lancer."
+    },
+    "steps": {
+      "start": {
+        "title": "Lancez la partie",
+        "body": "Pour commencer à jouer à Uno en ligne gratuitement, rendez-vous sur notre site et choisissez l’option pour jouer directement dans votre navigateur.<br /> Vous n’avez ni compte à créer ni rien à télécharger : cliquez et jouez ! Le démarrage est ainsi rapide et facile."
+      },
+      "settings": {
+        "title": "Choisissez vos réglages",
+        "body": "Au chargement du jeu, on vous demandera de choisir contre combien d’adversaires IA vous voulez jouer (1–3). Comme notre plateforme ne propose pas de mode multijoueur, vous ne pouvez pas jouer contre de vrais joueurs, mais vous pouvez défier l’ordinateur à différents niveaux de difficulté."
+      },
+      "rules": {
+        "title": "Règles de Uno en ligne",
+        "cards": "Chaque joueur commence avec <strong>7 cartes</strong>.",
+        "goal": "<strong>Le but est de vous débarrasser de toutes vos cartes en</strong> associant la carte au sommet de la pile avec une carte de la même couleur ou du même numéro.",
+        "draw": "<strong >Si vous n’avez aucune carte jouable, vous devez piocher</strong > une carte. Si la nouvelle carte peut être jouée, vous pouvez la poser immédiatement.",
+        "intro": "Les règles de Uno en ligne sont les mêmes que celles de la version physique du Uno : <br />"
+      },
+      "special": {
+        "title": "Les cartes spéciales et leurs effets",
+        "intro": "Pour devenir un meilleur joueur, il est important de réfléchir de manière stratégique :",
+        "vary": "<strong>Variez vos cartes :</strong> essayez de jouer des cartes de la même couleur ou du même numéro quand c’est possible, pour garder une main équilibrée.",
+        "timing": "<strong>Utilisez les cartes spéciales au bon moment :</strong> une carte +2 ou +4 peut être décisive pour ralentir vos adversaires et augmenter vos chances de gagner.",
+        "callOne": "<strong>N’oubliez pas d’appuyer sur '1' :</strong> quand il vous reste une carte, appuyez sur le bouton '1' pour montrer que vous êtes près de gagner. Si vous l’oubliez, vous devez piocher deux cartes en guise de pénalité."
+      },
+      "done": {
+        "title": "Vous pouvez maintenant jouer à Uno en ligne !",
+        "body": "Vous êtes prêt à jouer à Uno en ligne gratuitement avec nous, sans tracas. Commencez vite à jouer et profitez des mêmes règles et du même suspense qu’avec le jeu physique, sans avoir à télécharger de logiciel ni à vous inscrire."
+      }
+    },
+    "specialCards": {
+      "title": "Les cartes spéciales de Uno en ligne",
+      "intro": "Uno comprend aussi plusieurs cartes spéciales qui peuvent changer le cours de la partie :",
+      "skip": {
+        "title": "Cartes Passer",
+        "body": "Fait passer le tour du joueur suivant."
+      },
+      "drawTwo": {
+        "title": "Carte +2",
+        "body": "Le joueur suivant doit piocher deux cartes."
+      },
+      "wild": {
+        "title": "Joker",
+        "body": "Vous permet de choisir une nouvelle couleur pour continuer."
+      },
+      "wildDrawFour": {
+        "title": "Joker +4",
+        "body": "Vous permet de choisir une couleur et oblige le joueur suivant à piocher quatre cartes. Dans la version en ligne, vous ne pouvez jouer cette carte que si vous n’avez aucune autre possibilité."
+      }
+    },
+    "multiplayer": {
+      "title": "Options multijoueur",
+      "body": "Via l’application, vous pouvez rejoindre des parties multijoueurs ouvertes ou créer des salons privés.<br /> Invitez vos amis en partageant le code du salon ou directement via la liste d’amis de l’application.<br /> Avec le mode multijoueur en ligne de Uno, vous pouvez facilement jouer contre des amis et d’autres joueurs du monde entier : un excellent moyen de garder le contact tout en profitant de ce jeu de cartes amusant.",
+      "imageAlt": "jouer à uno en ligne gratuitement"
+    },
+    "why": {
+      "title": "Pourquoi jouer à Uno en ligne sur unoregler.com ?",
+      "intro": "Jouer à Uno en ligne avec nous sur unoregler.com présente de nombreux avantages qui rendent l’expérience fluide et amusante :",
+      "noDownload": {
+        "title": "Aucun téléchargement ni installation",
+        "body": "Notre plateforme ne demande aucun téléchargement ni installation. Vous pouvez commencer à jouer à Uno en ligne gratuitement, directement dans le navigateur, sans tracas."
+      },
+      "free": {
+        "title": "Jeu gratuit",
+        "body": "Tout notre contenu est entièrement gratuit ! Que vous fassiez une courte partie ou que vous passiez des heures sur le jeu, cela ne coûte rien."
+      },
+      "interface": {
+        "title": "Une interface intuitive",
+        "body": "Notre plateforme offre une interface simple et intuitive, facile à comprendre même pour les débutants. Vous entrez vite dans le jeu et pouvez vous concentrer sur le plaisir de jouer."
+      },
+      "upcoming": {
+        "title": "Fonctionnalités à venir : mode multijoueur",
+        "body": "Nous prévoyons d’introduire prochainement des modes multijoueurs jusqu’à quatre joueurs, qui permettront de jouer en ligne avec des amis et d’autres joueurs."
+      }
+    },
+    "frameTitle": "UNO Online Local",
+    "faq": [
+      {
+        "summary": "Dois-je créer un compte pour jouer ?",
+        "content": "Non, vous pouvez commencer à jouer tout de suite sans créer de compte."
+      },
+      {
+        "summary": "Quels appareils sont compatibles ?",
+        "content": "Vous pouvez jouer à Uno en ligne depuis n’importe quel ordinateur ou appareil mobile équipé d’un navigateur récent et d’une connexion internet."
+      },
+      {
+        "summary": "Quelles cartes spéciales y a-t-il dans Uno en ligne ?",
+        "content": "Il y a des cartes comme Passer, Inversion, +2, Joker et Joker +4, toutes avec des effets spéciaux qui peuvent changer le cours de la partie."
+      },
+      {
+        "summary": "Comment utiliser les cartes spéciales de façon stratégique ?",
+        "content": "Jouez-les au bon moment pour bloquer vos adversaires, organisez votre main et observez attentivement ce que font vos adversaires pour maximiser vos chances de gagner."
+      },
+      {
+        "summary": "Que se passe-t-il si j’oublie d’appuyer sur « 1 » quand il me reste une carte ?",
+        "content": "Si vous oubliez d’appuyer sur le bouton « 1 » quand il vous reste une carte, vous devez piocher deux cartes en guise de pénalité."
+      },
+      {
+        "summary": "Y a-t-il différents niveaux de difficulté ?",
+        "content": "Oui, quand vous jouez contre l’IA, vous pouvez choisir entre 1–3 adversaires avec différents niveaux de difficulté pour adapter le défi à votre expérience."
+      }
+    ]
+  }
+}

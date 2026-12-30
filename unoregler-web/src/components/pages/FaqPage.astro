@@ -1,0 +1,36 @@
+---
+import Accordion from "@/components/Accordion.astro";
+import Navbar from "@/components/Navbar.astro";
+import ContactForm from "@/components/ContactForm.astro";
+import Layout from "@/layouts/Layout.astro";
+import "@/styles/globals.css";
+import { getPageContent } from "@/i18n/pages";
+
+const lang = Astro.currentLocale ?? "sv";
+const content = getPageContent(lang).faq;
+
+
+---
+
+<Layout
+    lang={lang}
+    title={content.meta.title}
+    description={content.meta.description}
+>
+<Navbar />
+<h1>{content.heading}</h1>
+
+<Accordion items={content.items} id="faq-uno-regler"/>
+<article>
+    <h2>{content.help.title}</h2>
+<p>{content.help.body}</p>
+</article>
+<ContactForm />
+</Layout>
+
+<style>
+    /* The global h1 is white, for dark backgrounds */
+    h1 {
+        color: black;
+    }
+</style>

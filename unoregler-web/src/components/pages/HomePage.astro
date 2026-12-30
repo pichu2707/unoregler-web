@@ -1,0 +1,176 @@
+---
+import "@/styles/globals.css";
+import "@/styles/boton.css";
+import Layout from "@/layouts/Layout.astro";
+import Rules from "@/components/Rules.astro";
+import BannerB from "@/components/BannerB.astro";
+import BannerG from "@/components/BannerG.astro";
+import BannerY from "@/components/BannerY.astro";
+import Navbar from "@/components/Navbar.astro";
+import Carts from "@/components/Carts.astro";
+import Accordion from "@/components/Accordion.astro";
+import BannerR from "@/components/BannerR.astro";
+import ContactForm from "@/components/ContactForm.astro";
+import IndexContents from "@/components/IndexContents.astro";
+import { getPageContent } from "@/i18n/pages";
+import { getPageUrl } from "@/i18n/routes";
+import { getRulesPdf } from "@/i18n/images";
+
+const lang = Astro.currentLocale ?? "sv";
+const content = getPageContent(lang).home;
+const pdfUrl = getRulesPdf(lang);
+//TODO: Revisar todos los estilos de imágenes en diferentes tamaños
+---
+
+<Layout
+    lang={lang}
+    title={content.meta.title}
+    description={content.meta.description}
+>
+    <Navbar />
+    <Carts />
+    <BannerR
+        id="hur-spelar-man-uno"
+        text={content.guide.text}
+        image="/images/img-roles/sv/cards/guide-hur-spelar-man-uno.webp"
+        title={content.guide.title}
+        alt={content.guide.alt}
+        width="100%"
+    />
+    <Rules />
+    <BannerB
+        id="officiella-uno-reglerna"
+        image="/images/unoregler.com-logo.webp"
+        loading="lazy"
+        height="auto"
+        title={content.official.title}
+        text={content.official.text}
+    />
+    <IndexContents />
+    <BannerG
+    id="faq-vanliga"
+        image="/images/faq-bannerg.webp"
+        alt={content.faqBanner.alt}
+        loading="lazy"
+        title={content.faqBanner.title}
+        text={content.faqBanner.text}
+    />
+
+    <Accordion items={content.faq} id="faq-uno-regler" />
+    <BannerY
+        id="pdf-med"
+        title={content.pdfBanner.title}
+        image="/images/faq-bannerg.webp"
+        alt={content.pdfBanner.alt}
+        loading="lazy"
+        text={content.pdfBanner.text}
+    />
+    <section class="section-uno-regler-cta">
+        <div class="uno-regler-cta">
+            <img
+                class="img-regle-pdf"
+                src="/images/img-roles/sv/cards/Uno-regler-pdf.webp"
+                alt={content.download.pdfAlt}
+                loading="lazy"
+            />
+            <a
+                href={pdfUrl}
+                download
+                class="btn-play-uno-pdf">{content.download.pdfButton}</a
+            >
+        </div>
+        <div class="uno-regler-cta">
+            <img
+                class="img-regle-infografik"
+                src="/images/img-roles/sv/cards/unoregler-infografik-bild.png"
+                alt={content.download.infographicAlt}
+                loading="lazy"
+                width="510"
+                height="510"
+            />
+            <a href="" class="btn-play-uno-pdf"
+                >{content.download.infographicButton}</a
+            >
+        </div>
+    </section>
+    <section class="prefooter-play-uno">
+        <h2>{content.online.title}</h2>
+        <p>{content.online.body}</p>
+        <a href={getPageUrl(lang, "play")} class="btn-play-uno-pdf">{content.online.button}</a>
+    </section>
+    <section class="features-articles"></section>
+    <div class="container-contact-form">
+        <ContactForm />
+    </div>
+</Layout>
+
+<style>
+
+    .prefooter-play-uno {
+        background-color: black;
+        color: white;
+        justify-items: center;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 2rem;
+    }
+
+    .container-contact-form {
+        background: #000;
+    }
+
+    .section-uno-regler-cta {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+        padding: 2.5rem;
+        max-width: 1080px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    @media (max-width: 900px) {
+        .section-uno-regler-cta {
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.5rem 10px;
+        }
+        .uno-regler-cta img {
+            max-width: 100%;
+            height: auto;
+        }
+        .uno-regler-cta {
+            width: 100%;
+        }
+    }
+
+    .uno-regler-cta {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .carta-roja {
+        max-width: 350px;
+        max-height: 150px;
+        background-image: url("/images/carta-roja.webp");
+    }
+
+    .cart-red p.cart-parrafo {
+        color: var(--red-color);
+        font-size: 1.1rem;
+        font-weight: 800;
+        font-family: "Lato", sans-serif;
+        margin: 0;
+        line-height: 1.5rem;
+        width: 130px;
+    }
+
+    body {
+        background-color: #FFF;
+    }
+
+</style>

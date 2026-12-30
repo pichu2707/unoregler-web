@@ -1,0 +1,310 @@
+{
+  "home": {
+    "meta": {
+      "title": "Unon säännöt selitettynä lyhyesti - Näin pelataan Uno!",
+      "description": "Opettele Uno säännöt kätevästi ja nopeasti! Täydellinen opas kaikenikäisille Unon ystäville - aloittelijoista kokeneisiin pelaajiin. Tutustu nyt ja pelaa!"
+    },
+    "guide": {
+      "title": "Pikaopas: Miten Unoa pelataan?",
+      "alt": "Pikaopas",
+      "text": "<p>How to -oppaamme avulla pääset alkuun ja pelaamaan Unoa hetkessä. Opas muistuttaa paljon suurta opastamme kasinoille ilman Ruotsin lisenssiä, ja se sopii sinulle, joka et ole koskaan pelannut Unoa, sekä sinulle, joka haluat virkistää muistiasi. Käymme läpi, miten Unoa pelataan ja miten pääset nopeasti alkuun. Jos haluat syventyä sääntöihin, löydät tältä sivulta myös viralliset Uno-säännöt.\n    <br /><strong>Aika:</strong><ul><li>3 minuuttia</li></ul><strong>Paperi ja kynä pistelaskuun</strong><strong>Uno-korttipakka</strong><ul><li>Pelaajien määrä: 2-10</li>\n    </ul></p>"
+    },
+    "official": {
+      "title": "Viralliset Uno-säännöt",
+      "text": "<p>\n            Alta löydät viralliset Uno-säännöt, jotka ovat mukana\n            pakkauksessa, kun ostat Unon. Täydellinen sinulle, jolla sääntöjä ei ole\n            käsillä ja joka mietit jotain. Jos etsit vastausta johonkin tiettyyn\n            kysymykseen, saatat löytää sen <a\n                href=\"#faq-uno-regler\">UKK-osiosta</a\n            >.<br /><br /> Jos sinulla on vanhempi versio Unosta, siitä saattavat puuttua\n            melko uusi sekoituskortti ja yksilölliset kortit. Siinä tapauksessa voit\n            yksinkertaisesti ohittaa kohdat, jotka kuvaavat näitä kortteja.<br /><br />\n            Tiesitkö, että löydät myös selkeän ja tyylikkään <a href=\"\"\n                >Uno-säännöt PDF:nä</a\n            > sivun alalaidasta? Voit tallentaa sen puhelimeesi tai tulostaa,\n            niin Uno-säännöt ovat aina lähellä. Tämä on erityisen kätevää, jos\n            olet reissussa!\n        </p>"
+    },
+    "faqBanner": {
+      "alt": "Viralliset Uno-säännöt",
+      "title": "Uno UKK – Usein kysytyt kysymykset",
+      "text": "<p>\n            Jos mietit jotain tiettyä asiaa, löydät hyvin todennäköisesti vastauksen\n            kysymykseesi Uno UKK -osiostamme. Sieltä löydät nimittäin vastaukset\n            kaikkein yleisimpiin peliin liittyviin kysymyksiin.<br /><br /> Jos\n            taas haluat päästä nopeasti alkuun, suosittelemme <a\n                href=\"#hur-spelar-man-uno\">Uno-opastamme</a\n            > tai Uno-sääntöjen lukemista. Jos haluat tallentaa tai tulostaa\n            säännöt, voit siirtyä alas kohtaan <a\n                href=\"#faq-uno-regler\">Uno-säännöt PDF</a\n            > tästä.<br /><br /> Jos jokin kysymys puuttuu, voit ottaa\n            meihin yhteyttä, niin ehkä voimme auttaa sinua löytämään vastauksen.\n            Ehkä voimme myös lisätä sen alta löytyvien kysymysten\n            joukkoon ja auttaa näin muita, jotka miettivät samaa!\n        </p>"
+    },
+    "faq": [
+      {
+        "summary": "Miten Unoa pelataan?",
+        "content": "Uno on äärettömän suosittu korttipeli, jota voi pelata 2–10 henkilöä 7 vuoden iästä alkaen. Uno-säännöt ovat yksinkertaiset, ja peliä voivat pelata niin nuoret kuin vanhatkin. Aloitat 7 kortilla, ja pelin tarkoituksena on päästä eroon kaikista kädessäsi olevista korteista. Se, joka onnistuu siinä ensimmäisenä, voittaa kierroksen. Sen jälkeen laskette pisteet yhteen ja aloitatte uuden kierroksen. Kun sinulla on yksi kortti jäljellä, sinun täytyy huutaa “Uno!”. Jos haluat päästä nopeasti pelaamaan Unoa, aloita oppaastamme: Miten Unoa pelataan? Tai voit lukea viralliset Uno-säännöt täältä, jos mietit, miten Unoa pelataan kaikkien pakkauksen sääntöjen mukaan."
+      },
+      {
+        "summary": "Montako korttia Unossa on?",
+        "content": "<p>Uno-pakkauksessa on yhteensä 112 korttia. <ol><li>19 sinistä korttia – 0-9</li><li>19 vihreää korttia – 0-9</li><li>19 punaista korttia – 0-9</li><li>19 keltaista korttia – 0-9</li><li>8 +2-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>8 käännös-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>8 ohitus-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>4 värinvaihtokorttia (jokeri)</li><li>4 +4-korttia (jokeri)</li><li>1 sekoituskortti</li><li>3 yksilöllistä korttia (jokeri)</li></ol></p>"
+      },
+      {
+        "summary": "Montako korttia Unossa pitää olla?",
+        "content": "Moni miettii, monellako kortilla Uno aloitetaan. Virallisten sääntöjen mukaan jokainen pelaaja aloittaa <strong>7 kortilla.</strong>"
+      },
+      {
+        "summary": "Saako Unossa pelata kaksi korttia?",
+        "content": "Virallisten sääntöjen mukaan <strong>pelaaja saa pelata vain yhden kortin kerrallaan</strong>. Monet pelaavat kuitenkin omilla talon säännöillä (omilla säännöillä), ja yksi yleisimmistä on, että kaksi samanlaista korttia saa pelata kerralla."
+      },
+      {
+        "summary": "Saako Unossa pelata useampia kortteja samaan aikaan?",
+        "content": "Viralliset Uno-säännöt sanovat selvästi, että <strong>saat pelata vain yhden kortin kerrallaan</strong>. On kuitenkin hyvin tavallista pelata omilla säännöillä (talon säännöillä), ja monet käyttävät sääntöä, jonka mukaan kaksi tai useampia kortteja saa pelata kerralla."
+      },
+      {
+        "summary": "Millä korteilla Unossa saa lopettaa?",
+        "content": "Moni miettii, millä korteilla Unossa ei saa lopettaa. Yleinen väärinkäsitys on, että kierrosta ei saisi päättää tiettyyn korttiin. Tämä ei pidä paikkaansa, ja pakkauksen sääntöjen mukaan voit lopettaa millä kortilla tahansa.\n\n        Jos laskette pisteitä ja lopetat +2-korttiin tai +4-korttiin, seuraavan pelaajan on lisäksi nostettava kortit ennen kuin pisteet lasketaan yhteen.\n\n        Monet pelaavat kuitenkin niin, ettei millä tahansa kortilla saa lopettaa (omat säännöt eli niin sanotut talon säännöt). Silloin on täysin teidän päätettävissänne, millä korteilla Unossa ei saa lopettaa."
+      },
+      {
+        "summary": "Mitä Uno tarkoittaa?",
+        "content": "Korttipeli “Uno” on nimetty italian lukusanan “yksi” (1) mukaan, ja huudat sen, kun olet pelannut toiseksi viimeisen korttisi pelin aikana. Ruotsiksi nimi Uno tarkoittaa “viihtyä, olla tyytyväinen”."
+      },
+      {
+        "summary": "Milloin pitää sanoa Uno?",
+        "content": "Sinun täytyy sanoa Uno, kun pelaat toiseksi viimeisen kädessäsi olevan kortin. Jos et sano Uno, sinua voidaan rangaista ja joudut nostamaan 2 korttia. Jotta saisit rangaistuksen, jonkun täytyy kuitenkin huomauttaa, ettet sanonut Uno. Se täytyy tehdä ennen kuin seuraava pelaaja laittaa korttinsa POISTO-pakkaan tai nostaa kortin NOSTO-pakasta. Jos kukaan ei tee niin etkä ole sanonut “Uno!”, sinua <strong>ei</strong> rangaista."
+      },
+      {
+        "summary": "Mitä tapahtuu, jos unohtaa sanoa Uno?",
+        "content": "<p>\n            Jos et sano Uno, kun olet pelannut toiseksi viimeisen korttisi ja sinulla\n            on yksi kortti kädessä, sinua voidaan rangaista. Rangaistus edellyttää,\n            että näin tapahtuu: <ul>\n            <li>\n                Toisen pelaajan täytyy huomauttaa, ettet sanonut Uno, vaikka\n                sinulla on yksi kortti jäljellä kädessäsi.\n            </li>\n            <li>Tämän täytyy tapahtua ennen kuin seuraava pelaaja on aloittanut vuoronsa.</li>\n            </ul>\n            Jos toinen pelaaja laittaa kortin POISTO-pakkaan tai nostaa kortin\n            NOSTO-pakasta eikä kukaan ole huomauttanut, ettet sanonut Uno, selviät säikähdyksellä.</p>"
+      },
+      {
+        "summary": "Mitä Unon kortit tarkoittavat?",
+        "content": "<p>\n            Tavallisessa Uno-pakassa on 112 korttia, ja ne voidaan jakaa eri\n            luokkiin:\n            <strong>Numerokortit</strong>\n            Numerot 0-9 neljässä eri värissä.\n            <strong>Erikoiskortit</strong>\n            <ul>\n                <li>+2-kortti – Seuraavan pelaajan on nostettava 2 korttia.</li>\n                <li>Käännös-kortti – Peli jatkuu vastakkaiseen suuntaan.</li>\n                <li>\n                    Ohitus-kortti – Vuorossa seuraava pelaaja menettää vuoronsa.\n                </li>\n                <li>Värinvaihtokortti – Kortin pelaaja valitsee värin.</li>\n                <li>\n                    +4-kortti – Kortin pelaaja valitsee värin, ja\n                    seuraava pelaaja nostaa 4 korttia.\n                </li>\n                <li>\n                    Sekoituskortti – Kortin pelaaja kerää kaikkien\n                    pelaajien kortit, sekoittaa ne ja jakaa uudelleen.\n                </li>\n                <li>\n                    Yksilölliset kortit – Muokattavat kortit, joihin voit kirjoittaa omat\n                    sääntösi.\n                </li>\n            </ul>\n        </p>"
+      },
+      {
+        "summary": "Onko minun pakko pelata NOSTO-pakasta nostamani kortti?",
+        "content": "Jos nostat kortin NOSTO-pakasta ja voit pelata sen POISTO-pakkaan, saat tehdä sen heti. Sinun ei kuitenkaan tarvitse pelata korttia, jos et halua, vaikka voisit."
+      },
+      {
+        "summary": "Onko Unossa erityissääntöjä 2 pelaajalle?",
+        "content": "Jos Unoa pelaa kaksi henkilöä eli yksi yhtä vastaan, erityisiä sääntöjä ei ole. Peliä pelataan aivan kuten tavallisesti. Erikoista on se, että jos pelaat käännös-kortin, on taas sinun vuorosi. Sama koskee ohitus-korttia."
+      },
+      {
+        "summary": "Saako Uno-sääntöjen mukaan lopettaa kahdella kortilla?",
+        "content": "Jos on sinun vuorosi etkä voi pelata korttia, sinun täytyy nostaa kortti NOSTO-pakasta. Jos nostamasi kortin voi pelata POISTO-pakkaan, saat tehdä sen heti. HUOM: Sinun ei tarvitse pelata nostamaasi korttia, jos et halua, vaikka voisit. Jos et voi pelata korttia, pidät sen kädessäsi ja vuoro siirtyy seuraavalle pelaajalle."
+      },
+      {
+        "summary": "Mitä Uno-sääntöjen mukaan tehdään, jos ei voi pelata korttia?",
+        "content": "Jos on sinun vuorosi etkä voi pelata korttia, sinun täytyy nostaa kortti NOSTO-pakasta. Jos nostamasi kortin voi pelata POISTO-pakkaan, saat tehdä sen heti. HUOM: Sinun ei tarvitse pelata nostamaasi korttia, jos et halua, vaikka voisit. Jos et voi pelata korttia, pidät sen kädessäsi ja vuoro siirtyy seuraavalle pelaajalle. Uno on äärettömän suosittu korttipeli, jota voi pelata 2–10 henkilöä 7 vuoden iästä alkaen. Uno-säännöt ovat yksinkertaiset, ja peliä voivat pelata niin nuoret kuin vanhatkin. Aloitat 7 kortilla, ja pelin tarkoituksena on päästä eroon kaikista kädessäsi olevista korteista. Se, joka onnistuu siinä ensimmäisenä, voittaa kierroksen. Sen jälkeen laskette pisteet yhteen ja aloitatte uuden kierroksen. Kun sinulla on yksi kortti jäljellä, sinun täytyy huutaa “Uno!”. Jos haluat päästä nopeasti pelaamaan Unoa, aloita oppaastamme: Miten Unoa pelataan? Tai voit lukea viralliset Uno-säännöt täältä, jos mietit, miten Unoa pelataan kaikkien pakkauksen sääntöjen mukaan."
+      },
+      {
+        "summary": "Saako Unossa lopettaa erikoiskorttiin?",
+        "content": "Kyllä, Unossa saa lopettaa mihin tahansa erikoiskorttiin. Seuraavan pelaajan on myös tehtävä se, mitä pelattu erikoiskortti osoittaa, esimerkiksi nostettava kortteja. Tämä on erityisen tärkeää, jos peli jatkuu tai jos lasketaan pisteitä."
+      }
+    ],
+    "pdfBanner": {
+      "title": "Uno-säännöt PDF",
+      "alt": "Uno-säännöt PDF",
+      "text": "<p>\n            Hanki täydelliset Uno-säännöt <strong>kätevänä PDF:nä, täysin ilmaiseksi!</strong> Saat myös kattavan <strong>infograafin</strong>, joka tiivistää pelin selkeästi ja helposti ymmärrettävästi.<br\n            /><br /> Sekä PDF että infograafi sopivat loistavasti <strong>tulostettaviksi tai tallennettaviksi laitteellesi</strong>.\n        </p>"
+    },
+    "download": {
+      "pdfAlt": "uno-säännöt pdf",
+      "pdfButton": "LATAA UNO-SÄÄNNÖT PDF",
+      "infographicAlt": "uno-säännöt infograafi",
+      "infographicButton": "LATAA UNO-SÄÄNTÖJEN INFOGRAAFI"
+    },
+    "online": {
+      "title": "Pelaa Unoa verkossa",
+      "body": "Sivullamme voit pelata Unoa verkossa ilmaiseksi lataamatta mitään tai rekisteröitymättä. Tarjoamme nopean ja helpon pelikokemuksen suoraan selaimessasi. Voit haastaa itsesi tietokonetta vastaan ja pelata klassista peliä ilmaiseksi ja ilman latausta.",
+      "button": "PELAA UNOA VERKOSSA"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Usein kysytyt kysymykset (UKK) - Uno Säännöt",
+      "description": "Tutustu usein kysyttyihin kysymyksiin (UKK) Unon säännöistä. Löydä vastauksia kysymyksiin pelisäännöistä, strategioista ja muusta ja paranna Uno-kokemustasi."
+    },
+    "heading": "Usein kysytyt kysymykset (UKK)",
+    "items": [
+      {
+        "summary": "Miten Unoa pelataan?",
+        "content": "Uno on äärettömän suosittu korttipeli, jota voi pelata 2–10 henkilöä 7 vuoden iästä alkaen. Uno-säännöt ovat yksinkertaiset, ja peliä voivat pelata niin nuoret kuin vanhatkin. Aloitat 7 kortilla, ja pelin tarkoituksena on päästä eroon kaikista kädessäsi olevista korteista. Se, joka onnistuu siinä ensimmäisenä, voittaa kierroksen. Sen jälkeen laskette pisteet yhteen ja aloitatte uuden kierroksen. Kun sinulla on yksi kortti jäljellä, sinun täytyy huutaa “Uno!”. Jos haluat päästä nopeasti pelaamaan Unoa, aloita oppaastamme: Miten Unoa pelataan? Tai voit lukea viralliset Uno-säännöt täältä, jos mietit, miten Unoa pelataan kaikkien pakkauksen sääntöjen mukaan."
+      },
+      {
+        "summary": "Montako korttia Unossa on?",
+        "content": "<p>Uno-pakkauksessa on yhteensä 112 korttia. <ol><li>19 sinistä korttia – 0-9</li><li>19 vihreää korttia – 0-9</li><li>19 punaista korttia – 0-9</li><li>19 keltaista korttia – 0-9</li><li>8 +2-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>8 käännös-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>8 ohitus-korttia – 2 per väri: sininen, vihreä, punainen ja keltainen</li><li>4 värinvaihtokorttia (jokeri)</li><li>4 +4-korttia (jokeri)</li><li>1 sekoituskortti</li><li>3 yksilöllistä korttia (jokeri)</li></ol></p>"
+      },
+      {
+        "summary": "Montako korttia Unossa pitää olla?",
+        "content": "Moni miettii, monellako kortilla Uno aloitetaan. Virallisten sääntöjen mukaan jokainen pelaaja aloittaa <strong>7 kortilla.</strong>"
+      },
+      {
+        "summary": "Saako Unossa pelata kaksi korttia?",
+        "content": "Virallisten sääntöjen mukaan <strong>pelaaja saa pelata vain yhden kortin kerrallaan</strong>. Monet pelaavat kuitenkin omilla talon säännöillä (omilla säännöillä), ja yksi yleisimmistä on, että kaksi samanlaista korttia saa pelata kerralla."
+      },
+      {
+        "summary": "Saako Unossa pelata useampia kortteja samaan aikaan?",
+        "content": "Viralliset Uno-säännöt sanovat selvästi, että <strong>saat pelata vain yhden kortin kerrallaan</strong>. On kuitenkin hyvin tavallista pelata omilla säännöillä (talon säännöillä), ja monet käyttävät sääntöä, jonka mukaan kaksi tai useampia kortteja saa pelata kerralla."
+      }
+    ],
+    "help": {
+      "title": "Ota yhteyttä",
+      "body": "Jos olet lukenut usein kysytyt kysymykset ja tarvitset vielä apua, olemme täällä auttamassa sinua. Ota meihin yhteyttä, niin vastaamme mahdollisimman pian."
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Ota yhteyttä - Uno Säännöt",
+      "description": "Ota yhteyttä Uno Sääntöihin kysymyksissä, tukiasioissa tai yhteistyöasioissa. Autamme sinua kaikessa tuotteisiimme ja palveluihimme liittyvässä."
+    },
+    "heading": "Ota yhteyttä",
+    "intro": "Onko sinulla kysymyksiä, ehdotuksia tai kommentteja Unosta, muista peleistä tai sisällöstämme? Kuulisimme sinusta mielellämme. Täytä lomake, niin vastaamme mahdollisimman pian."
+  },
+  "play": {
+    "meta": {
+      "title": "Pelaa Uno Online ilmaiseksi – ilman latausta",
+      "description": "Pelaa Uno Onlinea ilmaiseksi suoraan selaimessa – ei latauksia eikä rekisteröitymistä. Nauti samoista säännöistä ja samasta jännityksestä kuin fyysisessä pelissä!"
+    },
+    "friends": {
+      "banner": {
+        "title": "Pelaa Unoa verkossa kavereiden kanssa",
+        "alt": "pelaa unoa verkossa kavereiden kanssa",
+        "text": "<p>Juuri nyt et voi pelata Unoa verkossa kavereidesi kanssa suoraan verkkosivustoltamme, koska sinun täytyy ladata peli puhelimeesi.<br />Voit tehdä sen virallisen sovelluksen kautta osoitteessa <a href='https://www.letsplayuno.com/' target='_blank' rel='noopener noreferrer'>LetsPlayUno.com</a>.</p>"
+      },
+      "title": "Näin pelaat Unoa verkossa kavereiden kanssa",
+      "intro": "Kun haluat pelata Unoa verkossa kavereidesi kanssa LetsPlayUno-sovelluksella, toimi näin:",
+      "createAccount": "Luo tili sovellukseen.",
+      "createRoom": "Luo yksityinen huone tai kutsu kaverisi olemassa olevaan huoneeseen.",
+      "outro": "Nauttikaa pelistä yhdessä, olittepa missä tahansa!"
+    },
+    "tips": {
+      "banner": {
+        "alt": "vinkkejä ja strategioita uno onlineen",
+        "title": "Vinkkejä ja strategioita Uno Onlineen",
+        "text": "<p>Haluatko parantaa voittomahdollisuuksiasi, kun pelaat Unoa verkossa?<br /> <strong>Tässä on hyödyllisiä vinkkejä ja strategioita, jotka auttavat</strong> sinua kehittymään paremmaksi pelaajaksi sekä kavereita että tuntemattomia vastustajia vastaan.</p>"
+      },
+      "special": {
+        "title": "Käytä erikoiskortteja fiksusti",
+        "body": "Erikoiskortit, kuten Ohitus, Käännös ja +2, ovat tehokkaita työkaluja. Käytä niitä oikealla hetkellä estääksesi vastustajiasi ja parantaaksesi voittomahdollisuuksiasi mahdollisimman paljon."
+      },
+      "plan": {
+        "title": "Suunnittele kätesi",
+        "body": "Yritä pitää värit ja numerot hyvässä tasapainossa. Erikoiskorttien säästäminen pelin loppupuolelle voi antaa sinulle etua, kun sillä todella on väliä."
+      },
+      "watch": {
+        "title": "Seuraa vastustajien peliä",
+        "body": "Kiinnitä huomiota siihen, mitä kortteja vastustajasi pelaavat, erityisesti Unon verkkomoninpelissä. Yritä ennakoida heidän siirtonsa ja sovita strategiasi sen mukaan."
+      },
+      "attack": {
+        "title": "Pelaa hyökkäävästi mutta varoen",
+        "body": "Aggressiivinen pelaaminen voi antaa sinulle etuja, mutta muista sovittaa pelisi tilanteen mukaan. Voi olla viisasta säästää vahvat kortit, ettet putoa pelistä liian aikaisin."
+      }
+    },
+    "faqBanner": {
+      "alt": "pelaa uno onlinea ilmaiseksi",
+      "title": "Usein kysyttyä Uno Onlinesta",
+      "text": "<p><strong>Onko sinulla kysymyksiä siitä, miten Uno Online toimii?</strong><br /> Tässä vastaan selkeästi yleisimpiin kysymyksiin, jotta voit nauttia pelistä ilman vaivaa. </p>"
+    },
+    "heading": "Pelaa Uno Onlinea ilmaiseksi",
+    "intro": {
+      "title": "Mikä Uno Online on ja miten sitä pelataan?",
+      "body": "Uno on klassinen korttipeli, jossa on <strong>yksinkertaiset säännöt</strong> ja nopea tempo, ja se sopii loistavasti pelattavaksi kavereiden tai perheen kanssa. Tavoitteena on edelleen <strong>päästä eroon kaikista korteistasi</strong> yhdistämällä niitä värin tai numeron mukaan.<br /> Digitaalinen versio toimii samalla tavalla, mutta siinä on käytännöllisiä etuja: voit pelata tietokoneella, puhelimella tai tabletilla <strong >ilman latausta</strong >, peli huolehtii säännöistä ja laskee pisteet automaattisesti, ja aina löytyy peli, jonka voi aloittaa. Vaikka moninpeliä ei ole, voit pelata yksin <strong >tekoälyvastustajia</strong > vastaan ja nauttia samasta strategisesta tunnelmasta kuin klassisessa Unossa."
+    },
+    "features": {
+      "access": {
+        "title": "Välitön pääsy suoraan selaimessa",
+        "body": "Latausta ei tarvita – avaat pelin, valitset ottelun ja alat pelata heti."
+      },
+      "rounds": {
+        "title": "Automaattiset pelikierrokset",
+        "body": "Peli jakaa kortit, tarkistaa siirtosi ja vie peliä automaattisesti eteenpäin joka kierroksella."
+      },
+      "levels": {
+        "title": "Aloittelijoille ja asiantuntijoille",
+        "body": "Säännöt näytetään intuitiivisesti, ja verkkopelin dynamiikka pitää tempon ja jännityksen yllä."
+      }
+    },
+    "howTo": {
+      "title": "Näin pelaat Unoa verkossa ilmaiseksi",
+      "intro": "Unon pelaaminen verkossa sivustollamme on helppoa ja hauskaa niin aloittelijoille kuin kokeneille pelaajille. Tässä vaiheittainen opas alkuun pääsemiseksi."
+    },
+    "steps": {
+      "start": {
+        "title": "Aloita peli",
+        "body": "Aloittaaksesi Uno Onlinen ilmaiseksi käy verkkosivustollamme ja valitse vaihtoehto, jolla pelaat suoraan selaimessa.<br /> Sinun ei tarvitse luoda tiliä eikä ladata mitään: klikkaa vain ja ala pelata! Näin aloittaminen on nopeaa ja helppoa."
+      },
+      "settings": {
+        "title": "Valitse asetukset",
+        "body": "Kun peli latautuu, sinua pyydetään valitsemaan, montaako tekoälyvastustajaa vastaan haluat pelata (1–3). Koska alustamme ei tue moninpeliä, et voi pelata oikeita pelaajia vastaan, mutta voit haastaa tietokoneen eri vaikeustasoilla."
+      },
+      "rules": {
+        "title": "Uno Onlinen säännöt",
+        "cards": "Jokainen pelaaja aloittaa <strong>7 kortilla</strong>.",
+        "goal": "<strong>Tavoitteena on päästä eroon kaikista korteista</strong> pelaamalla pakan päällimmäisen kortin kanssa saman värinen tai samanumeroinen kortti.",
+        "draw": "<strong >Jos sinulla ei ole sopivaa korttia, sinun täytyy nostaa</strong > kortti pakasta. Jos uuden kortin voi pelata, voit pelata sen heti.",
+        "intro": "Uno Onlinessa noudatetaan samoja sääntöjä kuin fyysisessä Unossa: <br />"
+      },
+      "special": {
+        "title": "Erikoiskortit ja niiden vaikutukset",
+        "intro": "Kehittyäksesi paremmaksi pelaajaksi on tärkeää ajatella strategisesti:",
+        "vary": "<strong>Vaihtele korttejasi:</strong> yritä pelata samanvärisiä tai samanumeroisia kortteja aina kun mahdollista, jotta kätesi pysyy tasapainoisena.",
+        "timing": "<strong>Käytä erikoiskortit oikealla hetkellä:</strong> +2- tai +4-kortti voi olla ratkaiseva vastustajien hidastamisessa ja voittomahdollisuuksiesi parantamisessa.",
+        "callOne": "<strong>Älä unohda painaa '1':</strong> kun sinulla on yksi kortti jäljellä, paina '1'-painiketta näyttääksesi, että olet lähellä voittoa. Jos unohdat, joudut nostamaan rangaistuksena kaksi korttia."
+      },
+      "done": {
+        "title": "Nyt voit pelata Unoa verkossa!",
+        "body": "Olet valmis pelaamaan Uno Onlinea ilmaiseksi meillä, ilman vaivaa. Pääse nopeasti alkuun ja nauti samoista säännöistä ja samasta jännityksestä kuin fyysisessä pelissä, lataamatta mitään ohjelmistoa tai rekisteröitymättä."
+      }
+    },
+    "specialCards": {
+      "title": "Uno Onlinen erikoiskortit",
+      "intro": "Unossa on myös useita erikoiskortteja, jotka voivat muuttaa pelin kulkua:",
+      "skip": {
+        "title": "Ohitus-kortti",
+        "body": "Ohittaa seuraavan pelaajan vuoron."
+      },
+      "drawTwo": {
+        "title": "+2-kortti",
+        "body": "Seuraavan pelaajan on nostettava kaksi korttia."
+      },
+      "wild": {
+        "title": "Jokeri",
+        "body": "Saat valita uuden värin, jolla peli jatkuu."
+      },
+      "wildDrawFour": {
+        "title": "Jokeri +4",
+        "body": "Saat valita värin, ja seuraavan pelaajan on nostettava neljä korttia. Verkkoversiossa voit pelata tämän kortin vain, jos sinulla ei ole muita vaihtoehtoja."
+      }
+    },
+    "multiplayer": {
+      "title": "Moninpelivaihtoehdot",
+      "body": "Sovelluksen kautta voit osallistua avoimiin moninpeleihin tai luoda yksityisiä huoneita.<br /> Kutsu kaverisi jakamalla huonekoodi tai suoraan sovelluksen kaveriluettelon kautta.<br /> Unon verkkomoninpelissä voit helposti pelata kavereita ja muita pelaajia vastaan eri puolilla maailmaa, joten se on täydellinen tapa pitää yhteyttä ja nauttia samalla tästä hauskasta korttipelistä.",
+      "imageAlt": "pelaa uno onlinea ilmaiseksi"
+    },
+    "why": {
+      "title": "Miksi pelata Unoa verkossa sivustolla unoregler.com?",
+      "intro": "Unon pelaamisessa verkossa meillä unoregler.com-sivustolla on monia etuja, jotka tekevät kokemuksesta sujuvan ja hauskan:",
+      "noDownload": {
+        "title": "Ei latausta eikä asennusta",
+        "body": "Alustamme ei vaadi latauksia eikä asennuksia. Voit alkaa pelata Uno Onlinea ilmaiseksi suoraan selaimessa ilman vaivaa."
+      },
+      "free": {
+        "title": "Pelaaminen on ilmaista",
+        "body": "Kaikki sisältömme on täysin ilmaista! Pelasitpa lyhyen ottelun tai vietit pelin parissa tuntikausia, se ei maksa mitään."
+      },
+      "interface": {
+        "title": "Intuitiivinen käyttöliittymä",
+        "body": "Alustallamme on yksinkertainen ja intuitiivinen käyttöliittymä, jonka aloittelijatkin ymmärtävät helposti. Pääset nopeasti peliin sisään ja voit keskittyä hauskanpitoon."
+      },
+      "upcoming": {
+        "title": "Tulossa: moninpeli",
+        "body": "Aiomme pian ottaa käyttöön moninpelitilat jopa neljälle pelaajalle, jolloin voi pelata kavereiden ja muiden pelaajien kanssa verkossa."
+      }
+    },
+    "frameTitle": "UNO Online Local",
+    "faq": [
+      {
+        "summary": "Pitääkö minun luoda tili pelatakseni?",
+        "content": "Ei, voit alkaa pelata heti luomatta tiliä."
+      },
+      {
+        "summary": "Mitkä laitteet ovat yhteensopivia?",
+        "content": "Voit pelata Uno Onlinea millä tahansa tietokoneella tai mobiililaitteella, jossa on nykyaikainen selain ja internetyhteys."
+      },
+      {
+        "summary": "Mitä erikoiskortteja Uno Onlinessa on?",
+        "content": "Mukana ovat esimerkiksi Ohitus, Käännös, +2, Jokeri ja Jokeri +4, joilla kaikilla on erityisiä vaikutuksia, jotka voivat muuttaa pelin kulkua."
+      },
+      {
+        "summary": "Miten erikoiskortteja käytetään strategisesti?",
+        "content": "Käytä niitä oikealla hetkellä estääksesi vastustajia, suunnittele kätesi ja seuraa tarkasti, mitä vastustajasi tekevät, niin parannat voittomahdollisuuksiasi mahdollisimman paljon."
+      },
+      {
+        "summary": "Mitä tapahtuu, jos unohdan painaa “1”, kun minulla on yksi kortti jäljellä?",
+        "content": "Jos unohdat painaa “1”-painiketta, kun sinulla on yksi kortti jäljellä, joudut nostamaan rangaistuksena kaksi korttia."
+      },
+      {
+        "summary": "Onko pelissä eri vaikeustasoja?",
+        "content": "Kyllä, tekoälyä vastaan pelatessasi voit valita 1–3 vastustajaa eri vaikeustasoilla, jotta haaste sopii kokemukseesi."
+      }
+    ]
+  }
+}

@@ -14,13 +14,13 @@ const t = useTranslations(Astro.currentLocale || "sv");
     >
         <div class="input-date">
             <label for="name">{t('contact.name')}</label><br />
-            <input class="input-name input-text" id="name" name="name" placeholder="name" minlength="2" maxlength="100" required />
+            <input class="input-name input-text" id="name" name="name" placeholder={t('contact.namePlaceholder')} minlength="2" maxlength="100" required />
             <label for="email">{t('contact.email')}</label><br />
-            <input class="input-email input-text" type="email" id="email" name="email" placeholder="email" required /><br /><br />
+            <input class="input-email input-text" type="email" id="email" name="email" placeholder={t('contact.emailPlaceholder')} required /><br /><br />
         </div>
         <div class="full-width">
             <label for="message">{t('contact.message')}</label><br />
-            <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!" minlength="10" maxlength="1000" required></textarea><br /><br />
+            <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder={t('contact.messagePlaceholder')} minlength="10" maxlength="1000" required></textarea><br /><br />
         </div>
         <div class="full-width">
             <button class="btn-submit" type="submit">{t('contact.submit')}</button>
