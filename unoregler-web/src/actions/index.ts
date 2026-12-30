@@ -1,5 +1,5 @@
 import { z } from "astro:schema";
-import { defineAction } from "astro:actions";
+import { ActionError, defineAction } from "astro:actions";
 import { mailer } from "@mailer";
 
 const contactSchema = z.object({
@@ -20,10 +20,11 @@ export const server = {
         return { success: true };
       } catch (error) {
         console.error("Error al enviar el correo:", error);
-        return {
-          success: false,
-          error: "Error al enviar el mensaje. Por favor, inténtalo de nuevo más tarde.",
-        };
+        // Throw so the client receives an error instead of a successful result
+        throw new ActionError({
+          code: "INTERNAL_SERVER_ERROR",
+          message: "The message could not be sent",
+        });
       }
     },
   }),

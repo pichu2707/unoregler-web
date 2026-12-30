@@ -2,6 +2,7 @@
 import "@/styles/globals.css";
 import "@/styles/boton.css";
 import Layout from "@/layouts/Layout.astro";
+import { getPageUrl } from "@/i18n/routes";
 import Rules from "@/components/Rules.astro";
 import BannerB from "@/components/BannerB.astro";
 import BannerG from "@/components/BannerG.astro";
@@ -244,7 +245,7 @@ const { title, description } = Astro.props;
             direkt i din webbläsare. Du kan utmana dig själv mot datorn spela
             det klassiska spelet gratis och utan nedladdning.
         </p>
-        <a href="/play-uno-online" class="btn-play-uno-pdf">SPELA UNO ONLINE</a>
+        <a href={getPageUrl(Astro.currentLocale ?? "sv", "play")} class="btn-play-uno-pdf">SPELA UNO ONLINE</a>
     </section>
     <section class="features-articles"></section>
     <div class="container-contact-form">

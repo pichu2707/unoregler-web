@@ -13,6 +13,7 @@ import BannerR from "@/components/BannerR.astro";
 import ContactForm from "@/components/ContactForm.astro";
 import IndexContents from "@/components/IndexContents.astro";
 import { useTranslations } from "@/i18n/utils";
+import { getPageUrl } from "@/i18n/routes";
 
 interface Props {
     title: string;
@@ -247,7 +248,7 @@ const t = useTranslations(lang);
             direkt i din webbläsare. Du kan utmana dig själv mot datorn spela
             det klassiska spelet gratis och utan nedladdning.
         </p>
-        <a href="/play-uno-online" class="btn-play-uno-pdf">SPELA UNO ONLINE</a>
+        <a href={getPageUrl(Astro.currentLocale ?? "sv", "play")} class="btn-play-uno-pdf">SPELA UNO ONLINE</a>
     </section>
     <section class="features-articles"></section>
     <div class="container-contact-form">

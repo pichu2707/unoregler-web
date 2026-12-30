@@ -16,6 +16,8 @@ export const labels = {
         'contact.message': 'Meddelande:',
         'contact.submit': 'Skicka',
         'contact.success': 'Meddelandet skickades framgångsrikt!',
+        'contact.error': 'Meddelandet kunde inte skickas. Försök igen senare.',
+        'contact.invalid': 'Kontrollera fälten: namn (minst 2 tecken), e-post och meddelande (10–1000 tecken).',
         //Home
         'home.title': 'Alla Uno regler lättillgängliga - Hur spelar man Uno?',
         'home.description': 'Här hittar du alla Uno regler till spelet. Du kommer igång på nolltid med vår guide. Vi lär dig hur du spelar Uno. Gratis lathund du kan ha med dig!',
@@ -198,6 +200,8 @@ export const labels = {
         'contact.message': 'Besked:',
         'contact.submit': 'Send',
         'contact.success': 'Beskeden er sendt!',
+        'contact.error': 'Beskeden kunne ikke sendes. Prøv igen senere.',
+        'contact.invalid': 'Tjek felterne: navn (mindst 2 tegn), e-mail og besked (10–1000 tegn).',
         //Home
         'home.title': 'Uno Regler (Officielle) - Hvordan spiller man Uno?',
         'home.description': 'Hvordan spiller man Uno? Vi har gjort det meget nemmere at læse og forstå Uno-reglerne end dem, du får i pakken.',
@@ -382,6 +386,8 @@ export const labels = {
         'contact.message': 'Melding:',
         'contact.submit': 'Send',
         'contact.success': 'Meldingen er sendt!',
+        'contact.error': 'Meldingen kunne ikke sendes. Prøv igjen senere.',
+        'contact.invalid': 'Sjekk feltene: navn (minst 2 tegn), e-post og melding (10–1000 tegn).',
         //Home
         'home.title': 'Uno regler - Hvordan spiller man Uno?',
         'home.description': 'Lær de offisielle Uno reglene og hvordan spille Uno med vår enkle guide. Finn ut hvordan du vinner og teller poeng i Uno. Last ned Uno reglene gratis nå!',
@@ -562,6 +568,8 @@ export const labels = {
         'contact.message': 'Viesti:',
         'contact.submit': 'Lähetä',
         'contact.success': 'Viesti lähetettiin onnistuneesti!',
+        'contact.error': 'Viestiä ei voitu lähettää. Yritä myöhemmin uudelleen.',
+        'contact.invalid': 'Tarkista kentät: nimi (vähintään 2 merkkiä), sähköposti ja viesti (10–1000 merkkiä).',
         //Home
         'home.title': 'Unon säännöt selitettynä lyhyesti - Näin pelataan Uno!',
         'home.description': 'Opettele Uno säännöt kätevästi ja nopeasti! Täydellinen opas kaikenikäisille Unon ystäville - aloittelijoista kokeneisiin pelaajiin. Tutustu, opi ja tule mestariksi Unossa',
@@ -745,6 +753,8 @@ export const labels = {
         'contact.message': 'Message:',
         'contact.submit': 'Send',
         'contact.success': 'Your message was sent successfully!',
+        'contact.error': 'Your message could not be sent. Please try again later.',
+        'contact.invalid': 'Please check the fields: name (at least 2 characters), email and message (10–1000 characters).',
         //Home
         'home.title': 'Uno Rules (Official) & Easy how to play Uno guide + PDF',
         'home.description': 'Are you searching for the official Uno rules? You\'ve come to the right place! Welcome to unoregler.com, where we\'ve simplified the Uno rules to make them',
@@ -925,6 +935,8 @@ export const labels = {
         'contact.message': 'Mensaje:',
         'contact.submit': 'Enviar',
         'contact.success': '¡Mensaje enviado correctamente!',
+        'contact.error': 'No se pudo enviar el mensaje. Inténtalo de nuevo más tarde.',
+        'contact.invalid': 'Revisa los campos: nombre (mínimo 2 caracteres), correo y mensaje (10–1000 caracteres).',
         //Home
         'home.title': 'Reglas del Uno | Cómo Jugar Uno - Guía Completa y PDF',
         'home.description': 'Aprende cómo jugar al Uno con nuestra guía completa. Descubre las reglas del Uno, descarga el PDF con las reglas oficiales y mejora tu estrategia con consejos útiles.',
@@ -1008,6 +1020,8 @@ export const labels = {
         'contact.message': 'Nachricht:',
         'contact.submit': 'Senden',
         'contact.success': 'Die Nachricht wurde erfolgreich gesendet!',
+        'contact.error': 'Die Nachricht konnte nicht gesendet werden. Bitte versuche es später erneut.',
+        'contact.invalid': 'Bitte prüfe die Felder: Name (mindestens 2 Zeichen), E-Mail und Nachricht (10–1000 Zeichen).',
         //Home
         'home.title': 'Uno Regeln - Unoregler.com',
         'home.description': 'Die offiziellen Uno Regeln zu verstehen war noch nie so einfach wie mit unoregler.com! Wir haben es dir deutlich leichter gemacht, die Regeln zu erfassen als je zuvor.',
@@ -1091,6 +1105,8 @@ export const labels = {
         'contact.message': 'Message :',
         'contact.submit': 'Envoyer',
         'contact.success': 'Votre message a bien été envoyé !',
+        'contact.error': 'Le message n’a pas pu être envoyé. Veuillez réessayer plus tard.',
+        'contact.invalid': 'Vérifiez les champs : nom (2 caractères minimum), e-mail et message (10 à 1000 caractères).',
         //Home
         'home.title': 'Règles du Uno Officielles | Guide, FAQ et Téléchargement PDF Gratuit',
         'home.description': 'Apprenez à jouer au Uno avec nos règles officielles, guides rapides et réponses aux questions fréquentes. Téléchargez gratuitement le PDF des règles du Uno.',
@@ -1271,6 +1287,8 @@ export const labels = {
         'contact.message': 'Mensagem:',
         'contact.submit': 'Enviar',
         'contact.success': 'Mensagem enviada com sucesso!',
+        'contact.error': 'Não foi possível enviar a mensagem. Tente novamente mais tarde.',
+        'contact.invalid': 'Verifique os campos: nome (mínimo de 2 caracteres), e-mail e mensagem (10–1000 caracteres).',
         //Home
         'home.title': 'Regras do Uno: Guia Completo com Dicas, Perguntas Frequentes e Download de PDF',
         'home.description': 'Descubra as regras oficiais do Uno, truques que ninguém sabia, e como jogar com nosso guia completo. Inclui PDF gratuito para download com as regras do Uno.',
@@ -1451,6 +1469,8 @@ export const labels = {
         'contact.message': 'Mensagem:',
         'contact.submit': 'Enviar',
         'contact.success': 'Mensagem enviada com sucesso!',
+        'contact.error': 'Não foi possível enviar a mensagem. Tente novamente mais tarde.',
+        'contact.invalid': 'Verifique os campos: nome (mínimo de 2 caracteres), e-mail e mensagem (10–1000 caracteres).',
         //Home
         'home.title': 'Regras do Uno: Guia Completo com Dicas, Perguntas Frequentes e Download de PDF',
         'home.description': 'Descubra as regras oficiais do Uno, truques que ninguém sabia, e como jogar com nosso guia completo. Inclui PDF gratuito para download com as regras do Uno.',
@@ -1631,6 +1651,8 @@ export const labels = {
         'contact.message': 'Messaggio:',
         'contact.submit': 'Invia',
         'contact.success': 'Messaggio inviato con successo!',
+        'contact.error': 'Impossibile inviare il messaggio. Riprova più tardi.',
+        'contact.invalid': 'Controlla i campi: nome (almeno 2 caratteri), e-mail e messaggio (10–1000 caratteri).',
         //Home
         'home.title': 'Regole di Uno | Guida Completa e Ufficiale + Regole Uno PDF',
         'home.description': 'Scopri le regole ufficiali di Uno e impara a giocare con la nostra guida completa. Dalle regole base ai punteggi, trova tutto ciò che ti serve per divertirti con Uno. Scarica anche il PDF gratuito delle regole di Uno!',
@@ -1830,6 +1852,8 @@ export const labels = {
         'contact.message': 'Bericht:',
         'contact.submit': 'Verzenden',
         'contact.success': 'Je bericht is verzonden!',
+        'contact.error': 'Het bericht kon niet worden verzonden. Probeer het later opnieuw.',
+        'contact.invalid': 'Controleer de velden: naam (minimaal 2 tekens), e-mail en bericht (10–1000 tekens).',
         //Home
         'home.title': 'Uno spelregels & Spelgids | Hoe Speel je Uno? Officiële Uno Spelregels & FAQ',
         'home.description': 'Leer alles over de officiële Uno spelregels en ontdek hoe je Uno speelt met onze stap-voor-stap gids. Inclusief Uno Flip, Uno Junior, en veelgestelde vragen. Download de gratis Uno regels PDF en start direct met spelen!',
@@ -2010,6 +2034,8 @@ export const labels = {
         'contact.message': 'Μήνυμα:',
         'contact.submit': 'Αποστολή',
         'contact.success': 'Το μήνυμα στάλθηκε με επιτυχία!',
+        'contact.error': 'Δεν ήταν δυνατή η αποστολή του μηνύματος. Δοκιμάστε ξανά αργότερα.',
+        'contact.invalid': 'Ελέγξτε τα πεδία: όνομα (τουλάχιστον 2 χαρακτήρες), email και μήνυμα (10–1000 χαρακτήρες).',
         //Home
         'home.title': 'UNO Κανόνες – Επίσημοι Κανόνες & Πώς Παίζεται το UNO',
         'home.description': 'Μάθετε τους επίσημους UNO κανόνες και πώς να παίξετε UNO σωστά. Ανακαλύψτε τις καλύτερες στρατηγικές και όλες τις λεπτομέρειες για το διάσημο παιχνίδι καρτών!',

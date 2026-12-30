@@ -1,5 +1,6 @@
 ---
 import { useTranslations } from "@/i18n/utils";
+import { getPageUrl } from "@/i18n/routes";
 import "@/styles/globals.css";
 
 const { title: titleProp, description: descriptionProp, lang } = Astro.props;
@@ -16,7 +17,7 @@ const t = useTranslations(currentLang);
         {t('home.intro_2')}{' '}
         <a href="#officiella-uno-reglerna">{t('home.link_official_rules')}</a>{' '}
         {t('home.intro_3')}{' '}
-        <a href="/spela-uno-online/">{t('home.link_play_online')}</a>
+        <a href={getPageUrl(currentLang, "play")}>{t('home.link_play_online')}</a>
         {t('home.intro_4')}
     </p>
   <div class="carts">

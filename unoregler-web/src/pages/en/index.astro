@@ -2,6 +2,7 @@
 import "@/styles/globals.css";
 import "@/styles/boton.css";
 import Layout from "@/layouts/Layout.astro";
+import { getPageUrl } from "@/i18n/routes";
 import Rules from "@/components/Rules.astro";
 import BannerB from "@/components/BannerB.astro";
 import BannerG from "@/components/BannerG.astro";
@@ -245,7 +246,7 @@ const t = useTranslations(currentLang);
             directly in your browser. You can challenge yourself against the computer and play
             the classic game for free and without any download.
         </p>
-        <a href="/play-uno-online" class="btn-play-uno-pdf">PLAY UNO ONLINE</a>
+        <a href={getPageUrl(Astro.currentLocale ?? "sv", "play")} class="btn-play-uno-pdf">PLAY UNO ONLINE</a>
     </section>
     <section class="features-articles"></section>
     <div class="container-contact-form">

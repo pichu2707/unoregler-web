@@ -9,21 +9,23 @@ const t = useTranslations(Astro.currentLocale || "sv");
         class="contact-grid"
         method="POST"
         data-success={t('contact.success')}
+        data-error={t('contact.error')}
+        data-invalid={t('contact.invalid')}
     >
         <div class="input-date">
             <label for="name">{t('contact.name')}</label><br />
-            <input class="input-name input-text" id="name" name="name" placeholder="name" />
+            <input class="input-name input-text" id="name" name="name" placeholder="name" minlength="2" maxlength="100" required />
             <label for="email">{t('contact.email')}</label><br />
             <input class="input-email input-text" type="email" id="email" name="email" placeholder="email" required /><br /><br />
         </div>
         <div class="full-width">
             <label for="message">{t('contact.message')}</label><br />
-            <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!"></textarea><br /><br />
+            <textarea class="input-message input-text" id="message" name="message" rows="4" placeholder="Write the message here!" minlength="10" maxlength="1000" required></textarea><br /><br />
         </div>
         <div class="full-width">
             <button class="btn-submit" type="submit">{t('contact.submit')}</button>
         </div>
-        <div id="status" class="hidden"></div>
+        <div id="status" class="hidden" role="status"></div>
     </form>
 </section>
 </Layout>
@@ -97,29 +99,49 @@ const t = useTranslations(Astro.currentLocale || "sv");
         transition: ease-in-out 0.2s;
     }
 
+    #status.error {
+        background-color: var(--red-color);
+        color: white;
+    }
+
 </style>
 
 <script>
-import { actions } from 'astro:actions';
+import { actions, isInputError } from 'astro:actions';
 
 const form = document.getElementById('contact-form') as HTMLFormElement;
-const statusDiv = document.getElementById('status');
+const statusDiv = document.getElementById('status') as HTMLElement;
+const submitButton = form.querySelector('button[type="submit"]') as HTMLButtonElement;
 
 
 form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const formData = new FormData(form);
 
-    // Llamada directa a la acción
-    const { error } = await actions.contact(formData);
+    let message = form.dataset.success ?? '';
+    let failed = false;
+    submitButton.disabled = true;
 
-    statusDiv.classList.remove('hidden');
-    if (error) {
-        statusDiv.textContent = `Error: ${error.message}`;
-    } else {
-        statusDiv.textContent = form.dataset.success ?? '';
-        form.reset();
+    try {
+        // Llamada directa a la acción
+        const { error } = await actions.contact(formData);
+        if (error) {
+            failed = true;
+            message = (isInputError(error) ? form.dataset.invalid : form.dataset.error) ?? '';
+        }
+    } catch {
+        // Network failure: the request never got a response
+        failed = true;
+        message = form.dataset.error ?? '';
+    } finally {
+        submitButton.disabled = false;
     }
+
+    statusDiv.textContent = message;
+    statusDiv.classList.toggle('error', failed);
+    statusDiv.classList.remove('hidden');
+    // Keep what the user wrote when sending fails
+    if (!failed) form.reset();
 });
 
 </script>
